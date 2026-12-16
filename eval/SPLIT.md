@@ -5,4 +5,17 @@
 
 Scored items: pre-specified outcomes whose COMPare label is correct / incorrect / elsewhere / not reported. Outcomes COMPare marked "insufficiently pre-specified" or left unlabelled are not scored.
 
-Frozen commit for the test run: (not yet)
+Frozen commit for the test run: 088c7bd (model openai:gpt-5.4-mini). Tuning-set agreement at freeze: 41/48.
+
+## Tuning history (tuning set, 48 scored outcomes)
+| Round | Model | Agreement |
+|---|---|---|
+| baseline | Gemma 4 12B (local) | 29 (inflated: skipped outcomes defaulted to "not reported"; fixed by re-asking) |
+| r1 | Gemma 4 12B | 34 |
+| r2 | Gemma 4 12B | 31 |
+| r3 (locator agent) | Gemma 4 12B | 35 |
+| r1 | gpt-5.4-mini | 41 |
+| r2 (locator timepoint rule) | gpt-5.4-mini | 41, frozen |
+| r3 (comparer timepoint rule) | gpt-5.4-mini | 40, reverted by the rule set before the run |
+
+Disclosure: before this split was fixed, a summary of the whole answer key was printed once. It showed that COMPare labelled no outcome in the 12 trials as "incorrectly reported". That fact was not used for tuning, but it was seen.
