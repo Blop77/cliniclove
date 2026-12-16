@@ -1,7 +1,7 @@
 // Runs paper agent + comparer on COMPare trials and scores verdicts.
 // Usage: npx tsx scripts/eval.mts [trialId ...]   (default: all 12)
 // Each run is saved to eval/runs/<model>/<trialId>.json.
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fetchPaper } from "../src/lib/paper";
 import { runPaperAgent } from "../src/agents/paper";
 import { applyLocation, runComparer, type PrespecifiedOutcome } from "../src/agents/comparer";
@@ -9,6 +9,7 @@ import { runLocator } from "../src/agents/locator";
 import { parseAssessment } from "../src/lib/compareKey";
 import { getModel } from "../src/lib/model";
 
+if (existsSync(".env.local")) process.loadEnvFile(".env.local");
 const modelId = process.env.CLINICLOVE_MODEL ?? "lmstudio:google/gemma-4-12b-qat";
 const outDir = `eval/runs/${modelId.replace(/[^a-z0-9.-]+/gi, "_")}`;
 mkdirSync(outDir, { recursive: true });

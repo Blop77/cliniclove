@@ -15,7 +15,6 @@ export async function generateStructured<T>(opts: {
   let streamError: unknown;
   const result = streamText({
     model: opts.model,
-    temperature: 0,
     maxOutputTokens: opts.maxOutputTokens,
     system: opts.system,
     prompt: opts.prompt,

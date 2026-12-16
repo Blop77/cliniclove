@@ -1,7 +1,9 @@
+import { createOpenAI } from "@ai-sdk/openai";
 import { createOpenAICompatible } from "@ai-sdk/openai-compatible";
 import { defaultSettingsMiddleware, wrapLanguageModel, type LanguageModel } from "ai";
 
-// CLINICLOVE_MODEL: "lmstudio:<model>" for local runs, otherwise an AI Gateway model id.
+// CLINICLOVE_MODEL: "lmstudio:<model>" for local runs, "openai:<model>" (needs OPENAI_API_KEY),
+// otherwise an AI Gateway model id.
 export function getModel(id = process.env.CLINICLOVE_MODEL ?? "lmstudio:google/gemma-4-12b-qat"): LanguageModel {
   if (id.startsWith("lmstudio:")) {
     const lmstudio = createOpenAICompatible({
@@ -14,9 +16,13 @@ export function getModel(id = process.env.CLINICLOVE_MODEL ?? "lmstudio:google/g
     return wrapLanguageModel({
       model: lmstudio(id.slice("lmstudio:".length)),
       middleware: defaultSettingsMiddleware({
-        settings: { providerOptions: { lmstudio: { reasoningEffort: "none" } } },
+        settings: { temperature: 0, providerOptions: { lmstudio: { reasoningEffort: "none" } } },
       }),
     });
+  }
+  if (id.startsWith("openai:")) {
+    if (!process.env.OPENAI_API_KEY) throw new Error("OPENAI_API_KEY is not set (put it in .env.local)");
+    return createOpenAI()(id.slice("openai:".length)); // GPT-5 models reject temperature, so none is set
   }
   return id;
 }
