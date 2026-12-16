@@ -8,6 +8,7 @@ import { applyLocation, runComparer, type PrespecifiedOutcome } from "../src/age
 import { runLocator } from "../src/agents/locator";
 import { parseAssessment } from "../src/lib/compareKey";
 import { getModel } from "../src/lib/model";
+import { usageTotals } from "../src/lib/structured";
 
 if (existsSync(".env.local")) process.loadEnvFile(".env.local");
 const modelId = process.env.CLINICLOVE_MODEL ?? "lmstudio:google/gemma-4-12b-qat";
@@ -50,3 +51,4 @@ for (const t of trials.filter((x) => wanted.length === 0 || wanted.includes(x.id
   }
 }
 console.log(`\nTOTAL verdict agreement ${agree}/${total}`);
+console.log(`model calls ${usageTotals.calls}, input tokens ${usageTotals.inputTokens}, output tokens ${usageTotals.outputTokens}`);

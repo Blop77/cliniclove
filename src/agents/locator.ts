@@ -25,7 +25,9 @@ export interface Located {
 
 const SYSTEM = `You are given a trial's pre-specified outcomes and the paper's results tables and figures.
 For each outcome, say which table or figure reports its result, quoting the row label or caption words that name it.
-It must be the same outcome (same measure, same definition), not a component or a related outcome.
+It must be the same outcome (same measure, same definition), not a component or a related outcome,
+and at the same timepoint: if the table or figure shows it only at a clearly different timepoint
+(e.g. 48 weeks when 24 weeks was pre-specified), answer "none".
 If no table or figure reports it, give location "none". Answer for every outcome.`;
 
 export function renderDisplays(paper: Paper): string {
