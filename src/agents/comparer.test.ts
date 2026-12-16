@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyLocation, deriveVerdict, type PrespecResult } from "./comparer";
+import { applyLocation, COUNTS_AS_CHANGE, deriveVerdict, type PrespecResult } from "./comparer";
 import type { ReportedOutcome } from "./paper";
 
 const r = (inResultsTable: boolean, hasResult: boolean): ReportedOutcome => ({
@@ -22,5 +22,12 @@ describe("applyLocation", () => {
     expect(applyLocation(base, null).verdict).toBe("not_reported");
     expect(applyLocation(base, "tbl-2")).toMatchObject({ verdict: "correct", location: "tbl-2" });
     expect(applyLocation({ ...base, changed: true }, "fig-3").verdict).toBe("incorrect");
+  });
+});
+
+describe("difference types", () => {
+  it("counts only switches as changes", () => {
+    expect(["complement", "schedule", "more_detail", "none"].some((d) => COUNTS_AS_CHANGE.has(d))).toBe(false);
+    expect(["different_metric", "different_threshold", "primary_secondary_swap"].every((d) => COUNTS_AS_CHANGE.has(d))).toBe(true);
   });
 });

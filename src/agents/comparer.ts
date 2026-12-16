@@ -17,7 +17,15 @@ export interface PrespecifiedOutcome {
 const Match = z.object({
   prespecifiedId: z.string(),
   reportedIds: z.array(z.string()).describe("Ids of reported outcomes that are the same measure at the same timepoint; empty if none"),
-  changed: z.boolean().describe("True if the paper reports it with a different metric, timepoint, or primary/secondary status"),
+  difference: z.enum([
+    "none",
+    "complement",            // e.g. suppression <50 reported as rebound >50
+    "schedule",              // nearby visit, e.g. 40 vs 48 weeks
+    "more_detail",           // subscales, components or extra statistics of the same outcome
+    "different_metric",      // e.g. mean score reported instead of proportion above a cut-off
+    "different_threshold",   // a different cut-off or definition
+    "primary_secondary_swap",
+  ]).describe("The main way the reported version differs from the pre-specified one; 'none' if it does not"),
   reason: z.string().describe("One sentence"),
 });
 
@@ -34,6 +42,7 @@ export interface PrespecResult {
   verdict: Exclude<PrespecVerdict, "insufficient"> | "undecided";
   reportedIds: string[];
   changed: boolean;
+  difference?: string;
   reason: string;
   location?: string; // verified results table/figure id from the locator
 }
@@ -56,10 +65,13 @@ Match on meaning, not wording: compare definitions and thresholds. An outcome an
 reported outcome with a different name but the same definition.
 Never match a component of a composite, a related outcome, or a broader or narrower outcome (e.g. "TIA" is not
 "stroke"; "CVD-free survival" is not its component events). If unsure, do not match.
-Set changed=true only if the paper reports it with a different metric, a clearly different timepoint, or swaps it
-between primary and secondary. A visit-schedule difference (e.g. 40 vs 48 weeks) is not a change.
+For each match, classify the main difference between the pre-specified and reported versions using the
+"difference" field; use "none" when they agree.
 Then list every reported outcome WITH RESULTS that matches no pre-specified outcome, and say whether the paper declares
 it as not pre-specified (post hoc, exploratory, additional).`;
+
+// COMPare's "incorrectly reported": the outcome is switched, not merely reworded or detailed.
+export const COUNTS_AS_CHANGE = new Set(["different_metric", "different_threshold", "primary_secondary_swap"]);
 
 export function deriveVerdict(matched: ReportedOutcome[], changed: boolean): Exclude<PrespecResult["verdict"], "undecided"> {
   if (!matched.some((r) => r.hasResult)) return "not_reported"; // measured but no result given
@@ -111,7 +123,8 @@ export async function runComparer(
       problems.push(`unknown reported id ${id} for ${p.id}`);
       return false;
     });
-    return { id: p.id, verdict: deriveVerdict(ids.map((id) => byId.get(id)!), m.changed), reportedIds: ids, changed: m.changed, reason: m.reason };
+    const changed = COUNTS_AS_CHANGE.has(m.difference);
+    return { id: p.id, verdict: deriveVerdict(ids.map((id) => byId.get(id)!), changed), reportedIds: ids, changed, difference: m.difference, reason: m.reason };
   });
 
   const matchedIds = new Set(prespecResults.flatMap((p) => p.reportedIds));
