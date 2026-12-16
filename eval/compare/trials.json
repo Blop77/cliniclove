@@ -1,0 +1,14 @@
+[
+  {"id": 3, "pmcid": "PMC5705936", "source": "protocol"},
+  {"id": 10, "pmcid": "PMC5023520", "source": "registry"},
+  {"id": 22, "pmcid": "PMC5024539", "source": "protocol"},
+  {"id": 23, "pmcid": "PMC5719487", "source": "protocol"},
+  {"id": 24, "pmcid": "PMC4655876", "source": "registry"},
+  {"id": 35, "pmcid": "PMC4908819", "source": "protocol"},
+  {"id": 37, "pmcid": "PMC4689591", "source": "protocol"},
+  {"id": 40, "pmcid": "PMC5509443", "source": "protocol"},
+  {"id": 47, "pmcid": "PMC4641883", "source": "registry"},
+  {"id": 57, "pmcid": "PMC4655321", "source": "unknown"},
+  {"id": 59, "pmcid": "PMC4888059", "source": "registry"},
+  {"id": 70, "pmcid": "PMC4655616", "source": "registry"}
+]
