@@ -4,7 +4,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fetchPaper } from "../src/lib/paper";
 import { runPaperAgent } from "../src/agents/paper";
-import { runComparer, type PrespecifiedOutcome } from "../src/agents/comparer";
+import { applyLocation, runComparer, type PrespecifiedOutcome } from "../src/agents/comparer";
+import { runLocator } from "../src/agents/locator";
 import { parseAssessment } from "../src/lib/compareKey";
 import { getModel } from "../src/lib/model";
 
@@ -27,6 +28,9 @@ for (const t of trials.filter((x) => wanted.length === 0 || wanted.includes(x.id
     const paper = await fetchPaper(t.pmcid);
     const paperResult = await runPaperAgent(paper, getModel(modelId));
     const comparison = await runComparer(prespec, paperResult.outcomes, getModel(modelId));
+    const located = await runLocator(paper, prespec, getModel(modelId));
+    comparison.prespecified = comparison.prespecified.map((p) =>
+      applyLocation(p, located.find((l) => l.prespecifiedId === p.id)?.location ?? null));
     const rows = comparison.prespecified.map((p) => {
       const k = key.find((x) => x.id === p.id)!;
       return { id: p.id, ours: p.verdict, compare: k.verdict, scored: SCORED.has(String(k.verdict)) };
@@ -35,7 +39,7 @@ for (const t of trials.filter((x) => wanted.length === 0 || wanted.includes(x.id
     const a = scored.filter((r) => r.ours === r.compare).length;
     agree += a; total += scored.length;
     const seconds = Math.round((Date.now() - t0) / 1000);
-    writeFileSync(`${outDir}/${t.id}.json`, JSON.stringify({ trial: t, modelId, seconds, paperResult, comparison, rows }, null, 2));
+    writeFileSync(`${outDir}/${t.id}.json`, JSON.stringify({ trial: t, modelId, seconds, paperResult, comparison, located, rows }, null, 2));
     console.log(`trial ${t.id}: agree ${a}/${scored.length}, quotes ${paperResult.quotesVerified}/${paperResult.quotesChecked}, ` +
       `new ours ${comparison.newOutcomes.length} vs COMPare ${key.filter((k) => k.kind === "new").length}, ${seconds} s` +
       (comparison.problems.length ? `, problems: ${comparison.problems.join("; ")}` : ""));

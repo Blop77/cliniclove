@@ -21,12 +21,19 @@ export interface PaperTable {
   rows: string[][];
 }
 
+export interface PaperFigure {
+  id: string; // "fig-1"
+  label: string;
+  caption: string;
+}
+
 export interface Paper {
   pmcid: string;
   title: string;
   abstract: string;
   sections: PaperSection[];
   tables: PaperTable[];
+  figures: PaperFigure[];
   sourceUrl: string;
 }
 
@@ -141,6 +148,12 @@ export function parseJats(xml: string, pmcid: string): Paper {
     abstract: abstractNode ? clean(textOf(abstractNode, new Set(["title", "label"]))) : "",
     sections,
     tables,
+    figures: findAll([article], "fig").map((f, i) => {
+      const kids = children(f);
+      const label = kids.find((k) => tagOf(k) === "label");
+      const caption = kids.find((k) => tagOf(k) === "caption");
+      return { id: `fig-${i + 1}`, label: label ? plain(label) : `Figure ${i + 1}`, caption: caption ? plain(caption) : "" };
+    }),
     sourceUrl: `https://pmc.ncbi.nlm.nih.gov/articles/${pmcid}/`,
   };
 }
