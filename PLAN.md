@@ -1,4 +1,4 @@
-# TrialCheck: plan (working name)
+# ClinicLove: plan
 
 A team of agents that checks whether a published clinical trial reports the outcomes it pre-specified, then drafts a COMPare-style assessment and correction letter. Built for the Zyrelyx Global AI Hackathon (deadline 31 Dec 2026, 8:45 pm IST; our target is 30 Dec).
 
@@ -47,5 +47,5 @@ Guardrails: tool calls are validated with zod schemas; failed tool calls are ret
 
 ## Open decisions (owner)
 - Hosted model and budget for the live demo.
-- Final name.
+
 - Team members and student eligibility confirmation.

@@ -6,7 +6,7 @@
 // after the study started (outcomes may have been edited after the fact).
 
 const API = "https://clinicaltrials.gov/api/v2/studies";
-const UA = "trialcheck/0.1 (research tool)";
+const UA = "cliniclove/0.1 (research tool)";
 
 export type OutcomeKind = "primary" | "secondary" | "other";
 

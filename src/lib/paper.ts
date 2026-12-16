@@ -6,7 +6,7 @@ import { XMLParser } from "fast-xml-parser";
 
 const EFETCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi";
 const IDCONV = "https://www.ncbi.nlm.nih.gov/pmc/utils/idconv/v1.0/";
-const TOOL = "trialcheck";
+const TOOL = "cliniclove";
 
 export interface PaperSection {
   id: string; // "sec-3", stable within one paper
