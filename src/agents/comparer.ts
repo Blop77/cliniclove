@@ -79,6 +79,11 @@ export function deriveVerdict(matched: ReportedOutcome[], changed: boolean): Exc
   return changed ? "incorrect" : "correct";
 }
 
+// Baseline characteristics are descriptions of the sample, not outcomes, so they are never "added outcomes".
+export function isBaseline(timepoint: string): boolean {
+  return /^(at )?(baseline|enrol?ment|screening|randomi[sz]ation|pre-?treatment)\b/i.test(timepoint.trim());
+}
+
 const MAX_ROUNDS = 3; // first pass + up to 2 re-asks for outcomes the model skipped
 
 export async function runComparer(
@@ -129,7 +134,7 @@ export async function runComparer(
 
   const matchedIds = new Set(prespecResults.flatMap((p) => p.reportedIds));
   const newOutcomes = unmatched
-    .filter((u) => byId.get(u.reportedId)?.hasResult && !matchedIds.has(u.reportedId))
+    .filter((u) => byId.get(u.reportedId)?.hasResult && !matchedIds.has(u.reportedId) && !isBaseline(byId.get(u.reportedId)!.timepoint))
     .map((u) => ({ reportedId: u.reportedId, verdict: (u.declaredNew ? "new_disclosed" : "new_undisclosed") as NewVerdict }));
 
   return { prespecified: prespecResults, newOutcomes, problems };

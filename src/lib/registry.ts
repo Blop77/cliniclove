@@ -26,6 +26,7 @@ export interface RegistryRecord {
   firstPosted?: string;
   lastUpdatePosted?: string;
   outcomes: RegisteredOutcome[];
+  references: { pmid: string; type: string; citation: string }[]; // publications linked in the record
   warnings: string[];
   sourceUrl: string;
 }
@@ -64,6 +65,7 @@ interface RawStudy {
       secondaryOutcomes?: RawOutcome[];
       otherOutcomes?: RawOutcome[];
     };
+    referencesModule?: { references?: { pmid?: string; type?: string; citation?: string }[] };
   };
 }
 
@@ -107,6 +109,9 @@ export function parseStudy(raw: RawStudy, nctId: string): RegistryRecord {
     firstPosted: status.studyFirstPostDateStruct?.date,
     lastUpdatePosted: last,
     outcomes,
+    references: (p.referencesModule?.references ?? [])
+      .filter((r) => r.pmid)
+      .map((r) => ({ pmid: r.pmid!, type: r.type ?? "", citation: r.citation ?? "" })),
     warnings,
     sourceUrl: `https://clinicaltrials.gov/study/${nctId}`,
   };
@@ -118,6 +123,7 @@ export async function fetchRegistry(input: string, fetchImpl: typeof fetch = fet
     "protocolSection.identificationModule",
     "protocolSection.statusModule",
     "protocolSection.outcomesModule",
+    "protocolSection.referencesModule",
   ].join(",");
   const res = await fetchImpl(`${API}/${nctId}?fields=${fields}`, {
     headers: { "User-Agent": UA, Accept: "application/json" },

@@ -31,3 +31,11 @@ describe("difference types", () => {
     expect(["different_metric", "different_threshold", "primary_secondary_swap"].every((d) => COUNTS_AS_CHANGE.has(d))).toBe(true);
   });
 });
+
+import { isBaseline } from "./comparer";
+describe("isBaseline", () => {
+  it("excludes baseline timepoints only", () => {
+    expect(["baseline", "At baseline", "randomisation", "Screening visit"].every(isBaseline)).toBe(true);
+    expect(["48 weeks", "after randomization", "change from baseline to 12 months"].some(isBaseline)).toBe(false);
+  });
+});
