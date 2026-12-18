@@ -112,7 +112,7 @@ export function checkLetter(letter: string, c: ComparerResult, reported: Reporte
     const p = pre.get(id);
     if (!p || p.verdict === "undecided") continue;
     // the sentence citing the outcome should use words that fit its verdict
-    const sentence = letter.split(/(?<=[.;])\s+/).find((s) => s.includes(`[${id}]`)) ?? "";
+    const sentence = letter.split(/(?<=\.)\s+(?=[A-Z[])/).find((s) => s.includes(`[${id}]`)) ?? "";
     if (!VERDICT_WORDS[p.verdict].test(sentence)) problems.push(`the sentence citing ${id} may not match its verdict (${p.verdict})`);
   }
   if (t.prespecified > 0 && !letter.includes(String(t.prespecified))) problems.push(`does not state the number of pre-specified outcomes (${t.prespecified})`);

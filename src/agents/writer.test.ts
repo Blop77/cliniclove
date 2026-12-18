@@ -22,3 +22,11 @@ describe("writer checks", () => {
     expect(p).toHaveLength(3);
   });
 });
+
+describe("writer checks on lists", () => {
+  it("reads a semicolon list as one sentence", () => {
+    const c2: ComparerResult = { ...c, prespecified: [...c.prespecified, { id: "S2", verdict: "not_reported", reportedIds: [], changed: false, reason: "" }] };
+    const letter = "Of 3 pre-specified outcomes, [P1] was reported as pre-specified. The following were not reported: [S1] HbA1c; [S2] weight.";
+    expect(checkLetter(letter, c2, reported, tally(c2))).toEqual([]);
+  });
+});
