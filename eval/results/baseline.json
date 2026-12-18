@@ -1,0 +1,67 @@
+{
+ "model": "openai:gpt-5.4-mini",
+ "test": {
+  "agree": 41,
+  "total": 63
+ },
+ "tuning": {
+  "agree": 38,
+  "total": 48
+ },
+ "perTrial": {
+  "3": {
+   "agree": 2,
+   "total": 4
+  },
+  "10": {
+   "agree": 3,
+   "total": 3
+  },
+  "22": {
+   "agree": 15,
+   "total": 16
+  },
+  "23": {
+   "agree": 5,
+   "total": 7
+  },
+  "24": {
+   "agree": 5,
+   "total": 13
+  },
+  "35": {
+   "agree": 12,
+   "total": 23
+  },
+  "37": {
+   "agree": 15,
+   "total": 16
+  },
+  "40": {
+   "agree": 8,
+   "total": 12
+  },
+  "47": {
+   "agree": 11,
+   "total": 13
+  },
+  "57": {
+   "agree": 1,
+   "total": 2
+  },
+  "59": {
+   "agree": 2,
+   "total": 2
+  },
+  "70": {
+   "agree": 0,
+   "total": 0
+  }
+ },
+ "usage": {
+  "calls": 12,
+  "inputTokens": 89337,
+  "outputTokens": 1522
+ },
+ "ranAt": "2026-12-18T17:29:13.519Z"
+}

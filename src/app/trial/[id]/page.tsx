@@ -23,6 +23,7 @@ export default async function TrialPage({ params }: { params: Promise<{ id: stri
         runKey={`compare-${id}`}
         compareKey={run.compareKey}
         replay
+        frozen={run.frozen}
         meta={<>
           <span>COMPare trial {id}</span>
           <span title={run.set === "test" ? "Held out: not looked at while ClinicLove was tuned" : "Used while tuning ClinicLove"}>{run.set === "test" ? "held-out test trial" : "tuning trial"}</span>

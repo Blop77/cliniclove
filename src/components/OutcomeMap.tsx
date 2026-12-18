@@ -75,10 +75,12 @@ export function OutcomeMap({ rows, onOpen }: { rows: Row[]; onOpen: (id: string)
                   <span className="relative text-[11px] text-muted text-center bg-paper px-1 rounded">{DIFFERENCE_LABEL[r.difference] ?? r.difference}</span>
                 )}
               </div>
-              <div className={`rounded-xl p-3 min-h-[3.5rem] transition ${r.matched.length ? "border border-line bg-card group-hover:border-muted" : "border border-dashed"}`}
-                style={r.matched.length ? undefined : { borderColor: v.color, color: v.color }}>
+              <div className={`rounded-xl p-3 min-h-[3.5rem] transition ${r.matched.length || r.location ? "border border-line bg-card group-hover:border-muted" : "border border-dashed"}`}
+                style={r.matched.length || r.location ? undefined : { borderColor: v.color, color: v.color }}>
                 {r.matched.length === 0 ? (
-                  <p className="text-sm">No result found in the paper</p>
+                  <p className="text-sm" style={r.location ? { color: "var(--ink)" } : undefined}>
+                    {r.location ? "Found only by the results-table check" : "No result found in the paper"}
+                  </p>
                 ) : (
                   <ul className="space-y-1">
                     {r.matched.slice(0, 3).map((m) => (

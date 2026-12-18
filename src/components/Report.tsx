@@ -26,7 +26,8 @@ function stepData(r: RunResult): Record<string, unknown> {
   };
 }
 
-export function Report({ result, runKey, compareKey, replay = false, live = false, meta }: {
+export function Report({ result, runKey, compareKey, replay = false, live = false, meta, frozen }: {
+  frozen?: { agree: number; total: number; commit: string };
   result: RunResult;
   runKey: string; // localStorage key for reviewer overrides
   compareKey?: CompareKeyItem[];
@@ -133,7 +134,13 @@ export function Report({ result, runKey, compareKey, replay = false, live = fals
               <aside className="rounded-2xl border border-line bg-card p-5 lg:w-64" aria-label="Agreement with COMPare">
                 <div className="text-xs uppercase tracking-wider text-muted">Agreement with COMPare</div>
                 <div className="font-serif text-4xl font-semibold tabular-nums mt-1">{agreement.agree}<span className="text-muted text-2xl">/{agreement.total}</span></div>
-                <p className="text-xs text-muted mt-2">Verdicts matching the human COMPare assessors on outcomes they labelled.{Object.keys(overrides).length ? " Includes your edits." : ""}</p>
+                <p className="text-xs text-muted mt-2">Verdicts in this replay matching the human COMPare assessors on outcomes they labelled.{Object.keys(overrides).length ? " Includes your edits." : ""}</p>
+                {frozen && (
+                  <p className="text-xs mt-3 pt-3 border-t border-line">
+                    <span className="font-medium">Scored test result: {frozen.agree}/{frozen.total}.</span>{" "}
+                    <span className="text-muted">This held-out trial was scored once with frozen code ({frozen.commit}). The replay uses later code, so it may differ; only the scored number counts.</span>
+                  </p>
+                )}
               </aside>
             )}
           </div>
