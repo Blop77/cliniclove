@@ -1,0 +1,218 @@
+[
+ {
+  "id": 3,
+  "registryId": "NCT01673867",
+  "set": "test",
+  "title": "Nivolumab versus Docetaxel in Advanced Non-squamous Non-small Cell Lung Cancer",
+  "journal": "The New England journal of medicine",
+  "published": "2015-09",
+  "tally": {
+   "prespecified": 5,
+   "correct": 3,
+   "incorrect": 0,
+   "elsewhere": 1,
+   "notReported": 1,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 41
+  }
+ },
+ {
+  "id": 10,
+  "registryId": "NCT00756600",
+  "set": "tuning",
+  "title": "Neurodevelopmental outcome at two years of age after general and awake-regional anaesthesia in infancy: a randomised controlled trial",
+  "journal": "Lancet (London, England)",
+  "published": "2015-11",
+  "tally": {
+   "prespecified": 4,
+   "correct": 1,
+   "incorrect": 2,
+   "elsewhere": 0,
+   "notReported": 1,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 0
+  }
+ },
+ {
+  "id": 22,
+  "registryId": "NCT01865747",
+  "set": "tuning",
+  "title": "Cabozantinib versus everolimus in advanced renal cell carcinoma",
+  "journal": "The New England journal of medicine",
+  "published": "2015-09",
+  "tally": {
+   "prespecified": 16,
+   "correct": 3,
+   "incorrect": 0,
+   "elsewhere": 1,
+   "notReported": 12,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 3
+  }
+ },
+ {
+  "id": 23,
+  "registryId": "NCT01668784",
+  "set": "test",
+  "title": "Nivolumab versus Everolimus in Advanced Renal Cell Carcinoma",
+  "journal": "The New England journal of medicine",
+  "published": "2015-09",
+  "tally": {
+   "prespecified": 8,
+   "correct": 4,
+   "incorrect": 0,
+   "elsewhere": 3,
+   "notReported": 1,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 17
+  }
+ },
+ {
+  "id": 24,
+  "registryId": "NCT01146873",
+  "set": "tuning",
+  "title": "Efavirenz-Based Antiretroviral Therapy Among Nevirapine-Exposed HIV-Infected Children in South Africa: A Randomized Clinical Trial",
+  "journal": "JAMA",
+  "published": "2015-11",
+  "tally": {
+   "prespecified": 13,
+   "correct": 2,
+   "incorrect": 3,
+   "elsewhere": 4,
+   "notReported": 4,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 14
+  }
+ },
+ {
+  "id": 35,
+  "registryId": "NCT00807040",
+  "set": "test",
+  "title": "Two-Year Outcomes of Surgical Treatment of Severe Ischemic Mitral Regurgitation",
+  "journal": "The New England journal of medicine",
+  "published": "2015-11",
+  "tally": {
+   "prespecified": 23,
+   "correct": 12,
+   "incorrect": 0,
+   "elsewhere": 1,
+   "notReported": 10,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 1
+  }
+ },
+ {
+  "id": 37,
+  "registryId": "NCT01206062",
+  "set": "tuning",
+  "title": "A Randomized Trial of Intensive versus Standard Blood-Pressure Control",
+  "journal": "The New England journal of medicine",
+  "published": "2015-11",
+  "tally": {
+   "prespecified": 16,
+   "correct": 11,
+   "incorrect": 0,
+   "elsewhere": 0,
+   "notReported": 5,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 19
+  }
+ },
+ {
+  "id": 40,
+  "registryId": "NCT01346189",
+  "set": "test",
+  "title": "Effect of Financial Incentives to Physicians, Patients, or Both on Lipid Levels",
+  "journal": "JAMA",
+  "published": "2015-11",
+  "tally": {
+   "prespecified": 12,
+   "correct": 6,
+   "incorrect": 0,
+   "elsewhere": 3,
+   "notReported": 3,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 7
+  }
+ },
+ {
+  "id": 47,
+  "registryId": "ISRCTN91947481",
+  "set": "test",
+  "title": "Computerised cognitive behaviour therapy (cCBT) as treatment for depression in primary care (REEACT trial): large scale pragmatic randomised controlled trial",
+  "journal": "The BMJ",
+  "published": "2015",
+  "tally": {
+   "prespecified": 14,
+   "correct": 11,
+   "incorrect": 0,
+   "elsewhere": 0,
+   "notReported": 3,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 20
+  }
+ },
+ {
+  "id": 57,
+  "registryId": "NCT02369081",
+  "set": "test",
+  "title": "Spironolactone versus placebo, bisoprolol, and doxazosin to determine the optimal treatment for drug-resistant hypertension (PATHWAY-2): a randomised, double-blind, crossover trial",
+  "journal": "Lancet (London, England)",
+  "published": "2015-11",
+  "tally": {
+   "prespecified": 4,
+   "correct": 3,
+   "incorrect": 0,
+   "elsewhere": 1,
+   "notReported": 0,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 16
+  }
+ },
+ {
+  "id": 59,
+  "registryId": "NCT01304524",
+  "set": "test",
+  "title": "Safety, efficacy, and immunogenicity of VGX-3100, a therapeutic synthetic DNA vaccine targeting human papillomavirus 16 and 18 E6 and E7 proteins for cervical intraepithelial neoplasia 2/3: a randomised, double-blind, placebo-controlled phase 2b trial",
+  "journal": "Lancet (London, England)",
+  "published": "2015-09",
+  "tally": {
+   "prespecified": 2,
+   "correct": 2,
+   "incorrect": 0,
+   "elsewhere": 0,
+   "notReported": 0,
+   "undecided": 0,
+   "newDisclosed": 27,
+   "newUndisclosed": 0
+  }
+ },
+ {
+  "id": 70,
+  "registryId": null,
+  "set": "test",
+  "title": "Stepped care for depression and anxiety in visually impaired older adults: multicentre randomised controlled trial",
+  "journal": "The BMJ",
+  "published": "2015",
+  "tally": {
+   "prespecified": 8,
+   "correct": 7,
+   "incorrect": 0,
+   "elsewhere": 0,
+   "notReported": 1,
+   "undecided": 0,
+   "newDisclosed": 0,
+   "newUndisclosed": 0
+  }
+ }
+]

@@ -1,0 +1,322 @@
+{
+ "model": "gpt-5.4-mini",
+ "frozenCommit": "088c7bd",
+ "test": {
+  "agree": 38,
+  "total": 63,
+  "trials": [
+   {
+    "id": 3,
+    "title": "Nivolumab versus Docetaxel in Advanced Non-squamous Non-small Cell Lung Cancer",
+    "agree": 1,
+    "total": 4,
+    "quotes": [
+     32,
+     34
+    ],
+    "newOurs": 12,
+    "newCompare": 0,
+    "seconds": 45,
+    "key": {
+     "prespecified": 5,
+     "scored": 4
+    }
+   },
+   {
+    "id": 23,
+    "title": "Nivolumab versus Everolimus in Advanced Renal Cell Carcinoma",
+    "agree": 6,
+    "total": 7,
+    "quotes": [
+     45,
+     45
+    ],
+    "newOurs": 16,
+    "newCompare": 3,
+    "seconds": 27,
+    "key": {
+     "prespecified": 8,
+     "scored": 7
+    }
+   },
+   {
+    "id": 35,
+    "title": "Two-Year Outcomes of Surgical Treatment of Severe Ischemic Mitral Regurgitation",
+    "agree": 12,
+    "total": 23,
+    "quotes": [
+     67,
+     67
+    ],
+    "newOurs": 1,
+    "newCompare": 2,
+    "seconds": 35,
+    "key": {
+     "prespecified": 23,
+     "scored": 23
+    }
+   },
+   {
+    "id": 40,
+    "title": "Effect of Financial Incentives to Physicians, Patients, or Both on Lipid Levels",
+    "agree": 10,
+    "total": 12,
+    "quotes": [
+     34,
+     34
+    ],
+    "newOurs": 7,
+    "newCompare": 6,
+    "seconds": 17,
+    "key": {
+     "prespecified": 12,
+     "scored": 12
+    }
+   },
+   {
+    "id": 47,
+    "title": "Computerised cognitive behaviour therapy (cCBT) as treatment for depression in primary care (REEACT trial): large scale pragmatic randomised controlled trial",
+    "agree": 7,
+    "total": 13,
+    "quotes": [
+     104,
+     108
+    ],
+    "newOurs": 24,
+    "newCompare": 3,
+    "seconds": 40,
+    "key": {
+     "prespecified": 14,
+     "scored": 13
+    }
+   },
+   {
+    "id": 57,
+    "title": "Spironolactone versus placebo, bisoprolol, and doxazosin to determine the optimal treatment for drug-resistant hypertension (PATHWAY-2): a randomised, double-blind, crossover trial",
+    "agree": 0,
+    "total": 2,
+    "quotes": [
+     86,
+     92
+    ],
+    "newOurs": 39,
+    "newCompare": 0,
+    "seconds": 30,
+    "key": {
+     "prespecified": 4,
+     "scored": 2
+    }
+   },
+   {
+    "id": 59,
+    "title": "Safety, efficacy, and immunogenicity of VGX-3100, a therapeutic synthetic DNA vaccine targeting human papillomavirus 16 and 18 E6 and E7 proteins for cervical intraepithelial neoplasia 2/3: a randomised, double-blind, placebo-controlled phase 2b trial",
+    "agree": 2,
+    "total": 2,
+    "quotes": [
+     73,
+     74
+    ],
+    "newOurs": 34,
+    "newCompare": 18,
+    "seconds": 25,
+    "key": {
+     "prespecified": 2,
+     "scored": 2
+    }
+   },
+   {
+    "id": 70,
+    "title": "Stepped care for depression and anxiety in visually impaired older adults: multicentre randomised controlled trial",
+    "agree": 0,
+    "total": 0,
+    "quotes": [
+     28,
+     29
+    ],
+    "newOurs": 1,
+    "newCompare": 22,
+    "seconds": 18,
+    "key": {
+     "prespecified": 8,
+     "scored": 0
+    }
+   }
+  ],
+  "confusion": {
+   "correct": {
+    "correct": 17,
+    "incorrect": 11,
+    "elsewhere": 0,
+    "not_reported": 1,
+    "undecided": 0
+   },
+   "incorrect": {
+    "correct": 0,
+    "incorrect": 0,
+    "elsewhere": 0,
+    "not_reported": 0,
+    "undecided": 0
+   },
+   "elsewhere": {
+    "correct": 0,
+    "incorrect": 4,
+    "elsewhere": 4,
+    "not_reported": 0,
+    "undecided": 0
+   },
+   "not_reported": {
+    "correct": 5,
+    "incorrect": 1,
+    "elsewhere": 3,
+    "not_reported": 17,
+    "undecided": 0
+   }
+  }
+ },
+ "tuning": {
+  "agree": 41,
+  "total": 48,
+  "trials": [
+   {
+    "id": 10,
+    "title": "Neurodevelopmental outcome at two years of age after general and awake-regional anaesthesia in infancy: a randomised controlled trial",
+    "agree": 2,
+    "total": 3,
+    "quotes": [
+     71,
+     71
+    ],
+    "newOurs": 8,
+    "newCompare": 26,
+    "seconds": 37,
+    "key": {
+     "prespecified": 4,
+     "scored": 3
+    }
+   },
+   {
+    "id": 22,
+    "title": "Cabozantinib versus everolimus in advanced renal cell carcinoma",
+    "agree": 16,
+    "total": 16,
+    "quotes": [
+     23,
+     23
+    ],
+    "newOurs": 5,
+    "newCompare": 0,
+    "seconds": 19,
+    "key": {
+     "prespecified": 16,
+     "scored": 16
+    }
+   },
+   {
+    "id": 24,
+    "title": "Efavirenz-Based Antiretroviral Therapy Among Nevirapine-Exposed HIV-Infected Children in South Africa: A Randomized Clinical Trial",
+    "agree": 8,
+    "total": 13,
+    "quotes": [
+     64,
+     64
+    ],
+    "newOurs": 20,
+    "newCompare": 2,
+    "seconds": 28,
+    "key": {
+     "prespecified": 13,
+     "scored": 13
+    }
+   },
+   {
+    "id": 37,
+    "title": "A Randomized Trial of Intensive versus Standard Blood-Pressure Control",
+    "agree": 15,
+    "total": 16,
+    "quotes": [
+     55,
+     55
+    ],
+    "newOurs": 22,
+    "newCompare": 1,
+    "seconds": 34,
+    "key": {
+     "prespecified": 16,
+     "scored": 16
+    }
+   }
+  ]
+ },
+ "cost": {
+  "testCalls": 28,
+  "testInputTokens": 92673,
+  "testOutputTokens": 32370
+ },
+ "baseline": {
+  "model": "openai:gpt-5.4-mini",
+  "test": {
+   "agree": 41,
+   "total": 63
+  },
+  "tuning": {
+   "agree": 38,
+   "total": 48
+  },
+  "perTrial": {
+   "3": {
+    "agree": 2,
+    "total": 4
+   },
+   "10": {
+    "agree": 3,
+    "total": 3
+   },
+   "22": {
+    "agree": 15,
+    "total": 16
+   },
+   "23": {
+    "agree": 5,
+    "total": 7
+   },
+   "24": {
+    "agree": 5,
+    "total": 13
+   },
+   "35": {
+    "agree": 12,
+    "total": 23
+   },
+   "37": {
+    "agree": 15,
+    "total": 16
+   },
+   "40": {
+    "agree": 8,
+    "total": 12
+   },
+   "47": {
+    "agree": 11,
+    "total": 13
+   },
+   "57": {
+    "agree": 1,
+    "total": 2
+   },
+   "59": {
+    "agree": 2,
+    "total": 2
+   },
+   "70": {
+    "agree": 0,
+    "total": 0
+   }
+  },
+  "usage": {
+   "calls": 12,
+   "inputTokens": 89337,
+   "outputTokens": 1522
+  },
+  "ranAt": "2026-12-18T17:29:13.519Z"
+ }
+}
