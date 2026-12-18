@@ -44,6 +44,7 @@ Do not add a greeting line, signature or date.`;
 export interface WriterResult {
   letter: string;
   problems: string[]; // failed checks; a letter with problems is shown with a warning
+  repaired?: boolean; // the first draft failed checks and a repair round fixed some or all of them
 }
 
 export async function runWriter(input: {
@@ -57,21 +58,41 @@ export async function runWriter(input: {
   const t = tally(input.comparison);
   const text = new Map(input.prespecified.map((p) => [p.id, p.text]));
   const rep = new Map(input.reported.map((r) => [r.id, `${r.measure} at ${r.timepoint}`]));
-  const issues = input.comparison.prespecified.filter((p) => p.verdict !== "correct");
+  const byVerdict = (v: string) => input.comparison.prespecified.filter((p) => p.verdict === v);
+  const line = (p: ComparerResult["prespecified"][number]) =>
+    `[${p.id}] ${text.get(p.id)}${p.difference && p.difference !== "none" ? ` (difference: ${p.difference.replace(/_/g, " ")})` : ""}. ${p.reason}`;
+  const group = (title: string, v: string) => {
+    const items = byVerdict(v);
+    return items.length ? [`${title} (${items.length}):`, ...items.map(line)] : [`${title}: none`];
+  };
   const prompt = [
     `TRIAL: ${input.title}`,
     `PRE-SPECIFIED OUTCOMES FROM: ${input.source}`,
     `PAPER: ${input.paper}`,
-    `COUNTS: ${t.prespecified} pre-specified outcomes; ${t.correct} correctly reported; ${t.incorrect} reported differently from how they were pre-specified; ` +
+    `COUNTS: ${t.prespecified} pre-specified outcomes in total; ${t.correct} correctly reported; ${t.incorrect} reported differently from how they were pre-specified; ` +
       `${t.elsewhere} reported only outside the main results; ${t.notReported} not reported; ${t.undecided} not assessed; ` +
       `${t.newDisclosed + t.newUndisclosed} outcomes added that were not pre-specified (${t.newUndisclosed} of them not declared as new).`,
-    "PROBLEMS:",
-    ...issues.map((p) => `[${p.id}] ${text.get(p.id)}: ${p.verdict.replace("_", " ")}${p.difference && p.difference !== "none" ? ` (${p.difference.replace(/_/g, " ")})` : ""}. ${p.reason}`),
+    "",
+    ...group("REPORTED DIFFERENTLY FROM PRE-SPECIFIED", "incorrect"),
+    ...group("REPORTED ONLY OUTSIDE THE MAIN RESULTS", "elsewhere"),
+    ...group("NOT REPORTED", "not_reported"),
+    "ADDED, NOT DECLARED AS NEW (examples):",
     ...input.comparison.newOutcomes.filter((x) => x.verdict === "new_undisclosed").slice(0, 8)
-      .map((x) => `[${x.reportedId}] ${rep.get(x.reportedId)}: added, not declared as new`),
+      .map((x) => `[${x.reportedId}] ${rep.get(x.reportedId)}`),
+    "",
+    "Describe each outcome only under its own group. Start by stating the total number of pre-specified outcomes.",
   ].join("\n");
-  const out = await generateStructured({ model, system: SYSTEM, prompt, schema: Schema, maxOutputTokens: 2000, agent: "Writer" });
-  return { letter: out.letter.trim(), problems: checkLetter(out.letter, input.comparison, input.reported, t) };
+  let out = await generateStructured({ model, system: SYSTEM, prompt, schema: Schema, maxOutputTokens: 2000, agent: "Writer" });
+  let problems = checkLetter(out.letter, input.comparison, input.reported, t);
+  let repaired = false;
+  if (problems.length) {
+    // one repair round: the failed checks go back to the writer as feedback
+    const fix = `${prompt}\n\nYOUR PREVIOUS DRAFT:\n${out.letter}\n\nIT FAILED THESE CHECKS:\n${problems.map((p) => `- ${p}`).join("\n")}\nRewrite the letter so that every check passes.`;
+    const second = await generateStructured({ model, system: SYSTEM, prompt: fix, schema: Schema, maxOutputTokens: 2000, agent: "Writer (repair)" });
+    const p2 = checkLetter(second.letter, input.comparison, input.reported, t);
+    if (p2.length < problems.length) { out = second; problems = p2; repaired = true; }
+  }
+  return { letter: out.letter.trim(), problems, repaired };
 }
 
 const VERDICT_WORDS: Record<string, RegExp> = {

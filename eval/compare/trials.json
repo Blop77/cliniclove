@@ -1,14 +1,14 @@
 [
-  {"id": 3, "pmcid": "PMC5705936", "source": "protocol"},
-  {"id": 10, "pmcid": "PMC5023520", "source": "registry"},
-  {"id": 22, "pmcid": "PMC5024539", "source": "protocol"},
-  {"id": 23, "pmcid": "PMC5719487", "source": "protocol"},
-  {"id": 24, "pmcid": "PMC4655876", "source": "registry"},
-  {"id": 35, "pmcid": "PMC4908819", "source": "protocol"},
-  {"id": 37, "pmcid": "PMC4689591", "source": "protocol"},
-  {"id": 40, "pmcid": "PMC5509443", "source": "protocol"},
-  {"id": 47, "pmcid": "PMC4641883", "source": "registry"},
-  {"id": 57, "pmcid": "PMC4655321", "source": "unknown"},
-  {"id": 59, "pmcid": "PMC4888059", "source": "registry"},
-  {"id": 70, "pmcid": "PMC4655616", "source": "registry"}
+  {"id": 3, "pmcid": "PMC5705936", "source": "protocol", "registryId": "NCT01673867"},
+  {"id": 10, "pmcid": "PMC5023520", "source": "registry", "registryId": "NCT00756600"},
+  {"id": 22, "pmcid": "PMC5024539", "source": "protocol", "registryId": "NCT01865747"},
+  {"id": 23, "pmcid": "PMC5719487", "source": "protocol", "registryId": "NCT01668784"},
+  {"id": 24, "pmcid": "PMC4655876", "source": "registry", "registryId": "NCT01146873"},
+  {"id": 35, "pmcid": "PMC4908819", "source": "protocol", "registryId": "NCT00807040"},
+  {"id": 37, "pmcid": "PMC4689591", "source": "protocol", "registryId": "NCT01206062"},
+  {"id": 40, "pmcid": "PMC5509443", "source": "protocol", "registryId": "NCT01346189"},
+  {"id": 47, "pmcid": "PMC4641883", "source": "registry", "registryId": "ISRCTN91947481"},
+  {"id": 57, "pmcid": "PMC4655321", "source": "unknown", "registryId": "NCT02369081"},
+  {"id": 59, "pmcid": "PMC4888059", "source": "registry", "registryId": "NCT01304524"},
+  {"id": 70, "pmcid": "PMC4655616", "source": "registry", "registryId": null}
 ]

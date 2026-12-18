@@ -30,6 +30,8 @@ export interface PaperFigure {
 export interface Paper {
   pmcid: string;
   title: string;
+  journal?: string;
+  published?: string; // "2015-11" (first publication date found in the record)
   abstract: string;
   sections: PaperSection[];
   tables: PaperTable[];
@@ -142,9 +144,15 @@ export function parseJats(xml: string, pmcid: string): Paper {
     };
   });
 
+  const journalNode = front && find([front], "journal-title");
+  const pubDate = front && findAll([front], "pub-date")[0];
+  const part = (tag: string) => { const n = pubDate && find([pubDate], tag); return n ? plain(n) : ""; };
+  const year = part("year"), month = part("month");
   return {
     pmcid,
     title: titleNode ? plain(titleNode) : "",
+    journal: journalNode ? plain(journalNode) : undefined,
+    published: year ? (month ? `${year}-${month.padStart(2, "0")}` : year) : undefined,
     abstract: abstractNode ? clean(textOf(abstractNode, new Set(["title", "label"]))) : "",
     sections,
     tables,

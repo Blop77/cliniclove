@@ -1,26 +1,77 @@
 @import "tailwindcss";
 
+/* ClinicLove: a calm, editorial research instrument. One verdict palette used everywhere. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --paper: #fbfaf6;
+  --card: #ffffff;
+  --ink: #1c1b19;
+  --muted: #6b675f;
+  --line: #e6e2d8;
+  --accent: #2f4a7a;
+
+  --v-correct: #1d7a55;
+  --v-correct-bg: #e5f3ec;
+  --v-incorrect: #b45309;
+  --v-incorrect-bg: #fcefdc;
+  --v-elsewhere: #4b62a8;
+  --v-elsewhere-bg: #e8ecf8;
+  --v-missing: #b42318;
+  --v-missing-bg: #fbe6e4;
+  --v-added: #7a5a12;
+  --v-added-bg: #f5edd5;
+  --v-undecided: #6b675f;
+  --v-undecided-bg: #eeece6;
+}
+
+[data-theme="dark"] {
+  --paper: #14161a;
+  --card: #1b1e23;
+  --ink: #ece9e2;
+  --muted: #a19c92;
+  --line: #2d3138;
+  --accent: #9db4e6;
+
+  --v-correct: #5cc79a;
+  --v-correct-bg: #183528;
+  --v-incorrect: #f0a24a;
+  --v-incorrect-bg: #3a2a14;
+  --v-elsewhere: #96a9e8;
+  --v-elsewhere-bg: #232a42;
+  --v-missing: #f08a80;
+  --v-missing-bg: #3d1e1c;
+  --v-added: #d9b75a;
+  --v-added-bg: #352d16;
+  --v-undecided: #a19c92;
+  --v-undecided-bg: #2a2c30;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html { background: var(--paper); color: var(--ink); color-scheme: light; }
+html[data-theme="dark"] { color-scheme: dark; }
+body { font-family: var(--font-sans), system-ui, sans-serif; }
+
+::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes pulse-dot { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+.pulse-dot { animation: pulse-dot 1.1s ease-in-out infinite; }
+@keyframes draw { from { stroke-dashoffset: var(--len, 300); } to { stroke-dashoffset: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+mark.quote { background: color-mix(in srgb, var(--v-added) 22%, transparent); color: inherit; padding: 0 2px; border-radius: 3px; }

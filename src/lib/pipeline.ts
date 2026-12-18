@@ -11,9 +11,11 @@ import { applyLocation, runComparer, type PrespecifiedOutcome } from "../agents/
 import { runLocator } from "../agents/locator";
 import { runWriter, tally } from "../agents/writer";
 import { usageTotals } from "./structured";
+import { makeExcerpt, type Excerpt } from "./evidence";
+import type { Located } from "../agents/locator";
 
 export type TraceEvent =
-  | { type: "step"; agent: string; status: "start" | "done" | "error"; message: string; ms?: number; data?: unknown }
+  | { type: "step"; agent: string; status: "start" | "done" | "error" | "skipped"; message: string; t: number; ms?: number; data?: unknown }
   | { type: "result"; data: RunResult }
   | { type: "error"; message: string };
 
@@ -21,12 +23,19 @@ export interface RunInput {
   nctId?: string;
   paper?: string; // PMCID, PMID or DOI; if empty, the registry's linked RESULT publication is used
   pastedOutcomes?: string; // outcomes copied from a protocol; replaces the registry's outcomes
+  prespecified?: { outcomes: PrespecifiedOutcome[]; source: string }; // an already-split list (used for the COMPare replays)
 }
 
 export interface RunResult {
-  trial: { title: string; nctId?: string; sourceUrl?: string; warnings: string[] };
+  trial: {
+    title: string; nctId?: string; sourceUrl?: string; warnings: string[];
+    startDate?: string; firstPosted?: string; lastUpdatePosted?: string;
+  };
   source: string;
-  paper: { pmcid: string; title: string };
+  paper: { pmcid: string; title: string; journal?: string; published?: string; url: string };
+  located: Located[];
+  evidence: Record<string, Excerpt[]>; // "R3" -> excerpts for a reported outcome; "P1" -> the locator's table/figure
+  trace: TraceEvent[];
   prespecified: PrespecifiedOutcome[];
   reported: Awaited<ReturnType<typeof runPaperAgent>>;
   comparison: Awaited<ReturnType<typeof runComparer>>;
@@ -39,15 +48,18 @@ export interface RunResult {
 export async function runPipeline(input: RunInput, model: LanguageModel, emit: (e: TraceEvent) => void): Promise<RunResult> {
   const t0 = Date.now();
   const startUsage = { ...usageTotals };
+  const trace: TraceEvent[] = [];
+  const outer = emit;
+  emit = (e) => { if (e.type === "step") trace.push(e); outer(e); };
   async function step<T>(agent: string, message: string, fn: () => Promise<T>, summary: (r: T) => string, data?: (r: T) => unknown): Promise<T> {
     const s = Date.now();
-    emit({ type: "step", agent, status: "start", message });
+    emit({ type: "step", agent, status: "start", message, t: s - t0 });
     try {
       const r = await fn();
-      emit({ type: "step", agent, status: "done", message: summary(r), ms: Date.now() - s, data: data?.(r) });
+      emit({ type: "step", agent, status: "done", message: summary(r), t: Date.now() - t0, ms: Date.now() - s, data: data?.(r) });
       return r;
     } catch (e) {
-      emit({ type: "step", agent, status: "error", message: (e as Error).message, ms: Date.now() - s });
+      emit({ type: "step", agent, status: "error", message: (e as Error).message, t: Date.now() - t0, ms: Date.now() - s });
       throw e;
     }
   }
@@ -58,18 +70,24 @@ export async function runPipeline(input: RunInput, model: LanguageModel, emit: (
       (r) => `${r.outcomes.length} registered outcome entries, ${r.references.length} linked publications`, (r) => r);
   }
 
-  let entries: RegisteredOutcome[];
+  let entries: RegisteredOutcome[] = [];
   let source: string;
-  if (input.pastedOutcomes?.trim()) {
+  if (input.prespecified) {
+    source = input.prespecified.source;
+  } else if (input.pastedOutcomes?.trim()) {
     entries = parsePasted(input.pastedOutcomes);
     source = "outcomes pasted from the protocol";
   } else if (record) {
     entries = record.outcomes;
     source = `ClinicalTrials.gov ${record.nctId} (current record)`;
   } else throw new Error("Give a ClinicalTrials.gov ID or paste the pre-specified outcomes.");
-  if (entries.length === 0) throw new Error("No pre-specified outcomes to check.");
+  if (!input.prespecified && entries.length === 0) throw new Error("No pre-specified outcomes to check.");
 
-  const split = await step("Registry agent", `Splitting ${entries.length} entries into single outcomes`, () => runRegistryAgent(entries, model),
+  let split: { outcomes: PrespecifiedOutcome[]; problems: string[] };
+  if (input.prespecified) {
+    split = { outcomes: input.prespecified.outcomes, problems: [] };
+    emit({ type: "step", agent: "Registry agent", status: "skipped", message: `Using ${split.outcomes.length} outcomes already split: ${source}`, t: Date.now() - t0, data: split });
+  } else split = await step("Registry agent", `Splitting ${entries.length} entries into single outcomes`, () => runRegistryAgent(entries, model),
     (r) => `${r.outcomes.length} outcomes (${r.outcomes.filter((o) => o.kind === "primary").length} primary)` + (r.problems.length ? `; ${r.problems.length} fixed in code` : ""), (r) => r);
 
   let paperRef = input.paper?.trim();
@@ -88,20 +106,36 @@ export async function runPipeline(input: RunInput, model: LanguageModel, emit: (
   const comparison = await step("Comparer", "Matching pre-specified outcomes to reported ones", () => runComparer(split.outcomes, reported.outcomes, model),
     (r) => `${r.prespecified.filter((p) => p.reportedIds.length).length}/${r.prespecified.length} matched; ${r.newOutcomes.length} added outcomes`, (r) => r);
 
-  await step("Locator", "Checking the results tables and figures for each pre-specified outcome", async () => {
+  const located = await step("Locator", "Checking the results tables and figures for each pre-specified outcome", async () => {
     const located = await runLocator(paper, split.outcomes, model);
     comparison.prespecified = comparison.prespecified.map((p) => applyLocation(p, located.find((l) => l.prespecifiedId === p.id)?.location ?? null));
     return located;
   }, (r) => `${r.filter((l) => l.location).length} outcomes found in a results table or figure (quotes verified)`, (r) => r);
 
   const letter = await step("Writer", "Drafting a letter to the editor", () => runWriter({
-    title: record?.title || paper.title, source, paper: paper.pmcid, prespecified: split.outcomes, reported: reported.outcomes, comparison,
-  }, model), (r) => (r.problems.length ? `draft with ${r.problems.length} failed check(s)` : "draft passed all checks"), (r) => r);
+    title: paper.title || record?.title || "", source, paper: paper.pmcid, prespecified: split.outcomes, reported: reported.outcomes, comparison,
+  }, model), (r) => (r.problems.length ? `draft with ${r.problems.length} failed check(s)` : r.repaired ? "first draft failed checks; repaired draft passes all" : "draft passed all checks"), (r) => r);
+
+  const evidence: RunResult["evidence"] = {};
+  for (const o of reported.outcomes) {
+    const ex = o.evidence.map((e) => makeExcerpt(paper, e.location, e.quote)).filter((x): x is Excerpt => !!x);
+    if (ex.length) evidence[o.id] = ex;
+  }
+  for (const l of located) {
+    const ex = l.location ? makeExcerpt(paper, l.location, l.quote) : null;
+    if (ex) evidence[l.prespecifiedId] = [ex];
+  }
 
   const result: RunResult = {
-    trial: { title: record?.title || paper.title, nctId: record?.nctId, sourceUrl: record?.sourceUrl, warnings: record?.warnings ?? [] },
+    trial: {
+      title: record?.title || paper.title, nctId: record?.nctId, sourceUrl: record?.sourceUrl, warnings: record?.warnings ?? [],
+      startDate: record?.startDate, firstPosted: record?.firstPosted, lastUpdatePosted: record?.lastUpdatePosted,
+    },
     source,
-    paper: { pmcid: paper.pmcid, title: paper.title },
+    paper: { pmcid: paper.pmcid, title: paper.title, journal: paper.journal, published: paper.published, url: paper.sourceUrl },
+    located,
+    evidence,
+    trace,
     prespecified: split.outcomes,
     reported,
     comparison,
