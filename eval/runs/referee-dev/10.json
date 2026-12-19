@@ -1,0 +1,1222 @@
+{
+  "trial": {
+    "id": 10,
+    "pmcid": "PMC5023520",
+    "source": "registry",
+    "registryId": "NCT00756600"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 26,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Bayley-III cognitive composite score",
+        "timepoint": "2 years of age",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The secondary outcome is neurodevelopmental outcome at two years of age and is reported here."
+          },
+          {
+            "location": "sec-8",
+            "quote": "The main outcome for the analysis at 2 years of age was pre-specified to be the composite cognitive score of the Bayley-III."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Cognitive, CompositeScore | 238, 98·6 (14·2) | 294, 98·2 (14·7)"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "CognitiveComposite score | APP multiple imputation | 0·169 | 1·26 | −2·30 | 2·64"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 4,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III cognitive scaled score",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The components of the Bayley-III are reported as scaled scores and as composite scores."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Cognitive, Scaled Score | 238, 9·7 (2·8) | 294, 9·6 (2·9)"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III receptive language scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Receptive Language,Scaled Score | 236, 8·7 (2·9) | 285, 8·6 (2·9)"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III expressive language scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Expressive LanguageScaled Score | 235, 9·3 (2·9) | 290, 9·3 (3·0)"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III language composite score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Language, CompositeScore | 235, 94·6 (15·4) | 285, 94·0 (15·6)"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Languagecomposite score | APP multiple imputation | 1·146 | 1·39 | −1·59 | 3·88"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III fine motor scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-7",
+            "quote": "The Bayley-III has cognitive, language and motor scales."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Fine Motor, ScaledScore | 234, 10·5 (2·7) | 287, 10·4 (2·7)"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III gross motor scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-7",
+            "quote": "The Bayley-III has cognitive, language and motor scales."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Gross Motor, ScaledScore | 234, 8·8 (2·4) | 279, 8·7 (2·6)"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III motor composite score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Motor, Composite Score | 232, 98·3 (13·2) | 274, 97·9 (13·4)"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Motorcomposite score | APP multiple imputation | 0·598 | 1·20 | −1·77 | 2·97"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III social-emotional scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Social Emotional, ScaledScore | 218, 9·5 (3·8) | 267, 9·1 (3·7)"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III social-emotional composite score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Social Emotional,Composite Score | 218, 97·4 (19·0) | 267, 95·4 (18·3)"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Socialemotionalcomposite score | APP multiple imputation | 1·005 | 2·09 | −3·12 | 5·13"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III communication scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Communication ScaledScore | 233, 9·7 (2·9) | 291, 9·6 (2·9)"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III community use scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Community Use ScaledScore | 233, 9·8 (2·8) | 291, 9·9 (2·7)"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III functional pre-academics scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Functional Pre-Academics Scaled Score | 233, 9·0 (3·0) | 291, 9·2 (2·9)"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III home living scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Home Living ScaledScore | 233, 9·9 (2·8) | 291, 10·1 (2·7)"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III health and safety scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Health and Safety ScaledScore | 233, 9·0 (2·8) | 291, 9·3 (2·7)"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III leisure scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Leisure Scaled Score | 233, 9·4 (3·0) | 291, 9·9 (2·8)"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III self-care scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Self-Care Scaled Score | 233, 6·8 (2·6) | 291, 6·6 (2·5)"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III self-direction scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Self-Direction ScaledScore | 233, 9·7 (3·2) | 291, 10·0 (3·2)"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III social scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Social Scaled Score | 233, 9·3 (2·9) | 291, 9·5 (2·8)"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III motor scaled score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Motor Scaled Score | 233, 9·8 (3·2) | 291, 10·0 (2·9)"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III adaptive behaviour composite score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Adaptive BehaviourComposite Score | 233, 93·1 (15·6) | 291, 94·3 (14·7)"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Adaptivebehaviourcomposite score | APP multiple imputation | −0·893 | 1·34 | −3·52 | 1·73"
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "MacArthur-Bates Vocabulary Production Score",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III and the age-adjusted Vocabulary Production Score from the MacArthur-Bates."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "MacArthur BatesPercentile Score | 195, 32·4 (27·9) | 247, 34·7 (28·7)"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "MacArthurBates PercentileScore | APP multiple imputation | −1·811 | 3·06 | −7·85 | 4·23"
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Cerebral palsy diagnosis",
+        "timepoint": "2 years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Diagnosis of cerebral palsy was another pre-specified secondary outcome"
+          },
+          {
+            "location": "tbl-5",
+            "quote": "Child has CerebralPalsy | 1 (<1%) | 4 (1%) | 1 (0%) | 4 (1%)"
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Hearing defect",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "Child has a hearingDefect |  |  |  | "
+          },
+          {
+            "location": "tbl-5",
+            "quote": "Conductive | 9 (3%) | 6 (2%) | 9 (2%) | 6 (2%)"
+          }
+        ],
+        "id": "R24",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Hearing aid use",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "Child has a hearingaid | 1 (8%) | 3 (25%) | 2 (15%) | 3 (23%)"
+          }
+        ],
+        "id": "R25",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Legal blindness",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "Child is legallyblind (<6/60 in botheyes) | 1 (2%) | 0 | 1 (2%) | 0"
+          }
+        ],
+        "id": "R26",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Autism spectrum disorder diagnosis",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "The child hasAutism SpectrumDisorder | 2 (1%) | 0 | 2 (1%) | 0"
+          }
+        ],
+        "id": "R27",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Proportion of children one standard deviation below the age mean on the cognitive composite score",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Risk ratios with 95% confidence intervals were reported for the proportion of individuals that fall below one and two SDs of the composite cognitive score."
+          },
+          {
+            "location": "sec-10",
+            "quote": "There was no evidence for a difference between groups in the proportion of children one or two SDs below the age mean on the cognitive composite score (appendix)."
+          }
+        ],
+        "id": "R28",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Proportion of children two standard deviations below the age mean on the cognitive composite score",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Risk ratios with 95% confidence intervals were reported for the proportion of individuals that fall below one and two SDs of the composite cognitive score."
+          },
+          {
+            "location": "sec-10",
+            "quote": "There was no evidence for a difference between groups in the proportion of children one or two SDs below the age mean on the cognitive composite score (appendix)."
+          }
+        ],
+        "id": "R29",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Blood glucose level",
+        "timepoint": "after anesthetic induction",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Serum glucose was measured after anesthetic induction."
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Median (IQR)Blood glucose level (mmol/L) | 5·4 (4·7–6·1) | 5·5 (4·8–6·4) | 5·4 (4·7–6·2) | 5·5 (4·8–6·4)"
+          }
+        ],
+        "id": "R30",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Rescue glucose given intravenously",
+        "timepoint": "after anesthetic induction",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Serum glucose was measured after anesthetic induction."
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Rescue glucose given IV | 2 (1%) | 4 (1%) | 2 (1%) | 4 (1%)"
+          }
+        ],
+        "id": "R31",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Need for fluid bolus for hypotension",
+        "timepoint": "during anaesthesia",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "If the blood pressure fell >20% below baseline an intravenous bolus fluid was administered and vasoactive drugs given if deemed necessary."
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Need for fluid bolus for hypotension | 15 (5%) | 59 (17%) | 21 (6%) | 59 (17%)"
+          }
+        ],
+        "id": "R32",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Vasoactive drugs given (including atropine)",
+        "timepoint": "during anaesthesia",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "If the blood pressure fell >20% below baseline an intravenous bolus fluid was administered and vasoactive drugs given if deemed necessary."
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Vasoactive drugs given (including atropine) | 4 (1%) | 17 (5%) | 6 (2%) | 17 (5%)"
+          }
+        ],
+        "id": "R33",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Duration of surgery",
+        "timepoint": "during anaesthesia",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Median (IQR)Duration of surgery (mins) | 26·0 (19·0–35·0) | 28·0 (20·0–40·0) | 28·0 (20·0–38·0) | 28·0 (20·0–40·0)"
+          }
+        ],
+        "id": "R34",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Duration of sevoflurane exposure",
+        "timepoint": "during anaesthesia",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Heart rate, blood pressure, oxygen saturation and (where applicable) expired sevoflurane concentrations were recorded every five minutes."
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Median (IQR) Duration of sevofluraneexposure (mins) | NA | 54.0 (41.0–70.0) | 42.0 (31.0–62.5)** | 54.0 (41.0–70.0)"
+          }
+        ],
+        "id": "R35",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "End tidal sevoflurane concentration",
+        "timepoint": "during anaesthesia",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Heart rate, blood pressure, oxygen saturation and (where applicable) expired sevoflurane concentrations were recorded every five minutes."
+          },
+          {
+            "location": "tbl-1",
+            "quote": "End tidal sevoflurane concentration (%) | NA | 2·6 (0·7) | 2·3 (0·8)** | 2·6 (0·7)"
+          }
+        ],
+        "id": "R36",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Total concentration x hours of sevoflurane",
+        "timepoint": "during anaesthesia",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Total concentration x hours per | NA | 2·6 (1·1) | 1·9 (1·0)** | 2·6 (1·1)"
+          }
+        ],
+        "id": "R37",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Any significant apnoea to 12 hours postoperative",
+        "timepoint": "12 hours postoperative",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Any significant apnoea to 12hrs postop*** | 6 (2%) | 15 (4%) | 10 (3%) | 15 (4%)"
+          }
+        ],
+        "id": "R38",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Location of two year assessment at hospital",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Location of two yearassessment at hospital | 204 (96%) | 240 (94%) | 250 (95%) | 241 (94%)"
+          }
+        ],
+        "id": "R39",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Corrected age at assessment",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Corrected age at assessment(weeks) | 108·9 (13·0) | 108 (9·8) | 108·7 (12·5) | 108 (9·8)"
+          }
+        ],
+        "id": "R40",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Number of hospitalisations since inguinal herniorrhaphy operation",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Number of hospitalisationssince inguinal herniorrhaphyoperation |  |  |  | "
+          }
+        ],
+        "id": "R41",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Number of anaesthetics since inguinal herniorrhaphy operation",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Number of anaesthetics sinceinguinal herniorrhaphyoperation |  |  |  | "
+          }
+        ],
+        "id": "R42",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child had a head injury that involved the loss of consciousness",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Child had a head injury thatinvolved the loss ofconsciousness | 7 (3%) | 4 (1%) | 7 (2%) | 4 (1%)"
+          }
+        ],
+        "id": "R43",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child has an acquired brain injury",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Child has an acquired brainInjury | 1 (0%) | 1 (0%) | 1 (0%) | 1 (0%)"
+          }
+        ],
+        "id": "R44",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child has any malformations",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Child has any malformations |  |  |  | "
+          }
+        ],
+        "id": "R45",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child has any chronic illness",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Child has any chronic illness | 42 (17%) | 43 (14%) | 50 (16%) | 43 (14%)"
+          }
+        ],
+        "id": "R46",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child had any prescribed medication for two months or longer",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Child had any prescribedmedication for two months orlonger | 43 (17%) | 50 (16%) | 93 (17%) | 59 (19%)"
+          }
+        ],
+        "id": "R47",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child had febrile seizures following the hernia repair",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Child had febrile seizuresfollowing the hernia repair | 8 (3%) | 9 (3%) | 10 (3%) | 9 (3%)"
+          }
+        ],
+        "id": "R48",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child had other seizures following the hernia repair",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Child had other seizuresfollowing the hernia repair | 1 (<1%) | 4 (1%) | 1 (<1%) | 4 (1%)"
+          }
+        ],
+        "id": "R49",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child has had an intervention for neurodevelopmental issues since the inguinal herniorrhaphy operation",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "The child has had anintervention forneurodevelopmental issuessince the inguinalherniorrhaphy operation | 46 (19%) | 55 (18%) | 54 (18%) | 55 (18%)"
+          }
+        ],
+        "id": "R50",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Child attends play group/child care on a regular basis",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Child attends play group/childCare on a regular basis | 147 (60%) | 177 (58%) | 186 (61%) | 178 (58%)"
+          }
+        ],
+        "id": "R51",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Height",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Height (cm) | 86·6 (5·5) | 86·9 (4·9) | 86·4 (5·2) | 86·9 (4·9)"
+          }
+        ],
+        "id": "R52",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Weight",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Weight (kg) | 12·6 (2·0) | 12·6 (1·9) | 12·6 (2·0) | 12·6 (1·9)"
+          }
+        ],
+        "id": "R53",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Head circumference",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Head circumference (cm) | 49·1 (2·1) | 48·8 (2·2) | 49·0 (2·0) | 48·8 (2·2)"
+          }
+        ],
+        "id": "R54",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Arm circumference",
+        "timepoint": "2 years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Arm circumference (cm) | 16·4 (2·0) | 16·1 (1·8) | 16·4 (2·0) | 16·1 (1·8)"
+          }
+        ],
+        "id": "R55",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      }
+    ],
+    "quotesChecked": 84,
+    "quotesVerified": 82
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "The prespecified primary outcome is WPPSI-III full scale IQ at 5 years corrected age, but the paper reports Bayley-III cognitive outcomes at 2 years rather than the same test or timepoint."
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1",
+          "R2",
+          "R28",
+          "R29"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "The prespecified Bayley neurodevelopmental scale at 2 years matches the paper’s Bayley-III cognitive composite/scaled score and related threshold versions at the same age, but the paper uses Bayley-III cognitive measures rather than a directly named Bayley neurodevelopmental scale. Referee: The evidence reports Bayley-III at 2 years and specifically gives the cognitive composite score, which matches the pre-specified neurodevelopmental outcome at two years. The table and statistical methods confirm the composite cognitive score was the planned 2-year Bayley-III measure, so this is not a switch.",
+        "location": "tbl-3"
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R38"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Both refer to postoperative apnea frequency/significant apnea measured up to 12 hours after surgery.",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S3",
+        "verdict": "incorrect",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "The paper reports apnea occurrence/frequency but does not report distinct apnea characteristics such as duration, severity, or other descriptive features.",
+        "location": "tbl-1"
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R3",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R4",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R5",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R6",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R7",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R8",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R9",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R10",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R11",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R12",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R13",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R15",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R16",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R17",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R18",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R19",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R20",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R21",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R22",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R23",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R24",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R25",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R26",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R27",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R30",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R31",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R32",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R33",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R34",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R35",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R36",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R37",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": []
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "tbl-3",
+      "quote": "Table 3: Descriptive statistics Bayley-III and Macarthur-Bates Scores by group"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": "tbl-1",
+      "quote": "Any significant apnoea to 12hrs postop***"
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": "tbl-1",
+      "quote": "Any significant apnoea to 12hrs postop***"
+    }
+  ],
+  "rulings": [
+    {
+      "id": "S1",
+      "kind": "switched",
+      "before": "incorrect",
+      "reason": "The evidence reports Bayley-III at 2 years and specifically gives the cognitive composite score, which matches the pre-specified neurodevelopmental outcome at two years. The table and statistical methods confirm the composite cognitive score was the planned 2-year Bayley-III measure, so this is not a switch.",
+      "evidenceUsed": [
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "after": "correct",
+      "applied": true,
+      "difference": "none",
+      "sameOutcome": true
+    },
+    {
+      "id": "S3",
+      "kind": "switched",
+      "before": "incorrect",
+      "reason": "The pre-specified outcome is characteristics of apnea in the post-operative period, but the reported item is only ‘any significant apnoea to 12hrs postop,’ which is a single binary thresholded event rather than the full characteristics of apnea. The evidence does not show the specified broader outcome was reported as such.",
+      "evidenceUsed": [
+        "E1"
+      ],
+      "after": "incorrect",
+      "applied": false,
+      "difference": "different_threshold",
+      "sameOutcome": false
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "beforeReferee": "incorrect",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S2",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "incorrect",
+      "beforeReferee": "incorrect",
+      "compare": "not_reported",
+      "scored": true
+    }
+  ]
+}

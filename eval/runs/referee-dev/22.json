@@ -1,0 +1,1290 @@
+{
+  "trial": {
+    "id": 22,
+    "pmcid": "PMC5024539",
+    "source": "protocol",
+    "registryId": "NCT01865747"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 25,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "progression-free survival",
+        "timepoint": "first 375 randomized patients / primary endpoint analysis; every 8 weeks during first 12 months, then every 12 weeks thereafter",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "The primary endpoint was duration of progression-free survival"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Tumor response and progression were assessed... on all patients at screening, every 8 weeks after randomization during the first 12 months, and every 12 weeks thereafter."
+          },
+          {
+            "location": "sec-10",
+            "quote": "The estimated median progression-free survival was 7.4 months... with cabozantinib and 3.8 months... with everolimus."
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "overall survival",
+        "timepoint": "prespecified interim analysis at time of primary endpoint analysis; 202 deaths",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary efficacy endpoints were duration of overall survival and objective response rate."
+          },
+          {
+            "location": "sec-10",
+            "quote": "At the prespecified interim analysis of overall survival, 202 deaths had occurred in the overall survival population."
+          },
+          {
+            "location": "sec-10",
+            "quote": "A trend for increased overall survival with cabozantinib was observed"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "objective response rate",
+        "timepoint": "first 375 randomized patients; assessed by independent review",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary efficacy endpoints were duration of overall survival and objective response rate."
+          },
+          {
+            "location": "sec-10",
+            "quote": "Cabozantinib was associated with a significant improvement in objective response rate, as assessed by independent review, in the first 375 randomized patients"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "partial response",
+        "timepoint": "first 375 randomized patients",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "partial responses in 21% [n=40] of patients with cabozantinib vs. 5% [n=9] with everolimus"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "stable disease",
+        "timepoint": "best overall response in first 375 randomized patients",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Best response of stable disease occurred in 116 patients (62%) in each group"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "progressive disease as best response",
+        "timepoint": "best overall response in first 375 randomized patients",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "progressive disease occurred in 26 patients (14%) with cabozantinib vs. 51 patients (27%) with everolimus."
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "progression-free survival",
+        "timepoint": "supportive analysis using investigator assessment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "The results were similar in a supportive analysis using investigator-assessment of progression-free survival"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "progression-free survival",
+        "timepoint": "prespecified subgroups defined by number of prior VEGFR inhibitor therapies and MSKCC risk categories",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "A progression-free survival benefit associated with cabozantinib was consistently observed in prespecified subgroups defined by the number of prior VEGFR inhibitor therapies and by MSKCC risk categories"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "progression-free survival",
+        "timepoint": "post-hoc subgroup of patients who received sunitinib as their only prior VEGFR inhibitor",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "In a post-hoc analysis of a subgroup of patients who received sunitinib as their only prior VEGFR inhibitor (N=153), the estimated median progression-free survival was 9.1 months with cabozantinib and 3.7 months with everolimus"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "objective response",
+        "timepoint": "subgroup of patients who received sunitinib as their only prior VEGFR inhibitor",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "objective responses occurred in 17 of 76 patients with cabozantinib (22%) and 2 of 77 patients with everolimus (3%)."
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "adverse events, any grade",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "The incidence of adverse events (any grade) regardless of causality was 100% with cabozantinib and 99% with everolimus"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "adverse events, grade 3 or 4",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Adverse events (grade 3 or 4, regardless of causality) were reported in 74% of cabozantinib patients and 65% of everolimus patients."
+          },
+          {
+            "location": "sec-11",
+            "quote": "the incidence of adverse events of grade 3 or 4 was 74% with cabozantinib and 65% with everolimus"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "treatment discontinuation due to adverse events",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Discontinuation of study treatment for adverse events occurred in 9.1% of cabozantinib patients and 10% of everolimus patients."
+          },
+          {
+            "location": "sec-11",
+            "quote": "The rate of treatment discontinuation due to adverse events not related to RCC was 9.1% (n=30) and 10% (n=33)"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "median duration of treatment",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "The median duration of treatment was 7.6 months among patients who received cabozantinib and 4.0 months among patients who received everolimus."
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "dose reductions",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "Dose reductions occurred in 199 patients (60%) treated with cabozantinib, and in 82 patients (26%) treated with everolimus."
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "diarrhea",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Diarrhea | 244 (74) | 38 (11) | 88 (27) | 7 (2)"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "fatigue",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Fatigue | 186 (56) | 30 (9) | 146 (45) | 22 (7)"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "nausea",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Nausea | 164 (50) | 12 (4) | 88 (27) | 1 (<1)"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "decreased appetite",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Decreased appetite | 152 (46) | 8 (2) | 105 (33) | 3 (<1)"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "palmar-plantar erythrodysesthesia syndrome",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Palmar-plantar erythrodysesthesia syndrome | 138 (42) | 28 (9) | 18 (6) | 3 (<1)"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "hypertension",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Hypertension | 122 (37) | 49 (15) | 23 (7) | 10 (3)"
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "vomiting",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Vomiting | 104 (31) | 7 (2) | 45 (14) | 3 (<1)"
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "weight decreased",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Weight decreased | 102 (31) | 6 (2) | 39 (12) | 0"
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "constipation",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Constipation | 82 (25) | 1 (<1) | 57 (18) | 1 (<1)"
+          }
+        ],
+        "id": "R24",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "dysgeusia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Dysgeusia | 78 (24) | 0 | 30 (9) | 0"
+          }
+        ],
+        "id": "R25",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "stomatitis",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Stomatitis | 73 (22) | 8 (2) | 77 (24) | 7 (2.2)"
+          }
+        ],
+        "id": "R26",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "hypothyroidism",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Hypothyroidism | 67 (20) | 0 | 1 (<1) | 0"
+          }
+        ],
+        "id": "R27",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "dysphonia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Dysphonia | 64 (19) | 2 (<1) | 10 (3) | 0"
+          }
+        ],
+        "id": "R28",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "asthenia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Asthenia | 62 (19) | 14 (4) | 50 (16) | 6 (2)"
+          }
+        ],
+        "id": "R29",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "mucosal inflammation",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Mucosal inflammation | 62 (19) | 3 (<1) | 72 (22) | 11 (3)"
+          }
+        ],
+        "id": "R30",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "cough",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Cough | 60 (18) | 1 (<1) | 107 (33) | 3 (<1)"
+          }
+        ],
+        "id": "R31",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "dyspnea",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Dyspnea | 60 (18) | 10 (3) | 90 (28) | 12 (4)"
+          }
+        ],
+        "id": "R32",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "back pain",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Back pain | 56 (17) | 7 (2) | 46 (14) | 7 (2)"
+          }
+        ],
+        "id": "R33",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "abdominal pain",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Abdominal pain | 53 (16) | 12 (4) | 31 (9.6) | 4 (1)"
+          }
+        ],
+        "id": "R34",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "rash",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Rash | 49 (15) | 2 (<1) | 89 (28) | 2 (<1)"
+          }
+        ],
+        "id": "R35",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "pain in extremity",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Pain in extremity | 47 (14) | 3 (<1) | 26 (8) | 1 (<1)"
+          }
+        ],
+        "id": "R36",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "muscle spasms",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Muscle spasms | 41 (12) | 0 | 15 (5) | 0"
+          }
+        ],
+        "id": "R37",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "dyspepsia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Dyspepsia | 38 (11) | 1 (<1) | 15 (5) | 0"
+          }
+        ],
+        "id": "R38",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "headache",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Headache | 37 (11) | 1 (<1) | 38 (12) | 1 (<1)"
+          }
+        ],
+        "id": "R39",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "arthralgia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Arthralgia | 36 (11) | 1 (<1) | 44 14) | 4 (1)"
+          }
+        ],
+        "id": "R40",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "dizziness",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Dizziness | 36 (11) | 0 | 21 (7) | 0"
+          }
+        ],
+        "id": "R41",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "dry skin",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Dry skin | 36 (11) | 0 | 32 (10) | 0"
+          }
+        ],
+        "id": "R42",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "edema peripheral",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Edema peripheral | 31 (9.4) | 0 | 71 (22) | 5 (2)"
+          }
+        ],
+        "id": "R43",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "pyrexia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Pyrexia | 26 (7.9) | 2 (<1) | 51 (16) | 1 (<1)"
+          }
+        ],
+        "id": "R44",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "pruritus",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Pruritus | 25 (7.6) | 0 | 47 (15) | 1 (<1)"
+          }
+        ],
+        "id": "R45",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "pneumonitis",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Pneumonitis | 0 | 0 | 33 (10) | 6 (2)"
+          }
+        ],
+        "id": "R46",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "aspartate aminotransferase increased",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Aspartate aminotransferase increased | 58 (18) | 5 (2) | 18 (6) | 1 (<1)"
+          }
+        ],
+        "id": "R47",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "anemia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Anemia | 54 (16) | 17 (5) | 120 (37) | 49 (15)"
+          }
+        ],
+        "id": "R48",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "alanine aminotransferase increased",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Alanine aminotransferase increased | 53 (16) | 8 (2) | 19 (6) | 1 (<1)"
+          }
+        ],
+        "id": "R49",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "hypomagnesemia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Hypomagnesemia | 52 (16) | 16 (5) | 5 (2) | 0"
+          }
+        ],
+        "id": "R50",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "proteinuria",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Proteinuria | 41 (12) | 8 (2) | 29 (9) | 1 (<1)"
+          }
+        ],
+        "id": "R51",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "hypokalemia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Hypokalemia | 38 (11) | 15 (5) | 21 (7) | 7 (2)"
+          }
+        ],
+        "id": "R52",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "hypophosphatemia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Hypophosphatemia | 33 (10) | 12 (4) | 18 (6) | 7 (2)"
+          }
+        ],
+        "id": "R53",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "hyperglycemia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Hyperglycemia | 15 (5) | 2 (<1) | 61 (19) | 16 (5)"
+          }
+        ],
+        "id": "R54",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "hypertriglyceridemia",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Hypertryglyceridemia | 20 (6) | 5 (2) | 40 (12) | 9 (3)"
+          }
+        ],
+        "id": "R55",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "blood creatinine increased",
+        "timepoint": "during treatment / safety population",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Blood creatinine increased | 15 (5) | 2 (<1) | 34 (11) | 0"
+          }
+        ],
+        "id": "R56",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 63,
+    "quotesVerified": 63
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1",
+          "R7",
+          "R8",
+          "R9"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "These are all reports of progression-free survival, with R1 being the primary analysis and R7-R9 giving the same endpoint in supportive or subgroup analyses.",
+        "location": "fig-2"
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Overall survival matches the pre-specified overall survival outcome at the interim analysis.",
+        "location": "fig-3"
+      },
+      {
+        "id": "S2",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R3",
+          "R10"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "R3 reports objective response rate by independent review, and R10 reports objective response in a subgroup, which is the same response endpoint."
+      },
+      {
+        "id": "S3",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome gives duration of radiographic response at the same timepoint; the paper reports response rate, response components, and PFS instead."
+      },
+      {
+        "id": "S4",
+        "verdict": "correct",
+        "reportedIds": [
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15",
+          "R16",
+          "R17",
+          "R18",
+          "R19",
+          "R20",
+          "R21",
+          "R22",
+          "R23",
+          "R24",
+          "R25",
+          "R26",
+          "R27",
+          "R28",
+          "R29",
+          "R30",
+          "R31",
+          "R32",
+          "R33",
+          "R34",
+          "R35",
+          "R36",
+          "R37",
+          "R38",
+          "R39",
+          "R40",
+          "R41",
+          "R42",
+          "R43",
+          "R44",
+          "R45",
+          "R46",
+          "R47",
+          "R48",
+          "R49",
+          "R50",
+          "R51",
+          "R52",
+          "R53",
+          "R54",
+          "R55",
+          "R56"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The paper’s safety tables provide detailed adverse event and treatment-tolerability outcomes that fall under the broader pre-specified safety and tolerability outcome.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S5",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "The paper does not report cabozantinib pharmacokinetics or any PK parameters."
+      },
+      {
+        "id": "S6",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome presents FKSI-19 kidney-cancer symptom change."
+      },
+      {
+        "id": "S7",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "The paper does not report EQ-5D-5L domain scores or change in the listed health-status dimensions."
+      },
+      {
+        "id": "S8",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome gives the proportion of subjects with post-randomization skeletal-related events."
+      },
+      {
+        "id": "S9",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "The paper does not report biomarker, serum bone marker, or circulating tumor cell relationships with treatment or outcome."
+      },
+      {
+        "id": "S10",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No health care resource utilization outcomes are reported."
+      },
+      {
+        "id": "S11",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "The paper does not report self-care as a standalone EQ-5D domain outcome."
+      },
+      {
+        "id": "S12",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "The paper does not report usual activities as a standalone EQ-5D domain outcome."
+      },
+      {
+        "id": "S13",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "The paper does not report pain/discomfort as a standalone EQ-5D domain outcome."
+      },
+      {
+        "id": "S14",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "The paper does not report anxiety/depression as a standalone EQ-5D domain outcome."
+      },
+      {
+        "id": "S15",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "The paper does not report EQ-5D summary or index results."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R4",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R5",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R6",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": [
+      "round 2: re-asked about 12 skipped outcome(s)"
+    ]
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "fig-2",
+      "quote": "Kaplan-Meier Estimates of Progression-free Survival (Independent Radiology Review Committee)"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "fig-3",
+      "quote": "Kaplan-Meier Estimates of Overall Survival"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": "tbl-2",
+      "quote": "Table 2: Adverse Events*"
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S8",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S9",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S10",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S11",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S12",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S13",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S14",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S15",
+      "location": null,
+      "quote": ""
+    }
+  ],
+  "rulings": [],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S2",
+      "ours": "elsewhere",
+      "beforeReferee": "elsewhere",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S4",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S5",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S6",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S7",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S8",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S9",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S10",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S11",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S12",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S13",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S14",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S15",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    }
+  ]
+}

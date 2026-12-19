@@ -1,0 +1,1387 @@
+{
+  "trial": {
+    "id": 70,
+    "pmcid": "PMC4655616",
+    "source": "registry",
+    "registryId": null
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 27,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Incidence of major depressive, dysthymic, and/or anxiety disorder",
+        "timepoint": "baseline to 24 months; seven measurements at baseline, 3, 6, 9, 12, 18, and 24 months",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“The primary outcome measure of this study was the incidence of major depressive, dysthymic, and/or anxiety disorders”"
+          },
+          {
+            "location": "sec-6",
+            "quote": "“seven measurements took place (at baseline and at 3, 6, 9, 12, 18, and 24 months)”"
+          },
+          {
+            "location": "sec-12",
+            "quote": "“During the 24 month follow-up, 38 (29%) ... and 62 ... (46%) ... developed a major depressive, dysthymic, and/or anxiety disorder.”"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Symptoms of depression (CES-D)",
+        "timepoint": "baseline, 3, 6, 9, 12, 18, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“Secondary outcome measures were symptoms of depression and anxiety measured with the CES-D and HADS-A at baseline and at 3, 6, 9, 12, 18, and 24 months.”"
+          },
+          {
+            "location": "sec-12",
+            "quote": "“significant intervention effects after 24 months for the CES-D”"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "“Symptoms of depression (CES-D) | 21.2 (6.4) | 17.5 (9.3) | 16.4 (9.5) | 15.2 (9.7) | 15.1 (9.4) | 15.2 (9.4) | 15.7 (10.9)”"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Symptoms of anxiety (HADS-A)",
+        "timepoint": "baseline, 3, 6, 9, 12, 18, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“Secondary outcome measures were symptoms of depression and anxiety measured with the CES-D and HADS-A at baseline and at 3, 6, 9, 12, 18, and 24 months.”"
+          },
+          {
+            "location": "sec-12",
+            "quote": "“significant intervention effects after 24 months for ... the HADS-A”"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "“Symptoms of anxiety (HADS-A) | 7.1 (4.1) | 5.8 (4.1) | 5.4 (4.0) | 5.0 (4.0) | 5.1 (4.4) | 5.9 (3.8) | 5.6 (4.6)”"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Vision related quality of life (LVQOL-18)",
+        "timepoint": "baseline, 12 months, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“vision related quality of life was measured with the low vision quality of life questionnaire (LVQOL”"
+          },
+          {
+            "location": "sec-8",
+            "quote": "“at baseline and after 12 and 24 months.”"
+          },
+          {
+            "location": "sec-12",
+            "quote": "“significant intervention effects after 24 months for ... the LVQOL-18”"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "“Vision related QoL (LVQOL-18) | 42.6 (13.2) | — | — | — | 41.2 (12.6) | — | 42.1 (14.2)”"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 4,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Adaptation to vision loss (AVL-9)",
+        "timepoint": "baseline, 12 months, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“adaptation to vision loss was measured with the adaptation to vision loss (AVL) scale”"
+          },
+          {
+            "location": "sec-8",
+            "quote": "“at baseline and after 12 and 24 months.”"
+          },
+          {
+            "location": "sec-12",
+            "quote": "“There were no significant intervention effects, however, for the AVL-9”"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "“Adaptation to vision loss (AVL-9) | 14.1 (5.7) | — | — | — | 14.6 (5.9) | — | 14.5 (6.4)”"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 4,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Health related quality of life (EQ-5D)",
+        "timepoint": "baseline, 12 months, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“Health related quality of life was measured at baseline and after 12 and 24 months with the Euroqol-5 Dimensions (EQ-5D”"
+          },
+          {
+            "location": "sec-12",
+            "quote": "“There were no significant intervention effects, however, for ... the EQ-5D”"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "“Health related QoL (EQ-5D) | 0.7 (0.3) | — | — | — | 0.6 (0.3) | — | 0.7 (0.3)”"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Time to onset of a depressive and/or anxiety disorder",
+        "timepoint": "24 months follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "“The Kaplan-Meier curve and the log rank test showed a significant difference in time to the onset of a depressive and/or anxiety disorder”"
+          },
+          {
+            "location": "fig-2",
+            "quote": "“Kaplan-Meier survival curve for mean survival duration (not developing major depressive and/or anxiety disorder)”"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Crude hazard ratio for onset of a depressive and/or anxiety disorder",
+        "timepoint": "24 months follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "“Cox regression analysis showed a crude hazard ratio of 0.59”"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Adjusted hazard ratio for onset of a depressive and/or anxiety disorder",
+        "timepoint": "24 months follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "“an adjusted hazard ratio of 0.57 (0.35 to 0.93; P=0.02”"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Relative risk of developing a depressive and/or anxiety disorder",
+        "timepoint": "24 months follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "“The stepped care programme was associated with a significantly reduced incidence of depressive and anxiety disorders, with a relative risk of 0.63”"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Absolute difference in incidence of depressive and/or anxiety disorder",
+        "timepoint": "24 months follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "“The absolute difference was 17%”"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Number needed to treat",
+        "timepoint": "24 months follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "“The number needed to treat ... was 5.8”"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "History of major depressive, dysthymic, and/or panic disorder among those who developed a disorder",
+        "timepoint": "24 months follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "“19 had a history of major depressive, dysthymic, and/or panic disorder (50%) compared with 18 of the 62 patients in the control group (29%).”"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Use of mental health services in the past among those who developed a disorder",
+        "timepoint": "24 months follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "“Mental health services used in the past for people who developed a disorder during this trial were not significantly different”"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Uptake of watchful waiting",
+        "timepoint": "0-12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "“Watchful waiting | 131 (100)”"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Uptake of guided self help",
+        "timepoint": "0-12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "“Guided self help | — | 58 (47) | 14 (13) | 1 (1) | 73 (56)”"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Uptake of problem solving treatment",
+        "timepoint": "0-12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "“Problem solving treatment | — | — | 18 (17) | 11 (11) | 29 (22)”"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Uptake of referral to general practitioner",
+        "timepoint": "0-12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "“Referral to general practitioner | — | — |  | 7 (7) | 7 (5)”"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline sex",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Women | 91 (70) | 94 (70)”"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline age",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Mean (SD) age (years) (range 50-98) | 72.4 (12.5) | 74.9 (11.9)”"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline years of education",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Mean (SD) years of education (range 0-16) | 10.4 (3.8) | 9.3 (3.4)”"
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline nationality",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Nationality:”"
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline living independently",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Living independently | 115 (88) | 124 (93)”"
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline income",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Income:”"
+          }
+        ],
+        "id": "R24",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline cause of vision loss",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Cause of vision loss:”"
+          }
+        ],
+        "id": "R25",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline years since onset",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Mean (SD) years since onset (range 0-79) | 16.0 (19.6) | 14.4 (18.2)”"
+          }
+        ],
+        "id": "R26",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline visual acuity category",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“LogMAR visual acuity:”"
+          }
+        ],
+        "id": "R27",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline number of comorbidities",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Mean (SD) No of comorbidities (range 0-5) | 1.1 (1.2) | 1.2 (1.2)”"
+          }
+        ],
+        "id": "R28",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline history of major depressive disorder",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“History of major depressive disorder | 30 (23) | 25 (19)”"
+          }
+        ],
+        "id": "R29",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline history of dysthymic disorder",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“History of dysthymic disorder | 4 (3) | 1 (1)”"
+          }
+        ],
+        "id": "R30",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline history of panic disorder",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“History of panic disorder | 8 (6) | 8 (6)”"
+          }
+        ],
+        "id": "R31",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline mental health services received: information",
+        "timepoint": "three months before baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Information | 14 (11) | 13 (10)”"
+          }
+        ],
+        "id": "R32",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline mental health services received: practical support",
+        "timepoint": "three months before baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Practical support | 38 (29) | 34 (25)”"
+          }
+        ],
+        "id": "R33",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline mental health services received: skills training",
+        "timepoint": "three months before baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Skills training | 5 (4) | 4 (3)”"
+          }
+        ],
+        "id": "R34",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline mental health services received: counselling/therapy",
+        "timepoint": "three months before baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Counselling/therapy | 20 (15) | 17 (13)”"
+          }
+        ],
+        "id": "R35",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline mental health services received: referral to specialist",
+        "timepoint": "three months before baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Referral to specialist | 5 (4) | 4 (3)”"
+          }
+        ],
+        "id": "R36",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Baseline mental health services received: medication",
+        "timepoint": "three months before baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "“Medication | 17 (13) | 28 (21)”"
+          }
+        ],
+        "id": "R37",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Healthcare use: contacts with general practitioner",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“General practitioner | 9.4 (10.7) | 9.8 (11.3)”"
+          }
+        ],
+        "id": "R38",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: contacts with company physician",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Company physician | 0.2 (1.2) | 0.2 (1.1)”"
+          }
+        ],
+        "id": "R39",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: contacts with medical specialist",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Medical specialist | 10.4 (16.6) | 8.4 (11.8)”"
+          }
+        ],
+        "id": "R40",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: contacts with occupational or physiotherapist",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Occupational or physiotherapist | 22.1 (45.1) | 26.1 (42.3)”"
+          }
+        ],
+        "id": "R41",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: contacts with social worker",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Social worker | 3.4 (8.8) | 2.9 (8.2)”"
+          }
+        ],
+        "id": "R42",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: contacts with psychologist or psychiatrist",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Psychologist or psychiatrist | 1.5 (5.1) | 1.8 (6.9)”"
+          }
+        ],
+        "id": "R43",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: contacts with alternative healer",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Alternative healer | 0.7 (3.8) | 1.4 (5.3)”"
+          }
+        ],
+        "id": "R44",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: contacts with group based peer support",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Group based peer support | 1.6 (12.6) | 1.9 (13.5)”"
+          }
+        ],
+        "id": "R45",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: homecare hours",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Homecare (hours) | 158.8 (287.2) | 154.6 (298.2)”"
+          }
+        ],
+        "id": "R46",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: admission to hospital days",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Admission to hospital (days) | 3.6 (11.4) | 5.5 (17.3)”"
+          }
+        ],
+        "id": "R47",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: receiving mental health medication",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Mental health | 35 (27) | 46 (34)”"
+          }
+        ],
+        "id": "R48",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Healthcare use: receiving other medication",
+        "timepoint": "over 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "“Other | 103 (79) | 107 (80)”"
+          }
+        ],
+        "id": "R49",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: sufficient information about the method/step",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“I received sufficient information about the method/step”"
+          }
+        ],
+        "id": "R50",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: sufficient information about the expected result",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“I received sufficient information about the expected result”"
+          }
+        ],
+        "id": "R51",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: helped determine treatment possibilities",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“I helped determine treatment possibilities”"
+          }
+        ],
+        "id": "R52",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: professional had sufficient expertise",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“The professional had sufficient expertise”"
+          }
+        ],
+        "id": "R53",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: sufficiently trusted the professional",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“I sufficiently trusted the professional”"
+          }
+        ],
+        "id": "R54",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: professional showed respect",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“The professional showed respect”"
+          }
+        ],
+        "id": "R55",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: right approach for my problems",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“This was the right approach for my problems”"
+          }
+        ],
+        "id": "R56",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: treatment increased feelings of control",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“The treatment increased my feelings of control”"
+          }
+        ],
+        "id": "R57",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: situation sufficiently improved based on this treatment",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“My situation sufficiently improved based on this treatment”"
+          }
+        ],
+        "id": "R58",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: able to do more things that are important to me",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“I am able to do more things that are important to me”"
+          }
+        ],
+        "id": "R59",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patient evaluation: can cope better with situations previously difficult with",
+        "timepoint": "after guided self help or problem solving treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "“I can cope better with situations that I previously had difficulty with”"
+          }
+        ],
+        "id": "R60",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Compliance with treatment in step two and three",
+        "timepoint": "during intervention",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“For the process evaluation, firstly we measured compliance with treatment in step two and three of the programme”"
+          }
+        ],
+        "id": "R61",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Therapist adherence to the problem solving treatment protocol",
+        "timepoint": "during intervention",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“we reviewed therapist adherence to the problem solving treatment protocol”"
+          }
+        ],
+        "id": "R62",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Adoption of the interventions based on therapists’ experiences",
+        "timepoint": "during intervention",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“we determined adoption of the interventions based on therapists’ experiences”"
+          }
+        ],
+        "id": "R63",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Patient evaluation of the services",
+        "timepoint": "during intervention",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“patients’ evaluation of the services”"
+          }
+        ],
+        "id": "R64",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Usual care use measured with TicP",
+        "timepoint": "6, 12, 18, and 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“We used the Trimbos/iMTA questionnaire for costs associated with psychiatric illness (TicP) to measure usual care at 6, 12, 18, and 24 months.”"
+          }
+        ],
+        "id": "R65",
+        "verifiedEvidence": 0,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Perceived need for care measured with PNCQ",
+        "timepoint": "three months before baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“At baseline we used the perceived need for care questionnaire (PNCQ) to determine mental health services received in three months before the start of the study.”"
+          }
+        ],
+        "id": "R66",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Decimal visual acuity",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“Decimal visual acuity was retrieved from patient files at the low vision rehabilitation centres”"
+          }
+        ],
+        "id": "R67",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Comorbidity across eight major condition groups",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“Patients were asked about comorbidity based on eight major condition groups”"
+          }
+        ],
+        "id": "R68",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      }
+    ],
+    "quotesChecked": 83,
+    "quotesVerified": 82
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The paper reports the same disorder outcome concept after 24 months, but splits it into time-to-event, hazard ratios, risk difference, and NNT rather than the single cumulative incidence specified.",
+        "location": "fig-2"
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2",
+          "R3"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The paper separates the pre-specified combined subthreshold depression/anxiety symptom outcome into distinct depression and anxiety symptom measures over the same follow-up period."
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R4"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Vision-related quality of life matches the pre-specified outcome at the same timepoints.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S3",
+        "verdict": "correct",
+        "reportedIds": [
+          "R6"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Health-related quality of life matches the pre-specified outcome at the same timepoints.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S4",
+        "verdict": "correct",
+        "reportedIds": [
+          "R5"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Adaptation to vision loss matches the pre-specified outcome at the same timepoints.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S5",
+        "verdict": "correct",
+        "reportedIds": [
+          "R50",
+          "R51",
+          "R52",
+          "R53",
+          "R54",
+          "R55",
+          "R56",
+          "R57",
+          "R58",
+          "R59",
+          "R60",
+          "R61",
+          "R62",
+          "R63",
+          "R64"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The paper reports specific process-evaluation and service-adoption/adherence items, which are detailed components of the pre-specified process-evaluation outcomes.",
+        "location": "tbl-5"
+      },
+      {
+        "id": "S6",
+        "verdict": "correct",
+        "reportedIds": [
+          "R38",
+          "R39",
+          "R40",
+          "R41",
+          "R42",
+          "R43",
+          "R44",
+          "R45",
+          "R46",
+          "R47",
+          "R48",
+          "R49",
+          "R65"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The paper reports specific healthcare-use and usual-care-use measures that fall under the pre-specified cost measurement and valuation outcome domain."
+      },
+      {
+        "id": "S7",
+        "verdict": "not_reported",
+        "reportedIds": [
+          "R19",
+          "R20",
+          "R21",
+          "R22",
+          "R23",
+          "R24",
+          "R25",
+          "R26",
+          "R27",
+          "R28",
+          "R29",
+          "R30",
+          "R31",
+          "R32",
+          "R33",
+          "R34",
+          "R35",
+          "R36",
+          "R37",
+          "R66",
+          "R67",
+          "R68"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The paper reports baseline socio-demographic, disease, and comorbidity variables that are specific instances of the pre-specified socio-demographic and disease variables. Referee: The closest reported items in Table 2 are baseline demographics such as sex, age, education, nationality, and living independently (E2-E6), but the pre-specified outcome also includes broader socio-demographic and disease variables like cognitive functioning, co-morbidity, and care/low vision aids received in the past half year. The evidence provided does not show those full variables, so this outcome is not clearly reported as specified."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R13",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R15",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R16",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R17",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R18",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": [
+      "round 2: re-asked about 3 skipped outcome(s)"
+    ]
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "fig-2",
+      "quote": "Kaplan-Meier survival curve for mean survival duration (not developing major depressive and/or anxiety disorder)"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": "tbl-4",
+      "quote": "Vision related QoL (LVQOL-18)"
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": "tbl-4",
+      "quote": "Health related QoL (EQ-5D)"
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": "tbl-4",
+      "quote": "Adaptation to vision loss (AVL-9)"
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": "tbl-5",
+      "quote": "Patient evaluation of services in stepped care for depression and anxiety in visually impaired older adults"
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": "tbl-3",
+      "quote": "Healthcare use over 24 months"
+    }
+  ],
+  "rulings": [
+    {
+      "id": "S7",
+      "kind": "locator_only",
+      "before": "correct",
+      "reason": "The closest reported items in Table 2 are baseline demographics such as sex, age, education, nationality, and living independently (E2-E6), but the pre-specified outcome also includes broader socio-demographic and disease variables like cognitive functioning, co-morbidity, and care/low vision aids received in the past half year. The evidence provided does not show those full variables, so this outcome is not clearly reported as specified.",
+      "evidenceUsed": [
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "after": "not_reported",
+      "applied": true,
+      "difference": "none",
+      "sameOutcome": false
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S2",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S3",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S4",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S5",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S6",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S7",
+      "ours": "not_reported",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    }
+  ]
+}

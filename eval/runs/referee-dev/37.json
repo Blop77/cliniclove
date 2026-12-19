@@ -1,0 +1,1192 @@
+{
+  "trial": {
+    "id": 37,
+    "pmcid": "PMC4689591",
+    "source": "protocol",
+    "registryId": "NCT01206062"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 25,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Primary composite outcome of myocardial infarction, acute coronary syndrome not resulting in myocardial infarction, stroke, acute decompensated heart failure, or death from cardiovascular causes",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The primary composite outcome was myocardial infarction, other acute coronary syndromes, stroke, heart failure, or death from cardiovascular causes."
+          },
+          {
+            "location": "sec-6",
+            "quote": "The primary hypothesis was that treatment to reach a systolic blood-pressure target of less than 120 mm Hg, as compared with a target of less than 140 mm Hg, would result in a lower rate of the composite outcome"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Primary outcome† | 243 (5.2) | 1.65 | 319 (6.8) | 2.19 | 0.75 (0.64–0.89) | <0.001"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Myocardial infarction",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Secondary outcomes included the individual components of the primary composite outcome"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Myocardial infarction | 97 (2.1) | 0.65 | 116 (2.5) | 0.78 | 0.83 (0.64–1.09) | 0.19"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Acute coronary syndrome",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Secondary outcomes included the individual components of the primary composite outcome"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Acute coronary syndrome | 40 (0.9) | 0.27 | 40 (0.9) | 0.27 | 1.00 (0.64–1.55) | 0.99"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Stroke",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Secondary outcomes included the individual components of the primary composite outcome"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Stroke | 62 (1.3) | 0.41 | 70 (1.5) | 0.47 | 0.89 (0.63–1.25) | 0.5"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Heart failure",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Secondary outcomes included the individual components of the primary composite outcome"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Heart failure | 62 (1.3) | 0.41 | 100 (2.1) | 0.67 | 0.62 (0.45–0.84) | 0.002"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Death from cardiovascular causes",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Secondary outcomes included the individual components of the primary composite outcome, death from any cause, and the composite of the primary outcome or death from any cause."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Death from cardiovascular causes | 37 (0.8) | 0.25 | 65 (1.4) | 0.43 | 0.57 (0.38–0.85) | 0.005"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Death from any cause",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "All-cause mortality was also significantly lower in the intensive-treatment group"
+          },
+          {
+            "location": "sec-6",
+            "quote": "Secondary outcomes included the individual components of the primary composite outcome, death from any cause, and the composite of the primary outcome or death from any cause."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Death from any cause | 155 (3.3) | 1.03 | 210 (4.5) | 1.4 | 0.73 (0.60–0.90) | 0.003"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Composite of primary outcome or death from any cause",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Secondary outcomes included the individual components of the primary composite outcome, death from any cause, and the composite of the primary outcome or death from any cause."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Primary outcome or death | 332 (7.1) | 2.25 | 423 (9.0) | 2.9 | 0.78 (0.67–0.90) | <0.001"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Composite renal outcome among participants with chronic kidney disease at baseline",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "We also assessed renal outcomes, using a different definition for patients with chronic kidney disease (eGFR <60 ml per minute per 1.73 m2) at baseline and those without it."
+          },
+          {
+            "location": "sec-6",
+            "quote": "The renal outcome in participants with chronic kidney disease at baseline was a composite of a decrease in the eGFR of 50% or more"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Composite renal outcome‡ | 14 (1.1) | 0.33 | 15 (1.1) | 0.36 | 0.89 (0.42–1.87) | 0.76"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Decrease in estimated GFR of 50% or more among participants with chronic kidney disease at baseline",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "The renal outcome in participants with chronic kidney disease at baseline was a composite of a decrease in the eGFR of 50% or more"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "≥50% reduction in estimated GFR§ | 10 (0.8) | 0.23 | 11 (0.8) | 0.26 | 0.87 (0.36–2.07) | 0.75"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Long-term dialysis among participants with chronic kidney disease at baseline",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "The renal outcome in participants with chronic kidney disease at baseline was a composite of a decrease in the eGFR of 50% or more (confirmed by a subsequent laboratory test) or the development of ESRD requiring long-term dialysis or kidney transplantation."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Long-term dialysis | 6 (0.5) | 0.14 | 10 (0.8) | 0.24 | 0.57 (0.19–1.54) | 0.27"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Kidney transplantation among participants with chronic kidney disease at baseline",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "The renal outcome in participants with chronic kidney disease at baseline was a composite of a decrease in the eGFR of 50% or more (confirmed by a subsequent laboratory test) or the development of ESRD requiring long-term dialysis or kidney transplantation."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Kidney transplantation | 0 |  | 0 |  |  |"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Incident albuminuria among participants with chronic kidney disease at baseline",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Incident albuminuria, defined for all study participants by a doubling of the ratio of urinary albumin (in milligrams) to creatinine (in grams) from less than 10 at baseline to greater than 10 during follow-up, was also a prespecified renal outcome."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Incident albuminuria¶ | 49/526 (9.3) | 3.02 | 59/500 (11.8) | 3.9 | 0.72 (0.48–1.07) | 0.11"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Decrease in estimated GFR of 30% or more to less than 60 ml per minute per 1.73 m2 among participants without chronic kidney disease at baseline",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "In participants without chronic kidney disease at baseline, the renal outcome was defined by a decrease in the eGFR of 30% or more to a value of less than 60 ml per minute per 1.73 m2."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "≥30% reduction in estimated GFR to <60 ml/ min/1.73 m2§ | 127 (3.8) | 1.21 | 37 (1.1) | 0.35 | 3.49 (2.44–5.10) | <0.001"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Incident albuminuria among participants without chronic kidney disease at baseline",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Incident albuminuria, defined for all study participants by a doubling of the ratio of urinary albumin (in milligrams) to creatinine (in grams) from less than 10 at baseline to greater than 10 during follow-up, was also a prespecified renal outcome."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Incident albuminuria¶ | 110/1769 (6.2) | 2 | 135/1831 (7.4) | 2.41 | 0.81 (0.63–1.04) | 0.1"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean systolic blood pressure",
+        "timepoint": "1 year",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "At 1 year, the mean systolic blood pressure was 121.4 mm Hg in the intensive-treatment group and 136.2 mm Hg in the standard-treatment group."
+          },
+          {
+            "location": "sec-10",
+            "quote": "At 1 year, the mean systolic blood pressure was 121.4 mm Hg in the intensive-treatment group and 136.2 mm Hg in the standard-treatment group"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean diastolic blood pressure",
+        "timepoint": "1 year",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "The mean diastolic blood pressure at 1 year was 68.7 mm Hg in the intensive-treatment group and 76.3 mm Hg in the standard-treatment group"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean systolic blood pressure",
+        "timepoint": "throughout 3.26 years of follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Throughout the 3.26 years of follow-up, the mean systolic blood pressure was 121.5 mm Hg in the intensive-treatment group and 134.6 mm Hg in the standard-treatment group"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean number of blood-pressure medications",
+        "timepoint": "throughout 3.26 years of follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "the mean number of blood-pressure medications was 2.8 and 1.8, respectively."
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Serious adverse events were defined as events that were fatal or life-threatening"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Serious adverse event* | 1793 (38.3) | 1736 (37.1) | 1.04 | 0.25"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Hypotension as a serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "A short list of monitored conditions were reported as adverse events if they were evaluated in an emergency department: hypotension, syncope, injurious falls, electrolyte abnormalities, and bradycardia."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Hypotension | 110 (2.4) | 66 (1.4) | 1.67 | 0.001"
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Syncope as a serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "A short list of monitored conditions were reported as adverse events if they were evaluated in an emergency department: hypotension, syncope, injurious falls, electrolyte abnormalities, and bradycardia."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Syncope | 107 (2.3) | 80 (1.7) | 1.33 | 0.05"
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bradycardia as a serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "A short list of monitored conditions were reported as adverse events if they were evaluated in an emergency department: hypotension, syncope, injurious falls, electrolyte abnormalities, and bradycardia."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Bradycardia | 87 (1.9) | 73 (1.6) | 1.19 | 0.28"
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Electrolyte abnormality as a serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "A short list of monitored conditions were reported as adverse events if they were evaluated in an emergency department: hypotension, syncope, injurious falls, electrolyte abnormalities, and bradycardia."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Electrolyte abnormality | 144 (3.1) | 107 (2.3) | 1.35 | 0.02"
+          }
+        ],
+        "id": "R24",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Injurious fall as a serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "A short list of monitored conditions were reported as adverse events if they were evaluated in an emergency department: hypotension, syncope, injurious falls, electrolyte abnormalities, and bradycardia."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Injurious fall† | 105 (2.2) | 110 (2.3) | 0.95 | 0.71"
+          }
+        ],
+        "id": "R25",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Acute kidney injury or acute renal failure as a serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "We also monitored occurrences of acute kidney injury or acute renal failure if they were noted on admission or occurred during a hospitalization"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Acute kidney injury or acute renal failure‡ | 193 (4.1) | 117 (2.5) | 1.66 | <0.001"
+          }
+        ],
+        "id": "R26",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Hypotension as an emergency department visit or serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Emergency department visit or serious adverse event"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Hypotension | 158 (3.4) | 93 (2.0) | 1.7 | <0.001"
+          }
+        ],
+        "id": "R27",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Syncope as an emergency department visit or serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Emergency department visit or serious adverse event"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Syncope | 163 (3.5) | 113 (2.4) | 1.44 | 0.003"
+          }
+        ],
+        "id": "R28",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bradycardia as an emergency department visit or serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Emergency department visit or serious adverse event"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Bradycardia | 104 (2.2) | 83 (1.8) | 1.25 | 0.13"
+          }
+        ],
+        "id": "R29",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Electrolyte abnormality as an emergency department visit or serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Emergency department visit or serious adverse event"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Electrolyte abnormality | 177 (3.8) | 129 (2.8) | 1.38 | 0.006"
+          }
+        ],
+        "id": "R30",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Injurious fall as an emergency department visit or serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Emergency department visit or serious adverse event"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Injurious fall† | 334 (7.1) | 332 (7.1) | 1 | 0.97"
+          }
+        ],
+        "id": "R31",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Acute kidney injury or acute renal failure as an emergency department visit or serious adverse event",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Emergency department visit or serious adverse event"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Acute kidney injury or acute renal failure‡ | 204 (4.4) | 120 (2.6) | 1.71 | <0.001"
+          }
+        ],
+        "id": "R32",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serum sodium <130 mmol/liter",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Adverse laboratory measure§"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Serum sodium <130 mmol/liter | 180 (3.8) | 100 (2.1) | 1.76 | <0.001"
+          }
+        ],
+        "id": "R33",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serum sodium >150 mmol/liter",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Serum sodium >150 mmol/liter | 6 (0.1) | 0 |  | 0.02"
+          }
+        ],
+        "id": "R34",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serum potassium <3.0 mmol/liter",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Serum potassium <3.0 mmol/liter | 114 (2.4) | 74 (1.6) | 1.5 | 0.006"
+          }
+        ],
+        "id": "R35",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serum potassium >5.5 mmol/liter",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Serum potassium >5.5 mmol/liter | 176 (3.8) | 171 (3.7) | 1 | 0.97"
+          }
+        ],
+        "id": "R36",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Orthostatic hypotension alone",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Orthostatic hypotension¶"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Alone | 777 (16.6) | 857 (18.3) | 0.88 | 0.01"
+          }
+        ],
+        "id": "R37",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Orthostatic hypotension with dizziness",
+        "timepoint": "during follow-up; median 3.26 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Orthostatic hypotension¶"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "With dizziness | 62 (1.3) | 71 (1.5) | 0.85 | 0.35"
+          }
+        ],
+        "id": "R38",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 73,
+    "quotesVerified": 73
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "The reported primary composite includes the same cardiovascular events and death from cardiovascular causes at the same follow-up timepoint.",
+        "location": "fig-3"
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R7"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "All-cause mortality matches death from any cause.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Myocardial infarction matches MI.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S3",
+        "verdict": "correct",
+        "reportedIds": [
+          "R3"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Acute coronary syndrome matches ACS.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S4",
+        "verdict": "correct",
+        "reportedIds": [
+          "R5"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The reported heart failure outcome specifies acute decompensated heart failure, which is narrower than the prespecified heart failure outcome.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S5",
+        "verdict": "correct",
+        "reportedIds": [
+          "R4"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Stroke matches stroke.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S6",
+        "verdict": "correct",
+        "reportedIds": [
+          "R6"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Death from cardiovascular causes matches death due to cardiovascular causes.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S7",
+        "verdict": "correct",
+        "reportedIds": [
+          "R9"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The reported renal composite is the same general outcome but restricted to participants with chronic kidney disease at baseline and the paper also reports component kidney outcomes separately.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S8",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "CVD-free survival is a broader composite time-to-event endpoint, and no reported outcome gives the same endpoint definition."
+      },
+      {
+        "id": "S9",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "Peripheral arterial disease is not reported as an outcome in the paper."
+      },
+      {
+        "id": "S10",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "Coronary revascularisation is not reported as an outcome in the paper."
+      },
+      {
+        "id": "S11",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "TIA is not reported as an outcome in the paper."
+      },
+      {
+        "id": "S12",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "ECG diagnosed LV hypertrophy is not reported as an outcome in the paper."
+      },
+      {
+        "id": "S13",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "Atrial fibrillation or flutter is not reported as an outcome in the paper."
+      },
+      {
+        "id": "S14",
+        "verdict": "correct",
+        "reportedIds": [
+          "R9",
+          "R10",
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "Incident CKD matches the paper's reported renal outcomes among baseline CKD and non-CKD subgroups, which are more detailed component analyses of kidney outcomes rather than a single identical CKD incidence endpoint.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S15",
+        "verdict": "correct",
+        "reportedIds": [
+          "R13"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Incident albuminuria matches incident albuminurea.",
+        "location": "tbl-2"
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R8",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R16",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R17",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R18",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R19",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R20",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R21",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R22",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R23",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R24",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R25",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R26",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R27",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R28",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R29",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R30",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R31",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R32",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R33",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R34",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R35",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R36",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R37",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R38",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": [
+      "round 2: re-asked about 7 skipped outcome(s)"
+    ]
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "fig-3",
+      "quote": "primary outcome (a composite of myocardial infarction, acute coronary syndrome, stroke, heart failure, or death from cardiovascular causes)"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "tbl-2",
+      "quote": "Death from any cause"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": "tbl-2",
+      "quote": "Myocardial infarction"
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": "tbl-2",
+      "quote": "Acute coronary syndrome"
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": "tbl-2",
+      "quote": "Heart failure"
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": "tbl-2",
+      "quote": "Stroke"
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": "tbl-2",
+      "quote": "Death from cardiovascular causes"
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": "tbl-2",
+      "quote": "Composite renal outcome"
+    },
+    {
+      "prespecifiedId": "S8",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S9",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S10",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S11",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S12",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S13",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S14",
+      "location": "tbl-2",
+      "quote": "Incident albuminuria"
+    },
+    {
+      "prespecifiedId": "S15",
+      "location": "tbl-2",
+      "quote": "Incident albuminuria"
+    }
+  ],
+  "rulings": [],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S2",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S4",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S5",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S6",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S7",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S8",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S9",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S10",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S11",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S12",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S13",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S14",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S15",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    }
+  ]
+}

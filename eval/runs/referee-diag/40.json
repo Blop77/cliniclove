@@ -1,0 +1,655 @@
+{
+  "trial": {
+    "id": 40,
+    "pmcid": "PMC5509443",
+    "source": "protocol",
+    "registryId": "NCT01346189"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 14,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Change in LDL-C level from enrollment to 12 months",
+        "timepoint": "12 months",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-1",
+            "quote": "The primary outcome was change in LDL-C level at 12 months."
+          },
+          {
+            "location": "sec-5",
+            "quote": "The primary end point was change in LDL-C level from enrollment to 12 months"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Daily adherence",
+        "timepoint": "during the 12-month intervention",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary end points included daily adherence measured by electronic pill bottles"
+          },
+          {
+            "location": "sec-7",
+            "quote": "Secondary analyses included longitudinal binary mixed-effect regression modeling of quarterly LDL-C goal achievement; quarterly adherence"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Change in LDL-C level from baseline to 15 months",
+        "timepoint": "15 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary end points included daily adherence measured by electronic pill bottles and change in LDL-C level from baseline to 15 months."
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Achievement of LDL-C goal",
+        "timepoint": "quarterly",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Achievement of LDL-C goal and medication intensification were also assessed post hoc"
+          },
+          {
+            "location": "sec-7",
+            "quote": "Secondary analyses included longitudinal binary mixed-effect regression modeling of quarterly LDL-C goal achievement"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Medication intensification",
+        "timepoint": "post hoc; assessed over the study period",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Achievement of LDL-C goal and medication intensification were also assessed post hoc"
+          },
+          {
+            "location": "sec-7",
+            "quote": "and intensification."
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Low-density lipoprotein cholesterol (LDL-C) level",
+        "timepoint": "baseline",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Baseline, mg/dL | 160.1 | 159.9 | 160.6 | 161.5"
+          },
+          {
+            "location": "sec-8",
+            "quote": "from baseline (161.5 mg/dL) to 12 months (136.4 mg/dL)"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Low-density lipoprotein cholesterol (LDL-C) level",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "12 Months, mg/dL | 126.4 | 132 | 135.5 | 136.4"
+          },
+          {
+            "location": "sec-8",
+            "quote": "from baseline (160.1 mg/dL) to 12 months (126.4 mg/dL)"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean reduction in LDL-C level",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Mean reduction (95% CI), mg/dL | 33.6 (30.1–37.1) | 27.9 (24.9–31.0) | 25.1 (21.6–28.5) | 25.1 (21.7–28.5)"
+          },
+          {
+            "location": "sec-8",
+            "quote": "patients in the physician incentives group achieved a mean reduction of 27.9 mg/dL"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean reduction in LDL-C level relative to control",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Difference relative to control |  | 0.1 (−4.9 to 4.8) | 2.8 (−1.7 to 7.4) | 8.5 (3.8 to 13.3)"
+          },
+          {
+            "location": "sec-8",
+            "quote": "Only patients in the shared physician-patient incentives group achieved a reduction in LDL-C level statistically different from those in the control group"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Achievement of LDL-C goal",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Achievement of LDL-C goal, % (95% CI)b | 36 (31 to 42) | 40 (34 to 46) | 40 (35 to 46) | 49 (43 to 55)"
+          },
+          {
+            "location": "sec-8",
+            "quote": "In post hoc analyses at 12 months, 49% of patients in the shared physician-patient incentives group had achieved their LDL-C goal"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean medication adherence",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Mean medication adherence, % (95% CI)c | 27 (23 to 31) | 34 (31 to 38) | 31 (27 to 38) | 39 (32 to 44)"
+          },
+          {
+            "location": "sec-8",
+            "quote": "Mean total adherence over the 12 months was 39% in shared physician-patient incentives, 31% in physician incentives, 34% in patient incentives, and 27% in control"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Medication adherence among patients not taking medication at baseline",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Not taking medication at baseline | 13 (9 to 18) | 17 (13 to 21) | 18 (13 to 23) | 21 (17 to 25)"
+          },
+          {
+            "location": "sec-8",
+            "quote": "Patients who were taking statins at study entry showed substantially increased medication adherence"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Medication adherence among patients taking medication at baseline",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Taking medication at baseline | 43 (38 to 47) | 54 (49 to 59) | 46 (42 to 50) | 56 (51 to 61)"
+          },
+          {
+            "location": "sec-8",
+            "quote": "Patients who were taking statins at study entry showed substantially increased medication adherence"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patients with medication intensification",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Patients with medication intensification, % (95% CI)d | 27 (22 to 32) | 25 (20 to 31) | 33 (28 to 38) | 38 (32 to 44)"
+          },
+          {
+            "location": "sec-8",
+            "quote": "By 12 months, 38% of patients in the shared physician-patient incentives group had their medication intensified"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patients with medication intensification among those not taking medication at baseline",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Not taking medication at baseline | 28 (21 to 35) | 23 (17 to 31) | 33 (26 to 40) | 44 (36 to 52)"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patients with medication intensification among those taking medication at baseline",
+        "timepoint": "12 months",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Taking medication at baseline | 26 (20 to 33) | 26 (19 to 34) | 33 (27 to 40) | 34 (26 to 42)"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean LDL-C level by quarter",
+        "timepoint": "quarterly during the trial",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "fig-2",
+            "quote": "Figure 2: Mean LDL-C Levels by Quarter in Intervention and Control Groups"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean weekly medication adherence by intervention group",
+        "timepoint": "weekly during the trial",
+        "role": "not_stated",
+        "evidence": [
+          {
+            "location": "fig-3",
+            "quote": "Figure 3: Mean Weekly Medication Adherence by Intervention Group"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 31,
+    "quotesVerified": 31
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1",
+          "R8",
+          "R9"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "These all report change in LDL-C at 12 months from baseline, but R8 and R9 are summary forms of the same 12-month change and R9 adds an explicit comparison to control rather than the group-specific wording.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "P2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1",
+          "R8",
+          "R9"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "These all report change in LDL-C at 12 months from baseline, but the reported items do not specify physician incentives in the text provided.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "P3",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1",
+          "R8",
+          "R9"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "These all report change in LDL-C at 12 months from baseline, but the reported items do not specify shared patient and physician incentives in the text provided.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S1",
+        "verdict": "not_reported",
+        "reportedIds": [
+          "R3"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Both measure change in LDL-C from baseline to 15 months."
+      },
+      {
+        "id": "S2",
+        "verdict": "not_reported",
+        "reportedIds": [
+          "R3"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Both measure change in LDL-C from baseline to 15 months."
+      },
+      {
+        "id": "S3",
+        "verdict": "not_reported",
+        "reportedIds": [
+          "R3"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Both measure change in LDL-C from baseline to 15 months."
+      },
+      {
+        "id": "S4",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome clearly gives 12-month HbA1c change in diabetics only."
+      },
+      {
+        "id": "S5",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome clearly gives 12-month HbA1c change in diabetics only."
+      },
+      {
+        "id": "S6",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome clearly gives 12-month HbA1c change in diabetics only."
+      },
+      {
+        "id": "S7",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2",
+          "R11",
+          "R12",
+          "R13",
+          "R18"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "These are adherence outcomes based on medication use/GlowCaps, but the reported versions use daily, weekly, or subgroup-specific summaries rather than the prespecified 12-month baseline-to-12-month GlowCaps measure.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S8",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2",
+          "R11",
+          "R12",
+          "R13",
+          "R18"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "These are adherence outcomes based on medication use/GlowCaps, but the reported versions use daily, weekly, or subgroup-specific summaries rather than the prespecified 12-month baseline-to-12-month GlowCaps measure.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S9",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2",
+          "R11",
+          "R12",
+          "R13",
+          "R18"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "These are adherence outcomes based on medication use/GlowCaps, but the reported versions use daily, weekly, or subgroup-specific summaries rather than the prespecified 12-month baseline-to-12-month GlowCaps measure."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R7",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R10",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R15",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R16",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R17",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": []
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "tbl-4",
+      "quote": "12-mo Reduction in LDL-C level (95% CI)"
+    },
+    {
+      "prespecifiedId": "P2",
+      "location": "tbl-4",
+      "quote": "12-mo Reduction in LDL-C level (95% CI)"
+    },
+    {
+      "prespecifiedId": "P3",
+      "location": "tbl-4",
+      "quote": "12-mo Reduction in LDL-C level (95% CI)"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": "tbl-4",
+      "quote": "Mean medication adherence, % (95% CI)"
+    },
+    {
+      "prespecifiedId": "S8",
+      "location": "tbl-4",
+      "quote": "Mean medication adherence, % (95% CI)"
+    },
+    {
+      "prespecifiedId": "S9",
+      "location": null,
+      "quote": ""
+    }
+  ],
+  "rulings": [],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "P2",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "P3",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S2",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S4",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S5",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S6",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S7",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S8",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S9",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    }
+  ]
+}

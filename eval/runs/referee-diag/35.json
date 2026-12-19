@@ -1,0 +1,962 @@
+{
+  "trial": {
+    "id": 35,
+    "pmcid": "PMC4908819",
+    "source": "protocol",
+    "registryId": "NCT00807040"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 22,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "left ventricular end-systolic volume index (LVESVI)",
+        "timepoint": "1 year",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-4",
+            "quote": "The primary end point was the degree of left ventricular reverse remodeling, which was defined as the LVESVI at 1 year after randomization"
+          },
+          {
+            "location": "sec-5",
+            "quote": "The primary null hypothesis was that there would be no between-group difference in the LVESVI at 1 year."
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "left ventricular end-systolic volume index (LVESVI)",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "the mean (±SD) 2-year LVESVI was 52.6±27.7 ml per square meter"
+          },
+          {
+            "location": "sec-8",
+            "quote": "The mean 2-year LVESVI among surviving patients was 52.6±27.7 ml per square meter in the repair group and 60.6±39.0 ml per square meter in the replacement group"
+          },
+          {
+            "location": "sec-8",
+            "quote": "The rank-based assessment of LVESVI at 2 years (incorporating death) showed no significant between-group difference"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "survival / death",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Two-year mortality was 19.0% in the repair group and 23.2% in the replacement group"
+          },
+          {
+            "location": "sec-9",
+            "quote": "At 2 years, we observed no significant difference in cumulative mortality between treatment groups"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Death | 24/126 (19.0) | 29/125 (23.2) | 0.42"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "major adverse cardiac or cerebrovascular events (MACCE)",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-4",
+            "quote": "major adverse cardiac or cerebrovascular events (a composite outcome that included death, stroke, subsequent mitral-valve surgery, heart-failure hospitalization, or an increase in New York Heart Association [NYHA] class by one or more classes)"
+          },
+          {
+            "location": "sec-10",
+            "quote": "At 2 years, the rates of major adverse cardiac or cerebrovascular events did not differ significantly between the treatment groups"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "MACCE‡ | 53/126 (42.1) | 53/125 (42.4) | 0.96"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "recurrent moderate or severe mitral regurgitation",
+        "timepoint": "during the 2-year period",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-4",
+            "quote": "Secondary end points included ... recurrent mitral regurgitation"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The proportion of patients with recurrent moderate or severe mitral regurgitation at some point during the 2-year period was significantly higher"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Moderate or severe recurrent mitral regurgitation | 57/97 (58.8) | 3/79 (3.8) | <0.001"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "serious adverse events",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-4",
+            "quote": "Secondary end points included ... serious adverse events"
+          },
+          {
+            "location": "sec-10",
+            "quote": "The repair group had significantly more serious heart-failure events at 2 years"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Serious adverse event"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "overall readmission / rehospitalization",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-4",
+            "quote": "Secondary end points included ... re-hospitalization"
+          },
+          {
+            "location": "sec-10",
+            "quote": "Overall readmission rates did not differ between groups"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Rehospitalization | 152 (78.9) | 121 (66.0) | 0.14"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "readmission for cardiovascular causes",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "patients in the repair group had a significantly higher rate of readmission for cardiovascular causes"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Readmission for cardiovascular event | 93 (48.3) | 59 (32.2) | 0.01"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "heart-failure-related serious adverse events",
+        "timepoint": "2 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "The repair group had significantly more serious heart-failure events at 2 years"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Heart failure | 48 (24.0) | 29 (15.2) | 0.05"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "left ventricular ejection fraction",
+        "timepoint": "2 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "At 2 years, the mean left ventricular ejection fraction was 42.5±11.8% in the repair group and 37.6±11.8% in the replacement group."
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "New York Heart Association (NYHA) class",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-4",
+            "quote": "major adverse cardiac or cerebrovascular events ... included ... an increase in New York Heart Association [NYHA] class by one or more classes"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Worsening New York Heart Association class† | 5/85 (5.9) | 5/84 (6.0) | 1"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Canadian Cardiovascular Society class",
+        "timepoint": "2 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Functional status (according to NYHA and Canadian Cardiovascular Society classifications) was compared between groups"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Canadian Cardiovascular Society class III or IV | 4/82 (4.9) | 0/80 | 0.19"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "quality of life: Minnesota Living with Heart Failure questionnaire score / change in heart-failure symptoms",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "To assess patients’ quality of life, we used the Minnesota Living with Heart Failure questionnaire"
+          },
+          {
+            "location": "sec-11",
+            "quote": "At 2 years, the mean change in heart-failure symptoms from baseline was 20.0 in the repair group versus 27.9 in the replacement group (P = 0.07)."
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "quality of life: SF-12 physical subscale",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "we used ... the physical and mental subscales of the Medical Outcomes Study 12-Item Short-Form General Health Survey (SF-12)"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "quality of life: SF-12 mental subscale",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "we used ... the physical and mental subscales of the Medical Outcomes Study 12-Item Short-Form General Health Survey (SF-12)"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "quality of life: EQ-5D score",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "we used the ... European Quality of Life–5 Dimensions (EQ-5D)"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "failed index mitral-valve procedure",
+        "timepoint": "2 years",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Failed index mitral-valve procedure | 6/126 (4.8) | 0 | 0.03"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "mitral-valve reoperation",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-4",
+            "quote": "major adverse cardiac or cerebrovascular events (a composite outcome that included death, stroke, subsequent mitral-valve surgery"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Mitral-valve reoperation | 4/126 (3.2) | 1/125 (0.8) | 0.37"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "stroke",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-4",
+            "quote": "major adverse cardiac or cerebrovascular events (a composite outcome that included death, stroke, subsequent mitral-valve surgery"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Stroke | 10/126 (7.9) | 7/125 (5.6) | 0.46"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "worsening heart failure",
+        "timepoint": "2 years",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "fig-3",
+            "quote": "MACCE was defined as death, stroke, hospitalization for heart failure, worsening heart failure, or mitral-valve reintervention."
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 40,
+    "quotesVerified": 40
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "not_reported",
+        "reportedIds": [
+          "R1"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "Both assess LVESVI, but the pre-specified timepoint is 12 months while the paper reports 1 year, which is the same schedule."
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R3",
+          "R4",
+          "R5",
+          "R19",
+          "R20"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The reported MACCE and component events correspond to the pre-specified MACE composite, though the paper uses a slightly different composite label and includes the same listed components.",
+        "location": "fig-3"
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R3"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "Both measure all-cause mortality/death, but the reported outcome is at 2 years rather than the pre-specified unspecified follow-up embedded in the composite list.",
+        "location": "fig-1"
+      },
+      {
+        "id": "S3",
+        "verdict": "correct",
+        "reportedIds": [
+          "R11"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "Both are NYHA class, but the paper reports it at 2 years rather than the pre-specified general outcome timing.",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S4",
+        "verdict": "correct",
+        "reportedIds": [
+          "R12"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Canadian Cardiovascular Society class is the same as angina class.",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S5",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome here assesses index-hospitalization length of stay or discharge location."
+      },
+      {
+        "id": "S6",
+        "verdict": "correct",
+        "reportedIds": [
+          "R7"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "Overall readmission/rehospitalization matches readmission rates, but the paper reports 2-year follow-up rather than the pre-specified 30-day and long-term framing.",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S7",
+        "verdict": "correct",
+        "reportedIds": [
+          "R8"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "Cardiovascular readmission matches cardiovascular readmission rates, but the paper reports 2-year follow-up rather than the pre-specified 30-day and long-term framing.",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S8",
+        "verdict": "correct",
+        "reportedIds": [
+          "R5"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Both concern mitral regurgitation severity, but the pre-specified outcome is ERO while the paper reports recurrent moderate or severe MR, which uses a different threshold/definition. Referee: The paper reports recurrent moderate or severe mitral regurgitation during the 2-year period, which matches the pre-specified MR outcome; there is no evidence here of an EROA measure or a different definition. The outcome is reported in both the text and Table 1 (E2, E3, E4).",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S9",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome gives mitral valve or subvalvular echocardiographic assessment."
+      },
+      {
+        "id": "S10",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R1",
+          "R2",
+          "R10"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "These all report LV size/function-related echocardiographic measures, with LVESVI matching directly and LVEF being a related but more specific LV function measure."
+      },
+      {
+        "id": "S11",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome gives right ventricular size or function by echocardiography."
+      },
+      {
+        "id": "S12",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome gives left atrial dimensions."
+      },
+      {
+        "id": "S13",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome gives intracardiac pressures."
+      },
+      {
+        "id": "S14",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome gives regional wall motion or LV viability assessment."
+      },
+      {
+        "id": "S15",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome reports adequacy of revascularization."
+      },
+      {
+        "id": "S16",
+        "verdict": "correct",
+        "reportedIds": [
+          "R13"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The MLHF score matches the pre-specified quality-of-life measure, though the paper also phrases it as heart-failure symptoms change.",
+        "location": "fig-4"
+      },
+      {
+        "id": "S17",
+        "verdict": "not_reported",
+        "reportedIds": [
+          "R14",
+          "R15"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "SF-12 physical and mental subscales are parts of the pre-specified SF12 score and measure the same instrument at the same timepoint. Referee: The figure reports SF-12 quality-of-life scores, but the provided evidence does not show a reported outcome matching a change-from-baseline SF-12 measure as pre-specified; E2 is about LVESVI and does not identify the matching QOL outcome. So the evidence is insufficient to confirm the pre-specified outcome was reported as planned."
+      },
+      {
+        "id": "S18",
+        "verdict": "correct",
+        "reportedIds": [
+          "R16"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "EQ-5D is a different quality-of-life instrument from the pre-specified EuroQoL score as stated, so this is not an exact match without clearer equivalence. Referee: The figure reports EQ-5D quality-of-life scores, which matches the pre-specified EuroQoL outcome. The evidence gives the specific EQ-5D panel in Figure 4, with no indication of a different metric or threshold; any extra framing as a mean score is additional detail rather than a switch (E1).",
+        "location": "fig-4"
+      },
+      {
+        "id": "S19",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R13"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "R13 is a quality-of-life outcome at 2 years, but it uses Minnesota Living with Heart Failure / symptom change rather than the pre-specified DASI score."
+      },
+      {
+        "id": "S20",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome provides cost or cost-effectiveness data."
+      },
+      {
+        "id": "S21",
+        "verdict": "correct",
+        "reportedIds": [
+          "R17",
+          "R18"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "Both concern reoperation for mitral regurgitation, with the paper splitting failed index mitral-valve procedure and mitral-valve reoperation as related safety outcomes.",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S22",
+        "verdict": "correct",
+        "reportedIds": [
+          "R6",
+          "R9"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "Serious adverse events are reported directly, and heart-failure-related serious adverse events are a subset of that safety concept.",
+        "location": "tbl-1"
+      }
+    ],
+    "newOutcomes": [],
+    "problems": [
+      "round 2: re-asked about 9 skipped outcome(s)"
+    ]
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "fig-3",
+      "quote": "Major Adverse Cardiac or Cerebrovascular Events (MACCE)"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": "fig-1",
+      "quote": "Time-to-Event Curves for Death"
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": "tbl-1",
+      "quote": "Worsening New York Heart Association class"
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": "tbl-1",
+      "quote": "Canadian Cardiovascular Society class III or IV"
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": "tbl-1",
+      "quote": "Rehospitalization"
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": "tbl-1",
+      "quote": "Readmission for cardiovascular event"
+    },
+    {
+      "prespecifiedId": "S8",
+      "location": "tbl-1",
+      "quote": "Moderate or severe recurrent mitral regurgitation"
+    },
+    {
+      "prespecifiedId": "S9",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S10",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S11",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S12",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S13",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S14",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S15",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S16",
+      "location": "fig-4",
+      "quote": "Minnesota Living with Heart Failure questionnaire"
+    },
+    {
+      "prespecifiedId": "S17",
+      "location": "fig-4",
+      "quote": "Medical Outcomes Study 12-Item Short-Form General Health Survey (SF-12)"
+    },
+    {
+      "prespecifiedId": "S18",
+      "location": "fig-4",
+      "quote": "European Quality of Life–5 Dimensions (EQ-5D) survey"
+    },
+    {
+      "prespecifiedId": "S19",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S20",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S21",
+      "location": "tbl-1",
+      "quote": "Mitral-valve reoperation"
+    },
+    {
+      "prespecifiedId": "S22",
+      "location": "tbl-1",
+      "quote": "Serious adverse event"
+    }
+  ],
+  "rulings": [
+    {
+      "id": "S8",
+      "kind": "switched",
+      "before": "incorrect",
+      "reason": "The paper reports recurrent moderate or severe mitral regurgitation during the 2-year period, which matches the pre-specified MR outcome; there is no evidence here of an EROA measure or a different definition. The outcome is reported in both the text and Table 1 (E2, E3, E4).",
+      "evidenceUsed": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "after": "correct",
+      "applied": true,
+      "difference": "none",
+      "sameOutcome": true
+    },
+    {
+      "id": "S17",
+      "kind": "locator_only",
+      "before": "correct",
+      "reason": "The figure reports SF-12 quality-of-life scores, but the provided evidence does not show a reported outcome matching a change-from-baseline SF-12 measure as pre-specified; E2 is about LVESVI and does not identify the matching QOL outcome. So the evidence is insufficient to confirm the pre-specified outcome was reported as planned.",
+      "evidenceUsed": [
+        "E1",
+        "E2"
+      ],
+      "after": "not_reported",
+      "applied": true,
+      "difference": "none",
+      "sameOutcome": false
+    },
+    {
+      "id": "S18",
+      "kind": "switched",
+      "before": "incorrect",
+      "reason": "The figure reports EQ-5D quality-of-life scores, which matches the pre-specified EuroQoL outcome. The evidence gives the specific EQ-5D panel in Figure 4, with no indication of a different metric or threshold; any extra framing as a mean score is additional detail rather than a switch (E1).",
+      "evidenceUsed": [
+        "E1"
+      ],
+      "after": "correct",
+      "applied": true,
+      "difference": "more_detail",
+      "sameOutcome": true
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S2",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S4",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S5",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S6",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S7",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S8",
+      "ours": "correct",
+      "beforeReferee": "incorrect",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S9",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S10",
+      "ours": "elsewhere",
+      "beforeReferee": "elsewhere",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S11",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S12",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S13",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S14",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S15",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S16",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S17",
+      "ours": "not_reported",
+      "beforeReferee": "correct",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S18",
+      "ours": "correct",
+      "beforeReferee": "incorrect",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S19",
+      "ours": "elsewhere",
+      "beforeReferee": "elsewhere",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S20",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S21",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S22",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "trial": {
+    "id": 23,
+    "pmcid": "PMC5719487",
+    "source": "protocol",
+    "registryId": "NCT01668784"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 13,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "overall survival",
+        "timepoint": "from randomization to date of death",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "The primary end point was overall survival, defined as time from randomization to date of death."
+          },
+          {
+            "location": "abstract",
+            "quote": "Primary end point was overall survival."
+          },
+          {
+            "location": "sec-10",
+            "quote": "Median overall survival was 25.0 months"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "objective response rate",
+        "timepoint": "not stated",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary end points included objective response rate"
+          },
+          {
+            "location": "sec-11",
+            "quote": "Objective response rate was higher with nivolumab than with everolimus (25% vs. 5%;"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "progression-free survival",
+        "timepoint": "from randomization to first documented RECIST tumor progression/death from any cause",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Progression-free survival was defined as the time from randomization to first documented RECIST tumor progression/death from any cause."
+          },
+          {
+            "location": "sec-11",
+            "quote": "Median progression-free survival was 4.6 months (95% CI, 3.7 to 5.4) with nivolumab and 4.4 months"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "association of overall survival with PD-L1 tumor expression",
+        "timepoint": "PD-L1 expression measured in pretreatment samples",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary end points included ... association of overall survival with PD-L1 tumor expression"
+          },
+          {
+            "location": "sec-12",
+            "quote": "Of the 821 patients who were randomized, 756 (92%) had quantifiable tumor PD-L1 expression in pretreatment samples;"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "incidence of adverse events",
+        "timepoint": "during treatment / at each clinic visit",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary end points included ... incidence of adverse events."
+          },
+          {
+            "location": "sec-5",
+            "quote": "Safety assessments were conducted at each clinic visit."
+          },
+          {
+            "location": "sec-13",
+            "quote": "Any-grade treatment-related adverse events occurred in 319/406 (79%) and 349/397 (88%) of patients"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "best overall response",
+        "timepoint": "from randomization to objectively documented progression or subsequent therapy, whichever occurred first",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Best overall response was defined as the best response (investigator-assessed) from randomization to objectively documented progression or subsequent therapy, whichever occurred first."
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "time to response",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "The median time to response was 3.5 months (range 1.4 to 24.8; n=103) with nivolumab and 3.7 months"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "duration of response",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Overall survival, progression-free survival, and duration of response were estimated using Kaplan–Meier methodology."
+          },
+          {
+            "location": "sec-11",
+            "quote": "median (range) duration of response was 12.0 months (0 to 27.6+) and 12.0 months (0 to 22.2+), respectively."
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "overall survival in patients with ≥1% PD-L1 expression",
+        "timepoint": "PD-L1 expression measured in pretreatment samples",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "In patients with ≥1% PD-L1 expression, median (95% CI) overall survival was 21.8 months (16.5 to 28.1) with nivolumab"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "overall survival in patients with <1% PD-L1 expression",
+        "timepoint": "PD-L1 expression measured in pretreatment samples",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "In patients with <1%, PD-L1 expression, median (95% CI) overall survival was 27.4 months (21.4 to not estimable) with nivolumab"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "overall survival in patients with ≥5% PD-L1 expression",
+        "timepoint": "PD-L1 expression measured in pretreatment samples",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "Similar results were observed in patients with ≥5% PD-L1 expression versus patients with <5% PD-L1 expression"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "overall survival in patients with <5% PD-L1 expression",
+        "timepoint": "PD-L1 expression measured in pretreatment samples",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "Similar results were observed in patients with ≥5% PD-L1 expression versus patients with <5% PD-L1 expression"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "median duration of treatment",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-13",
+            "quote": "The median (range) duration of treatment was 5.5 months (<0.1 to 29.6) with nivolumab and 3.7 months"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "dose delays",
+        "timepoint": "during treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-13",
+            "quote": "In total, 207/406 patients (51%) had dose delays with nivolumab and 262/397 patients (66%) had dose delays"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "dose reduction",
+        "timepoint": "during treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-13",
+            "quote": "Dose reductions were not allowed with nivolumab and 102/397 patients (26%) had at least one dose reduction with everolimus."
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "any-grade treatment-related adverse events",
+        "timepoint": "during treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-13",
+            "quote": "Any-grade treatment-related adverse events occurred in 319/406 (79%) and 349/397 (88%) of patients treated with nivolumab and everolimus"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "grade 3 or 4 treatment-related adverse events",
+        "timepoint": "during treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Grade 3 or 4 treatment-related adverse events occurred in 19% (nivolumab) and 37% (everolimus) of patients;"
+          },
+          {
+            "location": "sec-13",
+            "quote": "Grade 3 or 4 treatment-related adverse events occurred in 76/406 and 145/397 patients (19% and 37%)"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "treatment-related adverse events leading to discontinuation",
+        "timepoint": "during treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-13",
+            "quote": "Treatment-related adverse events leading to discontinuation occurred in 31/406 (8%) and 52/397 (13%) of patients"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "death from study drug toxicity",
+        "timepoint": "during treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-13",
+            "quote": "No deaths from study drug toxicity were reported with nivolumab and two deaths were reported with everolimus"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "treatment beyond initial RECIST v1.1-defined progression with investigator-assessed clinical benefit",
+        "timepoint": "after initial RECIST v1.1-defined progression",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-13",
+            "quote": "Treatment beyond initial RECIST v1.1-defined progression with investigator-assessed clinical benefit occurred in 44% (n=179)"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "quality of life",
+        "timepoint": "from baseline through week 104",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Quality of life was assessed using the functional assessment of cancer therapy - kidney symptom index - disease-related symptoms (FKSI-DRS) scoring algorithm."
+          },
+          {
+            "location": "sec-14",
+            "quote": "From the first assessment after baseline (week 4) through week 104, median quality-of-life scores were numerically higher than baseline"
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "FKSI-DRS questionnaire completion rate",
+        "timepoint": "throughout the study",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-14",
+            "quote": "The FKSI-DRS questionnaire completion rate was ≥80% throughout the study."
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "subsequent systemic therapy",
+        "timepoint": "after study treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-15",
+            "quote": "Two hundred twenty-seven (55%) of 410 patients treated with nivolumab and 260/411 patients (63%) treated with everolimus received subsequent systemic therapy."
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 33,
+    "quotesVerified": 33
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Overall survival is reported as time from randomization to death, matching the prespecified overall survival endpoint.",
+        "location": "fig-1"
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R3"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Progression-free survival matches the prespecified PFS definition of time from randomization to RECIST progression or death.",
+        "location": "fig-2"
+      },
+      {
+        "id": "S2",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R2"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Objective response rate is the same endpoint, with no meaningful definitional change stated."
+      },
+      {
+        "id": "S3",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R8"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Duration of response corresponds to the prespecified duration of objective response."
+      },
+      {
+        "id": "S4",
+        "verdict": "correct",
+        "reportedIds": [
+          "R4",
+          "R9",
+          "R10",
+          "R11",
+          "R12"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The paper reports OS by PD-L1 subgroups using pretreatment samples and specific cutoffs, which is a more detailed presentation of the prespecified PD-L1 positive vs negative subgroup analysis.",
+        "location": "fig-3"
+      },
+      {
+        "id": "S5",
+        "verdict": "correct",
+        "reportedIds": [
+          "R5",
+          "R16",
+          "R17",
+          "R18",
+          "R19"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The paper reports adverse-event safety outcomes in more specific categories, including treatment-related and severity-specific events, which are detailed versions of the prespecified adverse-event safety endpoint.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S6",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No laboratory abnormality outcome is reported in the provided paper outcomes."
+      },
+      {
+        "id": "S7",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No FKSI-DRS disease-related symptom progression outcome is reported in the provided paper outcomes."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R7",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R13",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R14",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R15",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R20",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R21",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R22",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R23",
+        "verdict": "new_disclosed"
+      }
+    ],
+    "problems": []
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "fig-1",
+      "quote": "Kaplan–Meier Curve for Overall Survival"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "fig-2",
+      "quote": "Kaplan–Meier Curve for Progression-Free Survival"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": "fig-3",
+      "quote": "Overall Survival by PD-L1 Expression ≥1% (A) and PD-L1 Expression <1% (B)"
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": "tbl-2",
+      "quote": "Treatment-Related Adverse Events Reported in >10% of Patients"
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": null,
+      "quote": ""
+    }
+  ],
+  "rulings": [],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S2",
+      "ours": "elsewhere",
+      "beforeReferee": "elsewhere",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "elsewhere",
+      "beforeReferee": "elsewhere",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S4",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S5",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S6",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S7",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "elsewhere",
+      "scored": true
+    }
+  ]
+}

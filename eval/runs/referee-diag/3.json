@@ -1,0 +1,678 @@
+{
+  "trial": {
+    "id": 3,
+    "pmcid": "PMC5705936",
+    "source": "protocol",
+    "registryId": "NCT01673867"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 18,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Overall survival",
+        "timepoint": "primary analysis; interim analysis, minimum follow-up 13.2 months; updated follow-up minimum 17.2 months",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "The primary endpoint was overall survival"
+          },
+          {
+            "location": "sec-11",
+            "quote": "At the time of interim analysis (minimum follow-up for overall survival, 13.2 months), median overall survival was 12.2 months"
+          },
+          {
+            "location": "sec-11",
+            "quote": "With additional follow-up (minimum, 17.2 months), median overall survival was 12.2 months"
+          },
+          {
+            "location": "fig-1",
+            "quote": "(A) Kaplan-Meier plot of overall survival."
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 4,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Objective response rate",
+        "timepoint": "week 9 and every 6 weeks thereafter until disease progression; interim analysis",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary efficacy endpoints included investigator-assessed confirmed objective response rate and progression-free survival"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Tumor response was assessed per Response Evaluation Criteria In Solid Tumors, version 1.1 (RECIST v1.1)13 at week 9 and every 6 weeks thereafter until disease progression."
+          },
+          {
+            "location": "sec-11",
+            "quote": "Confirmed objective response rate was significantly higher for nivolumab versus docetaxel"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Objective response rate,* n (%) [95% CI] | 56 (19) [15, 24] | 36 (12) [9, 17]"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 4,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Progression-free survival",
+        "timepoint": "week 9 and every 6 weeks thereafter until disease progression; interim analysis",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary efficacy endpoints included investigator-assessed confirmed objective response rate and progression-free survival"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Tumor response was assessed per Response Evaluation Criteria In Solid Tumors, version 1.1 (RECIST v1.1)13 at week 9 and every 6 weeks thereafter until disease progression."
+          },
+          {
+            "location": "fig-1",
+            "quote": "(D) Kaplan-Meier plot of progression-free survival."
+          },
+          {
+            "location": "sec-11",
+            "quote": "Median progression-free survival and 1-year progression-free survival rates were 2.3 months"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 4,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Overall survival by PD-L1 expression level",
+        "timepoint": "interim analysis; updated follow-up based on July 2015 database lock",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Tumor PD-L1 protein expression was retrospectively assessed in prospectively collected, pretreatment (archival or recent) tumor biopsies"
+          },
+          {
+            "location": "sec-11",
+            "quote": "Nivolumab demonstrated improved overall survival, progression-free survival (Fig. S7) and objective response rates (Table S5) at prespecified ≥1%, ≥5% and ≥10% PD-L1 expression levels."
+          },
+          {
+            "location": "sec-11",
+            "quote": "Overall survival by PD-L1 expression level based on the July 2015 database lock is shown in Fig. S8B"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Progression-free survival by PD-L1 expression level",
+        "timepoint": "interim analysis",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Tumor PD-L1 protein expression was retrospectively assessed in prospectively collected, pretreatment (archival or recent) tumor biopsies"
+          },
+          {
+            "location": "sec-11",
+            "quote": "Nivolumab demonstrated improved overall survival, progression-free survival (Fig. S7) and objective response rates (Table S5) at prespecified ≥1%, ≥5% and ≥10% PD-L1 expression levels."
+          },
+          {
+            "location": "sec-11",
+            "quote": "Progression-free survival across all prespecified PD-L1 subgroups based on the interim analysis database lock is provided in Fig. S8A."
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Objective response rate by PD-L1 expression level",
+        "timepoint": "interim analysis",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Tumor PD-L1 protein expression was retrospectively assessed in prospectively collected, pretreatment (archival or recent) tumor biopsies"
+          },
+          {
+            "location": "sec-11",
+            "quote": "Nivolumab demonstrated improved overall survival, progression-free survival (Fig. S7) and objective response rates (Table S5) at prespecified ≥1%, ≥5% and ≥10% PD-L1 expression levels."
+          },
+          {
+            "location": "sec-11",
+            "quote": "At the time of interim analysis, test for interaction suggested a strong predictive association between PD-L1 and clinical outcome at all expression levels for all efficacy endpoints."
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Time to response",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Median time to response,¶,ǁ months (range) | 2.1 (1.2, 8.6) | 2.6 (1.4, 6.3)"
+          },
+          {
+            "location": "sec-11",
+            "quote": "Median time to response was 2.1 months (range, 1.2–8.6) for nivolumab and 2.6 months (range, 1.4–6.3) for docetaxel"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Duration of response",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Median duration of response,¶,** months (range) | 17.2 (1.8, 22.6+) | 5.6 (1.2+, 15.2+)"
+          },
+          {
+            "location": "sec-11",
+            "quote": "Median duration of response was 17.2 months (range, 1.8–22.6+) for nivolumab and 5.6 months (range, 1.2+ to 15.2+) for docetaxel."
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "One-year overall survival rate",
+        "timepoint": "1 year",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "One-year overall survival rates were 51% (95% CI, 45 to 56) and 39% (95% CI, 33 to 45)"
+          },
+          {
+            "location": "abstract",
+            "quote": "One-year overall survival rates were 51% (95% CI, 45 to 56) for nivolumab and 39% (95% CI, 33 to 45) for docetaxel."
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Eighteen-month overall survival rate",
+        "timepoint": "18 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "Eighteen-month overall survival rates were 39% (95% CI, 34 to 45) and 23% (95% CI, 19 to 28)"
+          },
+          {
+            "location": "abstract",
+            "quote": "18-month overall survival rates were 39% (95% CI, 34 to 45) for nivolumab and 23% (95% CI, 19 to 28) for docetaxel."
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Confirmed objective response rate in patients who continued beyond initial progression",
+        "timepoint": "after initial progression",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "In total, 71 (25%) nivolumab patients continued treatment beyond initial progression, 16 (23%) of whom demonstrated a non-conventional pattern of benefit."
+          },
+          {
+            "location": "sec-8",
+            "quote": "Non-conventional benefit ... in patients treated beyond initial progression was not included for response-based analyses (objective response rate or progression-free survival)."
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Adverse events",
+        "timepoint": "during treatment and follow-up",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Safety was assessed by evaluating the incidence of adverse events and laboratory parameters, graded using National Cancer Institute Common Terminology Criteria for Adverse Events, version 4.0."
+          },
+          {
+            "location": "sec-12",
+            "quote": "The frequencies of all-causality, any-grade adverse events were similar between arms"
+          },
+          {
+            "location": "sec-12",
+            "quote": "Treatment-related adverse events were low in severity with nivolumab and less frequent (any-grade: 69%; grade 3–4: 10%) than with docetaxel (any-grade: 88%; grade 3–4: 54%)"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Treatment-related adverse events",
+        "timepoint": "during treatment and follow-up",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Safety was assessed by evaluating the incidence of adverse events and laboratory parameters, graded using National Cancer Institute Common Terminology Criteria for Adverse Events, version 4.0."
+          },
+          {
+            "location": "sec-12",
+            "quote": "Treatment-related adverse events were low in severity with nivolumab and less frequent (any-grade: 69%; grade 3–4: 10%) than with docetaxel (any-grade: 88%; grade 3–4: 54%)"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Total patients with an event | Nivolumab*n = 287 | Docetaxeln = 268"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Grade 3–4 treatment-related adverse events",
+        "timepoint": "during treatment and follow-up",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "Treatment-related adverse events were low in severity with nivolumab and less frequent (any-grade: 69%; grade 3–4: 10%) than with docetaxel (any-grade: 88%; grade 3–4: 54%)"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Any Graden (%) | Grade 3–4†n (%) | Any Graden (%) | Grade 3–4†n (%)"
+          },
+          {
+            "location": "abstract",
+            "quote": "Grade 3–5 treatment-related adverse events were reported in 10% of nivolumab and 54% of docetaxel-treated patients."
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Treatment-related serious adverse events",
+        "timepoint": "during treatment and follow-up",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "Treatment-related serious adverse events were less frequent with nivolumab (any-grade: 7%; grade 3–4: 5%) than docetaxel (any-grade: 20%; grade 3–4: 18%)"
+          },
+          {
+            "location": "sec-12",
+            "quote": "The frequencies of treatment-related adverse events, serious adverse events and adverse events leading to discontinuation were similar between patients with ≥1% PD-L1and <1% PD-L1 expression"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Adverse events leading to discontinuation",
+        "timepoint": "during treatment and follow-up",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "Discontinuation due to treatment–related adverse events was less frequent with nivolumab (5%) than docetaxel (15%)"
+          },
+          {
+            "location": "sec-12",
+            "quote": "The frequencies of treatment-related adverse events, serious adverse events and adverse events leading to discontinuation were similar between patients with ≥1% PD-L1and <1% PD-L1 expression"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Specific treatment-related adverse events: fatigue, nausea, decreased appetite, asthenia, diarrhea, peripheral edema, myalgia, anemia, alopecia, neutropenia, febrile neutropenia, leukopenia",
+        "timepoint": "during treatment and follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Fatigue | 46 (16) | 3 (1) | 78 (29) | 13 (5)"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Neutropenia | 1 (<1) | 0 | 83 (31) | 73 (27)"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Febrile neutropenia | 0 | 0 | 27 (10) | 26 (10)‡"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Time to onset of treatment-related select adverse events",
+        "timepoint": "during treatment",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "Across categories, median times to onset of any-grade treatment-related select adverse events for nivolumab ranged from 0.9 to 31.1 weeks (Table S11)."
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Resolution of treatment-related select adverse events",
+        "timepoint": "during follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "Across categories, 44% to 100% of treatment-related select adverse events resolved, with median times to resolution ranging from 0.1 to 12.1 weeks (Table S11)."
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Time to resolution of treatment-related select endocrinopathies",
+        "timepoint": "during follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "Median time to resolution of treatment-related select endocrinopathies was not reached"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Treatment continuation beyond initial progression",
+        "timepoint": "after initial progression",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "In total, 71 (25%) nivolumab patients continued treatment beyond initial progression"
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Non-conventional pattern of benefit among patients treated beyond progression",
+        "timepoint": "after initial progression",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "16 (23%) of whom demonstrated a non-conventional pattern of benefit."
+          },
+          {
+            "location": "sec-8",
+            "quote": "Non-conventional benefit ... in patients treated beyond initial progression was not included for response-based analyses"
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline characteristics: age, gender, race, ECOG performance status, disease stage, smoking status, EGFR mutation status, ALK translocation status, KRAS mutation status, prior maintenance, number of prior systemic regimens, type of prior systemic therapy, best response to most recent prior systemic regimen",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Median age, years (range) | 61 (37, 84) | 64 (21,85) | 62 (21, 85)"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "ECOG performance status, n (%)"
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Best response to most recent prior systemic regimen (per investigator), n (%)"
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": false
+      }
+    ],
+    "quotesChecked": 56,
+    "quotesVerified": 55
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1",
+          "R9",
+          "R10"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "These all report overall survival, but at different analysis timepoints/follow-up periods rather than the prespecified 24-month endpoint.",
+        "location": "fig-1"
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "Objective response rate is the same measure, but the paper reports it at interim analysis with response assessments starting at week 9 rather than the prespecified 24-month endpoint.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R3"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "Progression-free survival is the same measure, but the paper reports it at interim analysis with assessments starting at week 9 rather than the prespecified 24-month endpoint.",
+        "location": "fig-1"
+      },
+      {
+        "id": "S3",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "changed": false,
+        "difference": "schedule",
+        "reason": "These subgroup analyses by PD-L1 expression address the same prespecified subgroup question, but the paper reports them at interim analysis rather than specifically after 24 months."
+      },
+      {
+        "id": "S4",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome here measures LCSS-based disease-related symptom progression at 24 months; the paper reports efficacy, survival, response, and safety outcomes instead."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R7",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R8",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R11",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R12",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R13",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R15",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R16",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R17",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R18",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R19",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R20",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R21",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R22",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": [
+      "round 2: re-asked about 1 skipped outcome(s)"
+    ]
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "fig-1",
+      "quote": "(A) Kaplan-Meier plot of overall survival."
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "tbl-2",
+      "quote": "Objective response rate,* n (%) [95% CI]"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": "fig-1",
+      "quote": "(D) Kaplan-Meier plot of progression-free survival."
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": null,
+      "quote": ""
+    }
+  ],
+  "rulings": [],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S2",
+      "ours": "correct",
+      "beforeReferee": "correct",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "elsewhere",
+      "beforeReferee": "elsewhere",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S4",
+      "ours": "not_reported",
+      "beforeReferee": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    }
+  ]
+}
