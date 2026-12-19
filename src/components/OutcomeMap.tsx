@@ -48,7 +48,7 @@ export function OutcomeMap({ rows, onOpen }: { rows: Row[]; onOpen: (id: string)
         return (
           <div role="listitem" key={r.id} className="rise" style={{ animationDelay: `${Math.min(i * 40, 600)}ms` }}>
             <button type="button" onClick={() => onOpen(r.id)}
-              className="group w-full text-left grid md:grid-cols-[minmax(0,1fr)_150px_minmax(0,1fr)] gap-3 items-center rounded-xl p-1 hover:bg-card focus-visible:bg-card transition"
+              className="group w-full text-left grid md:grid-cols-[minmax(0,1fr)_150px_minmax(0,1fr)] gap-3 items-center md:min-h-[5.5rem] rounded-xl p-1 hover:bg-card focus-visible:bg-card transition"
               aria-label={`${r.id}: ${r.text}. Verdict: ${v.label}. Open details.`}>
               <div className="rounded-xl border border-line bg-card p-3 group-hover:border-muted transition">
                 <div className="flex items-center gap-2 text-[11px] text-muted">
@@ -72,7 +72,7 @@ export function OutcomeMap({ rows, onOpen }: { rows: Row[]; onOpen: (id: string)
                   {r.overridden && <span className="text-[10px] text-muted" title={`Changed by a reviewer from "${verdictOf(r.modelVerdict).label}"`}>edited</span>}
                 </span>
                 {r.difference && r.difference !== "none" && (
-                  <span className="relative text-[11px] text-muted text-center bg-paper px-1 rounded">{DIFFERENCE_LABEL[r.difference] ?? r.difference}</span>
+                  <span className="md:absolute md:top-[calc(50%+16px)] md:inset-x-0 text-[11px] text-muted text-center leading-tight">{DIFFERENCE_LABEL[r.difference] ?? r.difference}</span>
                 )}
               </div>
               <div className={`rounded-xl p-3 min-h-[3.5rem] transition ${r.matched.length || r.location ? "border border-line bg-card group-hover:border-muted" : "border border-dashed"}`}

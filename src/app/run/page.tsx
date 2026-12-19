@@ -68,6 +68,9 @@ function LiveRun() {
         <h1 className="font-serif text-3xl font-semibold mt-2">{error ? "The run stopped" : "The agents are working…"}</h1>
         <p className="text-sm text-muted mt-2">Each card lights up as its agent runs. Click a finished card to see what it produced.</p>
       </header>
+      <p className="sr-only" aria-live="polite">
+        {events.length ? `${events[events.length - 1].agent}: ${events[events.length - 1].status === "start" ? "working. " : ""}${events[events.length - 1].message}` : ""}
+      </p>
       <Pipeline events={events} selected={step} onSelect={(a) => setStep(step === a ? null : a)} />
       {step && <StepDetail agent={step} state={states[step]} onClose={() => setStep(null)} />}
       {error && (
