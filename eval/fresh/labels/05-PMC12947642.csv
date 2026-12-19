@@ -1,0 +1,24 @@
+"id","kind","outcome (as pre-specified, one measure at one timepoint)","verdict","where in the paper","note"
+"P1","primary","Incidence of Adverse Events. All causality Treatment Emergent Adverse Events. Any event that was not present prior to the initiation of the treatment, or any event that was already present but increased in intensity or frequency following treatment, was recorded as a treatment-emergent adverse event. [time frame: 0 to 12 months]","","",""
+"P2","primary","Change From Baseline in Low Back Pain Numerical Rating Scale (LBP NRS) Score. Each question will be assessed by the subject on an 11-point scale with 0 = ""no pain"" and 10 = ""the worst possible pain you can imagine."" A lower score indicates less pain.
+
+The Low Back Pain Numerical Rating score throughout this protocol is defined as the average of the score of the three questions:
+
+1. Low back pain intensity now
+2. Worst low back pain intensity in the last 14 days
+3. Average low back pain intensity over the last 14 days
+
+Part A PP353 was an open label arm (3 participants): this outcome measure was not determined. No summary analyses were conducted for efficacy in Part A.. [time frame: 12 months]","","",""
+"S1","secondary","Change From Baseline in Roland Morris Disability Questionnaire-23 Score. The Roland Morris Disability Questionnaire (RMDQ)-23 is a self-administered disability measure consisting of 23 questions. Participants are asked to read a list of 23 sentences and answer ""yes"" or ""no"" to each question depending on how the participant feels each sentence describes them today. . The total number of ""yes"" responses gives a score from 0 to 23. A lower score indicates less disability. Participants required a score of at least 9 to enter the study
+
+Part A PP353 was an open label arm (3 participants): this outcome measure was not determined. No summary analyses were conducted for efficacy in Part A.. [time frame: 12 months]","","",""
+"S2","secondary","Clinically Relevant Improvement (≥30%) in RMDQ-23. The Roland Morris Disability Questionnaire (RMDQ)-23 is a self-administered disability measure consisting of 23 questions. Participants are asked to read a list of 23 sentences and answer ""yes"" or ""no"" to each question depending on how the participant feels each sentence describes them today. . The total number of ""yes"" responses gives a score from 0 to 23. A lower score indicates less disability. Participants required a score of at least 9 to enter the study
+
+Part A PP353 was an open label arm (3 participants): this outcome measure was not determined. No summary analyses were conducted for efficacy in Part A.. [time frame: 12 months]","","",""
+"S3","secondary","Change From Baseline in Oswestry Disability Index. The ODI is a subject-completed questionnaire which gives a subjective percentage score of level of function (disability) in activities of daily living. A lower score indicates less disability. Scores are interpreted as follows: 0-20%: minimal disability 21-40%: moderate disability 41-60%: severe disability 61-80% crippled 81-100%: bed-bound
+
+Part A PP353 was an open label arm (3 participants): this outcome measure was not determined. No summary analyses were conducted for efficacy in Part A.. [time frame: 12 months]","","",""
+"O1","secondary","Change From Baseline of Average Low Back Pain (LBP) Intensity Numerical Rating Scale (NRS) Daily Score Over a 7-day Period. Mean Low Back Pain intensity scored on a 0-10 Numerical Rating Scale daily for 7 days prior to a time point visit. Each daily score was recorded on an 11-point NRS scale where 0 = ""no pain"" and ""10 = the worst pain you can imagine"". A lower score indicates less pain.
+
+Part A PP353 was an open label arm (3 participants): this outcome measure was not determined. No summary analyses were conducted for efficacy in Part A.. [time frame: 12 months]","","",""
+"N1","new","(added outcome: one row per outcome reported in a results table or figure that was not pre-specified)","","",""

@@ -1,0 +1,15 @@
+"id","kind","outcome (as pre-specified, one measure at one timepoint)","verdict","where in the paper","note"
+"P1","primary","Incidence of manifestations related to clinical worsening. Occurrence one failure event within 24 months after Baseline. A failure event is considered when at least one of the following manifestations is detected during the study period:
+
+* incident stroke
+* increase of disability corresponding to an increase in the mRS score of at least 1 point to result in a score of 2 or greater
+* cognitive decline corresponding to a reduction of at least 4 points of the VADAS-Cog score. [time frame: 24 months]","","",""
+"S1","secondary","Incidence of adverse events. Number of serious AEs, type of severe AEs, Total number of AEs. [time frame: 24 months]","","",""
+"O1","secondary","Change of cognitive performance on CDR. Individual variation of different cognitive measures obtained using the Clinical Dementia Rating Scale Sum of Boxes (CDR-SB); score 0 to 18. [time frame: 24 months]","","",""
+"O2","secondary","Change of cognitive performances on MDRS. Individual variation of different cognitive measures obtained using the Mattis Dementia Rating Scale (MDRS); score 0 to 144. [time frame: 24 months]","","",""
+"O3","secondary","Change of cognitive performances on sub-subscale of MDRS. Individual variation of different cognitive measures obtained using the initiation/perseveration subscale of the MDRS (MDRS-I/P); score 0 to 37. [time frame: 24 months]","","",""
+"O4","secondary","Change of cognitive performances on TMT. Individual variation of different cognitive measures obtained using the Trail Making Test Part A and B time. [time frame: 24 months]","","",""
+"O5","secondary","Changes of gait and balance performances on SPPB. Between group difference on individual changes of the Short Physical Performance Battery (SPPB) score; score 0 (worst) to 12 (best). [time frame: 24 months]","","",""
+"O6","secondary","Effects on Quality of life using SF3-6. Between group differences in patient reported outcomes as assessed by the Short Form-36 (SF-36), score 0 to 100. [time frame: 24 months]","","",""
+"O7","secondary","Effects on Quality of life, using DAD. Between group differences in patient reported outcomes as assessed by the Disability Assessment for Dementia (DAD) scores; score 0 to 100. [time frame: 24 months]","","",""
+"N1","new","(added outcome: one row per outcome reported in a results table or figure that was not pre-specified)","","",""

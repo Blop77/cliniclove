@@ -21,6 +21,8 @@ flowchart LR
   PR --> LO
   CO --> VR{{Verdict rules<br/>code}}
   LO --> VR
+  VR -- disputed outcomes --> RF[Referee<br/>AI]
+  RF -- ruling + cited evidence --> VR
   VR --> WR[Writer<br/>AI]
   WR --> LC{{Letter checks<br/>code}}
   LC -- failed checks, once --> WR
@@ -36,13 +38,23 @@ flowchart LR
 | 4 | Paper agent | AI | the rendered paper | every reported outcome: measure, timepoint, the paper's own label, evidence (location + verbatim quote) | `agents/paper.ts` |
 | 5 | Comparer | AI | pre-specified items + reported outcomes | per pre-specified item: matched reported ids and a difference type; unmatched reported outcomes and whether the paper declares them new | `agents/comparer.ts` |
 | 6 | Locator | AI | pre-specified items + only the results tables and figures | per item: the table or figure that reports it, with a quote | `agents/locator.ts` |
-| 7 | Writer | AI | counts and the outcomes grouped by verdict | a letter to the editor | `agents/writer.ts` |
+| 7 | Referee | AI | each disputed outcome with numbered, verified excerpts (E1, E2, …) | a ruling: same outcome or not, difference type, reason, evidence keys used | `agents/referee.ts` |
+| 8 | Writer | AI | counts and the outcomes grouped by verdict | a letter to the editor | `agents/writer.ts` |
 
 The orchestration is in `lib/pipeline.ts`. Steps run in order, except the locator, which needs only the paper and the pre-specified list. It starts as soon as the paper is fetched and runs alongside the paper agent and the comparer.
 
 ### Why a fixed workflow and not a free-roaming agent
 
-The task has a known shape (read, list, match, locate, write), and each output has to be checked against a source. A fixed graph makes every step's input and output inspectable, keeps prompts short and focused (a whole paper never goes into the comparer), and makes failures local: when one step fails, the trace shows which. Self-correction happens where it is cheap and checkable: re-asking about skipped items, and one repair round for the letter.
+The task has a known shape (read, list, match, locate, write), and each output has to be checked against a source. A fixed graph makes every step's input and output inspectable, keeps prompts short and focused (a whole paper never goes into the comparer), and makes failures local: when one step fails, the trace shows which. Self-correction happens where it is cheap and checkable: re-asking about skipped items, a referee for disputed verdicts, and one repair round for the letter.
+
+### The referee (dispute check)
+
+Most disagreements with the experts on the test set were false "switched" calls. So a dispute triggers a second opinion from an agent with a fresh context. A dispute is (1) an outcome the comparer called switched, or (2) an outcome the locator found in a results table or figure while the comparer matched no reported result to it. The referee sees only that outcome and the verified excerpts behind it (table rows or sentences, numbered E1, E2, …). It rules whether they report this outcome and what kind of difference there is, and cites the evidence keys it used. Code then re-derives the verdict with the same rules. Three safeguards keep it conservative:
+- a ruling that cites no valid evidence key changes nothing;
+- for a switched call, a ruling that doubts the match itself changes nothing (a doubtful match is not evidence that the outcome is missing);
+- for a locator-only hit, a ruling that the table does not show this outcome removes the location.
+
+Every ruling, applied or not, is shown in the trace and in the outcome's details. With no disputes, the referee makes no model call.
 
 ## 3. How verdicts are made (code, not model)
 
@@ -80,6 +92,7 @@ Because the model only supplies matches and a difference type, every verdict can
 | Comparer coverage: every pre-specified item needs a decision | `runComparer` | Skipped items are asked again, up to 3 rounds; still missing becomes "undecided" and counts as a disagreement |
 | Comparer ids: matched ids must exist | `runComparer` | Unknown ids are dropped and logged |
 | Locator: the location must be a results table or figure and its quote must be found there | `runLocator` | Treated as not located |
+| Referee: rulings must cite evidence keys that exist | `applyRulings` in `agents/referee.ts` | The ruling is recorded but not applied |
 | Letter: every cited `[P1]`/`[R7]` must exist; the sentence citing an outcome must use wording that fits its verdict; the total count must be stated | `checkLetter` in `agents/writer.ts` | One repair round with the failed checks as feedback; the better draft is kept; any remaining failures are shown next to the letter |
 
 ## 6. Error and edge-case handling
@@ -129,13 +142,14 @@ That run made 5 model calls, with about 12K input and 5K output tokens. Re-asks 
 - **Fair input:** COMPare took pre-specified outcomes from the protocol or the registry entry as it stood before the trial. Today's registry record can differ: trial 24 had 4 primary and 9 secondary outcomes then, against 2 and 3 now. So in evaluation the paper agent, comparer and locator receive COMPare's own list.
 - **Split fixed before tuning** (`eval/SPLIT.md`): 4 tuning trials, 8 held out. The held-out set was run once with the code frozen at `088c7bd`. That number is the headline.
 - **Baseline:** one prompt with the same model reads the whole paper and gives verdicts directly. It was written without tuning and run once (`scripts/baseline.mts`).
+- **After the test run:** the comparer was changed and the referee added. On the tuning set the referee changed no scored verdict (41/48 before and after, 3 disputes). A diagnostic on the already-used test set went from 48 to 49 of 63 (`eval/results/diagnostic-referee-on-used-test-set.log`). Neither counts as a result.
 - **Results:** held-out agreement 38/63 for the agents against 41/63 for the single prompt; tuning set 41/48 against 38/48. On agreement the two are level within noise. The agents' contribution is verified evidence (469 of 483 held-out quotes verified), traceable verdicts and human review. Details and disclosures: the [Evaluation page](https://trialcheck.vercel.app/evaluation).
 
 ## 10. How to test
 
 ```bash
 npm install
-npm test          # Vitest, 21 tests
+npm test          # Vitest, 24 tests
 npm run lint
 npm run build
 ```
@@ -146,6 +160,7 @@ The unit tests cover:
 - the verdict rules and baseline exclusion;
 - the registry split checks (unknown sources, kinds from the registry, restored entries) and pasted-outcome parsing;
 - the letter checks (invented ids, verdict wording, missing count, semicolon lists);
+- the referee's ruling rules (applied, ignored without evidence, conservative on doubted matches);
 - the COMPare answer-key loader.
 
 End to end (calls the model; needs `.env.local`):

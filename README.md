@@ -21,7 +21,7 @@ ClinicLove does the same check in about 30 seconds, and shows its evidence so a 
 
 ## How it works (short version)
 
-Seven steps, run in order and streamed to the page:
+Eight steps, streamed to the page as they run:
 
 | Step | Kind | Job | Checked in code |
 |---|---|---|---|
@@ -31,6 +31,7 @@ Seven steps, run in order and streamed to the page:
 | Paper agent | AI | List every reported outcome, each with a location and a verbatim quote | Every quote must be found at the cited location |
 | Comparer | AI | Match pre-specified to reported outcomes and name the type of difference | The verdict is derived by fixed rules; skipped outcomes are asked again |
 | Locator | AI | Look only at the results tables and figures for each outcome | A location counts only if its quote is found there |
+| Referee | AI | Re-check disputed outcomes (called switched, or found only by the locator) with a fresh context and only verified evidence | Must cite evidence; code re-derives the verdict; a ruling without valid evidence changes nothing |
 | Writer | AI | Draft the letter to the editor | Cited ids must exist, wording must fit each verdict, counts must be stated; one repair round |
 
 The model never writes a verdict directly. Details, error handling and edge cases are in [ARCHITECTURE.md](ARCHITECTURE.md).
@@ -49,6 +50,7 @@ What this means:
 - **What the agents add is evidence.** On the held-out set, code verified 469 of 483 quotes against the cited place in the paper. A single prompt gives verdicts with nothing to check.
 - **The main error is false "switched" calls:** 16 of the 25 disagreements. Our comparer was stricter than COMPare about wording and timepoints.
 - **Added outcomes are over-counted** compared with COMPare, so that count is shown with a warning and left out of the score.
+- **Since the test run** the comparer was changed and a referee agent was added to attack the false "switched" calls. On the tuning set the referee changed no scored verdict (41/48 before and after). A diagnostic on the already-used test set went from 48 to 49 of 63. Neither is a claim; a fresh set of trials is needed for that.
 
 Full tables, the confusion matrix and all disclosures are on the [Evaluation page](https://trialcheck.vercel.app/evaluation). Raw outputs of the scored runs are in [`eval/runs/`](eval/runs) and the logs in [`eval/results/`](eval/results).
 
@@ -81,7 +83,7 @@ Deploying: import the repo in Vercel, set `OPENAI_API_KEY`, and deploy. No datab
 ## How to test it
 
 ```bash
-npm test                 # 21 unit tests: parsers, quote checker, verdict rules, registry split checks, letter checks
+npm test                 # 24 unit tests: parsers, quote checker, verdict rules, registry split checks, referee rulings, letter checks
 npm run lint
 npm run build
 ```
@@ -103,7 +105,7 @@ Good trials to try live: `NCT01146873` (HIV in children, JAMA 2015) and `NCT0120
 ## Repository layout
 
 ```
-src/agents/      registry, paper, comparer, locator and writer agents (+ tests)
+src/agents/      registry, paper, comparer, locator, referee and writer agents (+ tests)
 src/lib/         registry and PMC readers, pipeline, structured output, evidence excerpts, spending guard
 src/app/         pages (home, /trial/[id], /run, /evaluation, /how-it-works) and API routes (/api/run, /api/letter)
 src/components/  report UI: agent pipeline, outcome map, evidence drawer, letter, review

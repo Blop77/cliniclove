@@ -1,0 +1,3500 @@
+{
+ "term": "(randomized[title] OR randomised[title]) AND trial[title] AND open access[filter] AND 2025/07/01:2026/12/31[pdat] AND (\"BMJ\"[journal] OR \"JAMA Netw Open\"[journal] OR \"PLoS Med\"[journal] OR \"BMC Med\"[journal] OR \"EClinicalMedicine\"[journal] OR \"Lancet Reg Health Eur\"[journal])",
+ "seed": 20261219,
+ "found": 702,
+ "afterTitleFilter": 582,
+ "order": [
+  {
+   "pmcid": "PMC12881982",
+   "title": "Peer Navigator Intervention and Opioid-Related Adverse Events for Emergency Department Patients: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12836132",
+   "title": "Mobile Telemedicine for Treating Chronic Hepatitis C Among Rural People Who Inject Drugs: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13058764",
+   "title": "Residential Therapy With Navigated Transcranial Magnetic Stimulation for Combat-Related PTSD: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13839391",
+   "title": "Radiotherapy and Subsequent Toxic Effects in Nodal Oligorecurrent Prostate Cancer: The RHAPSODY Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC12784227",
+   "title": "Ethosuximide and Irritable Bowel Syndrome-Related Abdominal Pain: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13049496",
+   "title": "Apolipoprotein E Mimetic Peptide CN-105 and Postoperative Delirium in Older Patients: The Phase 2 MARBLE Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13749200",
+   "title": "Inforatio Technique and Foot Ulcer Closure Among Patients With Diabetes: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC12887725",
+   "title": "Standard chemoradiotherapy with concurrent and adjuvant camrelizumab in patients with high risk nasopharyngeal carcinoma: multicentre, randomised, open label, phase 3 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Feb 10"
+  },
+  {
+   "pmcid": "PMC13382441",
+   "title": "Multi-centre, randomised, open-label, blinded endpoint assessed, trial of corticosteroids plus intravenous immunoglobulin (IVIG) and aspirin, versus IVIG and aspirin for prevention of coronary artery aneurysms (CAA) in Kawasaki disease (KD): the KD-CAA prevention (KD-CAAP) trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC12902895",
+   "title": "Use of Parent- and Patient-Reported Outcome Measures in Pediatric Specialty Clinics: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12511992",
+   "title": "Self-Help App for Depression in People With Intellectual Disabilities: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13338816",
+   "title": "Prefrontal Transcranial Pulse Stimulation for Major Depressive Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC13876153",
+   "title": "Efficacy and safety of sphenopalatine ganglion pulsed radiofrequency in episodic cluster headache: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Sep 25"
+  },
+  {
+   "pmcid": "PMC12223870",
+   "title": "Oral Vancomycin for Prevention of Recurrent Clostridioides difficile Infection: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13453953",
+   "title": "Clinical effectiveness of internet-delivered self-help Aacceptance and Commitment Therapy for family carers of people with dementia (iACT4CARERS): a multicentre, parallel, randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12455369",
+   "title": "Efficacy and Safety of Ammoxetine in Major Depressive Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC12651913",
+   "title": "Tai chi or cognitive behavioural therapy for treating insomnia in middle aged and older adults: randomised non-inferiority trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Nov 26"
+  },
+  {
+   "pmcid": "PMC12763938",
+   "title": "Efficacy of standard care versus acoustic therapy on acute tinnitus in idiopathic sudden sensorineural hearing loss: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Nov 28"
+  },
+  {
+   "pmcid": "PMC13291847",
+   "title": "Adjunctive Psychosocial Interventions and Opioid Abstinence Among Patients Receiving Buprenorphine: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC13849853",
+   "title": "Low intensity transcranial electrical stimulation for schizophrenia: a triple-blind, randomized, sham-controlled multicenter trial (STIM'Zo).",
+   "journal": "BMC medicine",
+   "date": "2026 Sep 19"
+  },
+  {
+   "pmcid": "PMC13779949",
+   "title": "Brief guided written exposure therapy for PTSD and complex PTSD in adolescents: a pilot randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Aug 24"
+  },
+  {
+   "pmcid": "PMC12445490",
+   "title": "Dihydroartemisinin-piperaquine plus sulfadoxine-pyrimethamine versus either drug alone for intermittent preventive treatment of malaria in pregnancy: A double-blind, randomized, controlled phase 3 trial from Uganda.",
+   "journal": "PLoS medicine",
+   "date": "2025 Sep"
+  },
+  {
+   "pmcid": "PMC12464790",
+   "title": "Checklist-Guided Code Status Discussions in Patients for Whom Cardiopulmonary Resuscitation Is Considered Futile: An Analysis of a Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13352031",
+   "title": "High-frequency irreversible electroporation versus transurethral resection of the prostate for benign prostatic hyperplasia (GIANT): a single-centre, randomised, double-blind, phase 3, non-inferiority trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC13475968",
+   "title": "Comparative effectiveness of lipid-nutrient spread supplementation regimens for moderate acute malnutrition in Ethiopia: The MODAM-MAM individually randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC13324862",
+   "title": "Cognitive Rehabilitation and Functional Outcomes in Long COVID-Related Cognitive Impairment: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC12304751",
+   "title": "Evaluation of a national digital pre-implantation biopsy service for deceased-donor kidney transplantation in the UK (Pithia trial); a stepped-wedge cluster randomised registry trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2025 Sep"
+  },
+  {
+   "pmcid": "PMC12947642",
+   "title": "Intradiscal linezolid (PP353) treatment for chronic low back pain associated with Modic change type 1: an international, first-in-human, randomised, sham procedure-controlled, double-blind, phase 1b clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Feb"
+  },
+  {
+   "pmcid": "PMC13786984",
+   "title": "Safety and efficacy of individualized target transcranial magnetic stimulation for major depressive disorder based on DLPFC-pgACC functional connectivity: a randomized, sham-controlled clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Aug 26"
+  },
+  {
+   "pmcid": "PMC12421347",
+   "title": "Digital Psychological Intervention for Inflammatory Rheumatic Diseases: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC12239473",
+   "title": "Baseline functional connectivity of the basal forebrain-cortical circuit predict taVNS treatment response in primary insomnia: a randomized controlled trial and fMRI study.",
+   "journal": "BMC medicine",
+   "date": "2025 Jul 9"
+  },
+  {
+   "pmcid": "PMC12859723",
+   "title": "Detection of Δ9-Tetrahydrocannabinol Impairment Using Resting-State Functional Near-Infrared Spectroscopy: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC12888520",
+   "title": "The efficacy and safety of duloxetine in treating refractory chronic cough: a randomized clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jan 13"
+  },
+  {
+   "pmcid": "PMC13653282",
+   "title": "A Primary Care E-Health Family Intervention for Risk Behaviors in Hispanic Youths: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC12337019",
+   "title": "Examining the feasibility of a crisis-focused Cognitive Behaviour Therapy (CBT)-informed psychological intervention for inpatients experiencing psychosis (the CRISIS study): results from a pilot randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Aug"
+  },
+  {
+   "pmcid": "PMC12578324",
+   "title": "Effectiveness of a brief intervention and text-based booster in the emergency department to reduce harmful and hazardous alcohol use: A pragmatic randomized adaptive clinical trial in Moshi, Tanzania.",
+   "journal": "PLoS medicine",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC13084311",
+   "title": "Tocotrienol-rich vitamin E complex in CADASIL (T3CAD): a randomised, double-blind, placebo-controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Apr"
+  },
+  {
+   "pmcid": "PMC12619095",
+   "title": "Transepidermal Water Loss in Oral Food Challenges in Children With Peanut Allergy: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC13571931",
+   "title": "Steroid, thiamine, and ascorbic acid for comatose out-of-hospital cardiac arrest survivors (STAR): a randomised, placebo-controlled, phase 2 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC13448795",
+   "title": "Role-Playing-Based Physician Training and Metabolic Outcomes Among Patients With Type 2 Diabetes: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13197869",
+   "title": "Augmented Reality-Guided Decision Support in Simulated Pediatric Cardiac Arrest: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC12947646",
+   "title": "Photobiomodulation for cognitive dysfunction (Brain Fog) in post-COVID-19 condition: a randomized double-blind sham-controlled pilot trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Feb"
+  },
+  {
+   "pmcid": "PMC12531883",
+   "title": "Sodium Reduction Program Incorporating Genetic Profile and an AI-Based App: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13090626",
+   "title": "Assessing the feasibility of a co-produced peer-group intervention for supporting wellbeing during the transition to adulthood among autistic 16-25-year-olds (ATAG): a randomised controlled feasibility trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Apr"
+  },
+  {
+   "pmcid": "PMC12834837",
+   "title": "Timing of household contact investigation for tuberculosis among rural and urban populations in South Africa (Kharituwe study): a pragmatic individually randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jan"
+  },
+  {
+   "pmcid": "PMC13309871",
+   "title": "Heart Failure Medication Withdrawal in Patients With Improved Cardiac Function After Atrial Fibrillation Ablation: The DEFINITION-AF Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC13141337",
+   "title": "Trainee-delivered school-based intervention with guided narrative writing for adolescent anxiety and depression: a cluster randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Mar 26"
+  },
+  {
+   "pmcid": "PMC12848631",
+   "title": "Acupuncture for Migraine Without Aura and Connection-Based Efficacy Prediction: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC12849050",
+   "title": "Reliability of urological telesurgery compared with local surgery: multicentre randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Jan 28"
+  },
+  {
+   "pmcid": "PMC12771274",
+   "title": "Oral ivermectin versus 5% permethrin cream to treat children and adults with classic scabies: multicentre, assessor blinded, cluster randomised clinical trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Jan 6"
+  },
+  {
+   "pmcid": "PMC12625686",
+   "title": "Community Health Worker and Mobile Health Interventions for Quality of Life Among Young Adults With Sickle Cell Disease: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12719737",
+   "title": "Intramuscular versus intradermal administration of fractional dose inactivated poliovirus vaccine in Mozambique, 2020-2022: an, open-label, non-inferiority, randomised, controlled phase 2 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12509012",
+   "title": "A Hybrid Chatbot to Promote Pneumococcal Vaccination Among Older Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13162091",
+   "title": "Efficacy of dual antiplatelet therapy for three months versus 12 months after coronary artery bypass grafting: multicentre, double blinded, randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 May 12"
+  },
+  {
+   "pmcid": "PMC12794144",
+   "title": "Effect of adjuvant carboplatin intensified chemotherapy versus standard chemotherapy on survival in women with high risk, early stage, triple negative breast cancer (CITRINE): randomised, open label phase 3 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Jan 12"
+  },
+  {
+   "pmcid": "PMC13681233",
+   "title": "Concentrated Exposure Therapy vs Internet-Based Cognitive Behavioral Therapy for Obsessive-Compulsive Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC12973697",
+   "title": "Alleviating price and information barriers to long-acting contraception uptake in Kenyan pharmacies using patient and provider incentives: a cluster randomized control trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC12895929",
+   "title": "Pay-it-forward intervention increased pneumococcal vaccine uptake among older adults in China: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jan 19"
+  },
+  {
+   "pmcid": "PMC12789953",
+   "title": "Prospective Audit and Feedback by Antibiotic Stewardship Teams to Reduce Antibiotic Overuse at Hospital Discharge: A Stepped-Wedge Cluster-Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13835193",
+   "title": "Home-Based Transcranial Direct Current Stimulation in Children and Adolescents With ADHD: A Randomized Sham-Controlled Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC12828538",
+   "title": "Association between statin use and risk of incident cancer in healthy older adults: a target trial emulation using data from a multicentre, randomised trial of community-dwelling older adults in Australia and the USA.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jan"
+  },
+  {
+   "pmcid": "PMC13691656",
+   "title": "Emotion-Focused Behavioral Weight Loss Treatment for Adolescents: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13446754",
+   "title": "Pharmacist-Led Discharge Care to Reduce Postdischarge Health Care Utilization: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC12406063",
+   "title": "Peer Coaching to Support Weight Management in Primary Care: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13084366",
+   "title": "Nitrous oxide for late-life depression with inadequate antidepressant response: a randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Apr"
+  },
+  {
+   "pmcid": "PMC13227317",
+   "title": "Digital Self-Management of Symptoms and Quality of Life for Patients With Advanced Cancer: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC13270270",
+   "title": "Community Optometrist-Led Monitoring of Quiescent Neovascular Age-Related Macular Degeneration: The FENETRE Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC13150636",
+   "title": "Genotype-Guided Antidepressant Prescribing for Patients With Depression: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13306301",
+   "title": "Medical Record Abstraction for Quality Improvement in Sepsis Care Using Artificial Intelligence: A Cluster Randomized Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12661352",
+   "title": "A head-to-head comparison of sextant-systematic biopsy vs. extended-systematic biopsy for prostate cancer diagnosis in the era of MRI-targeted biopsy: SEXTANT-PRO non-inferiority randomized clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12217910",
+   "title": "Effectiveness of the WeChat-based mini-program (\"Sober Time ACT\") on individuals with hazardous drinking in China: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC12406060",
+   "title": "Mobile App-Based Intervention and Cardiovascular Risk Factors in Patients With Uncontrolled Type 2 Diabetes: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13761083",
+   "title": "Neuroprotection in the early window: a randomized controlled trial of butylphthalide initiation within 3 hours in acute ischemic stroke.",
+   "journal": "BMC medicine",
+   "date": "2026 Aug 15"
+  },
+  {
+   "pmcid": "PMC13594643",
+   "title": "A brief video intervention targeting self-stigma among childhood maltreatment survivors: an international, multicentre, single-blind, randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC12304718",
+   "title": "The effect of tranexamic acid on blood coagulation in primary total hip arthroplasty using rotational thromboelastometry: a randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Aug"
+  },
+  {
+   "pmcid": "PMC12272291",
+   "title": "A Digital Asthma Self-Management Program for Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC12801415",
+   "title": "Cast immobilisation versus surgery for unstable lateral malleolus fractures (SUPER-FIN): randomised non-inferiority clinical trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Jan 14"
+  },
+  {
+   "pmcid": "PMC12980530",
+   "title": "Camrelizumab plus CAPOX with camrelizumab based maintenance versus CAPOX alone as initial treatment for gastric or gastro-oesophageal junction adenocarcinoma: randomised phase 3 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Mar 12"
+  },
+  {
+   "pmcid": "PMC12554178",
+   "title": "Efficacy of remote ischemic conditioning on blood pressure in essential hypertension in China (RICBP-EH): a randomised, controlled, parallel-group trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC13014172",
+   "title": "Prednisolone Once Daily vs Hydrocortisone Thrice Daily in Hypoadrenalism: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC12546971",
+   "title": "Perioperative camrelizumab and apatinib combined with chemotherapy for locally advanced gastric cancer in China: three-year survival outcomes of phase 2 randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC12522003",
+   "title": "Rapid vs Standard Induction to Injectable Extended-Release Buprenorphine: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12547178",
+   "title": "Novel avatar-based video-guided acupuncture imagery treatment for chronic low back pain: a randomised controlled trial in the USA.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC13735853",
+   "title": "Generative Artificial Intelligence and Maternal Health Outcomes in Pregnant and Postpartum Individuals: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13036591",
+   "title": "Peer support intervention (ABA-feed) to improve breastfeeding: UK based, multicentre, parallel group, randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Mar 31"
+  },
+  {
+   "pmcid": "PMC13126219",
+   "title": "Care Coordination and Hospitalization in Older Adults With or at Risk for Cardiovascular Disease: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12949445",
+   "title": "Initial Vancomycin Taper for the Prevention of Recurrent Clostridioides difficile Infection: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12315444",
+   "title": "Preliminary effectiveness and feasibility of an integrated hope techniques and narrative-based card game intervention for pediatric cancer patients in China: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Jul 31"
+  },
+  {
+   "pmcid": "PMC12538358",
+   "title": "Faith-Based Lifestyle Intervention for Diabetes Prevention Among Adults in Bangladesh: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13846254",
+   "title": "The evaluation of a digital health kiosk on health care delivery in rural China: embedded mixed-methods cluster randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Sep 11"
+  },
+  {
+   "pmcid": "PMC13036884",
+   "title": "RETRACTION: Prevention of acute myocardial infarction induced heart failure by intracoronary infusion of mesenchymal stem cells: phase 3 randomised clinical trial (PREVENT-TAHA8).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Mar 31"
+  },
+  {
+   "pmcid": "PMC13633853",
+   "title": "Microwave ablation versus stereotactic body radiotherapy for oligometastatic colorectal liver metastases (LAVA-CRLM): a prospective, randomised, phase II trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Dec"
+  },
+  {
+   "pmcid": "PMC12949440",
+   "title": "Clinical Pharmacists, Medications, and Contingency Management for Targeting Smoking in HIV Clinics: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC13813950",
+   "title": "Multidomain cognitive training for brain and cardiovascular health in hypertension with mild cognitive impairment (DELIGHT): a multicentre, double-blind, randomised, active-controlled, clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Dec"
+  },
+  {
+   "pmcid": "PMC12761338",
+   "title": "Infrapatellar Fat Pad Glucocorticoid Injection in Knee Osteoarthritis: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13783616",
+   "title": "Effect of remote ischemic conditioning on cerebral blood flow regulation in patients with ischemic stroke: a randomized, controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Aug 29"
+  },
+  {
+   "pmcid": "PMC13832518",
+   "title": "Extended-interval dosing of rituximab in relapsing-remitting MS (RIDOSE-MS) -a rater-blinded randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2027 Feb"
+  },
+  {
+   "pmcid": "PMC12892156",
+   "title": "Learning Health Systems and Substance Use Care Cascade Achievement Among Justice-Involved Youth: A Cluster-Randomized Stepped-Wedge Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12397895",
+   "title": "Transcutaneous Auricular Vagus Nerve Stimulation for Postpartum Contraction Pain During Elective Cesarean Delivery: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC12797582",
+   "title": "Normobaric hyperoxia for intracerebral hemorrhage: a randomized clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Dec 7"
+  },
+  {
+   "pmcid": "PMC12318308",
+   "title": "Efficacy of an online mindfulness program (MindOnLine) to reduce fear of recurrence in people living with-and beyond-breast, prostate or colorectal cancer: a randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Aug"
+  },
+  {
+   "pmcid": "PMC12481102",
+   "title": "The effect of focused lung ultrasound on antibiotic prescribing in patients with acute lower respiratory tract infections in Danish general practice (PLUS-FLUS): a pragmatic, randomised controlled, post-market trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC13486867",
+   "title": "Efficacy and safety of sublingual cilostazol and dexborneol for the treatment of acute ischaemic stroke: a randomised phase 2 trial in China.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13616566",
+   "title": "Short, animated storytelling social contact videos reduce addiction stigma in the UK, USA, and South Africa: a randomised controlled trial of 13,397 participants.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC12357197",
+   "title": "Little Cigar and Cigarillo Graphic Health Warnings and Quitting Behaviors: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC12613048",
+   "title": "Adaptive designs in randomized clinical trials: reanalysis of the HOVON87/NMSG18 multiple myeloma trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12595093",
+   "title": "Full-length merozoite surface protein 1 formulated with GLA-SE adjuvant in malaria pre-exposed adults: a randomised, controlled, double-blind, parallel-group, single-centre Phase Ib trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC13330258",
+   "title": "Primary Human Papillomavirus Screening Versus Cytology for Detection of Cervical Intraepithelial Neoplasia Grade 2 or Higher in Poland: a Parallel-Group, Randomized Controlled Trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC12910389",
+   "title": "High-Intensity Circuit Training Plus Sleep Health Intervention for Sleep Improvement: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC13675857",
+   "title": "Enterotoxigenic Escherichia coli hyperimmune bovine colostrum for preventing travellers' diarrhoea (TD): a randomised, double-blind, placebo-controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC12459851",
+   "title": "Psilocybin-assisted group psychotherapy and mindfulness-based stress reduction for frontline healthcare provider COVID-19-related depression and burnout: A randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2025 Sep"
+  },
+  {
+   "pmcid": "PMC12345364",
+   "title": "Testing the effect of a dynamic descriptive social norm message on meat-free food selection in worksite cafeterias: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Aug 12"
+  },
+  {
+   "pmcid": "PMC12696593",
+   "title": "Awake Prone Positioning in Patients With COVID-19 Respiratory Failure: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC13559599",
+   "title": "Perioperative Depression and Anxiety Care in Older Patients: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC13036642",
+   "title": "CORRECTION: Prevention of acute myocardial infarction induced heart failure by intracoronary infusion of mesenchymal stem cells: phase 3 randomised clinical trial (PREVENT-TAHA8).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Mar 31"
+  },
+  {
+   "pmcid": "PMC13233594",
+   "title": "High-dose cannabidiol for chronic neuropathic pain associated with spinal cord injury: a randomised clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jun"
+  },
+  {
+   "pmcid": "PMC12771224",
+   "title": "Smartphone-Based Real-Time Assessment of Daytime Insomnia Symptoms With Suvorexant: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13677017",
+   "title": "Adalimumab versus placebo as add-on to standard therapy for non-infectious uveitis in the United Kingdom: the ASTUTE randomised controlled trial with treatment run-in.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Nov"
+  },
+  {
+   "pmcid": "PMC13063085",
+   "title": "High-Flow Nasal Oxygen Therapy After Cardiac Surgery: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13571877",
+   "title": "Efficacy and safety of tiotropium in partial and uncontrolled preschool asthma (TIPP): a phase III, multicentre, randomised, double-blind, placebo-controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC12538901",
+   "title": "App-based automated meal analysis in adults with type 1 diabetes using automated insulin delivery: a randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC12541537",
+   "title": "Heart Rate Variability Biofeedback and Mental Stress Myocardial Flow Reserve: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13386599",
+   "title": "Immune-Enhancing Nutrition and Outcomes After Radical Cystectomy: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC12688125",
+   "title": "Correction: Natural cycle versus hormone replacement therapy as endometrial preparation in ovulatory women undergoing frozen-thawed embryo transfer: The COMPETE open-label randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12344999",
+   "title": "Efficacy and safety of flupentixol-melitracen in patients with refractory chronic cough: a randomised, double-blinded, placebo-controlled clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Aug"
+  },
+  {
+   "pmcid": "PMC13798031",
+   "title": "Subsidies and Behavioral Interventions to Increase Online Fruit and Vegetable Purchasing: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13849877",
+   "title": "Thermotherapy compared with intralesional sodium stibogluconate for Leishmania aethiopica cutaneous Leishmaniasis in Ethiopia: A phase II randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Sep 19"
+  },
+  {
+   "pmcid": "PMC12615318",
+   "title": "Oral prolonged-release dienogest 2 mg and ethinylestradiol 0.02 mg in a 24/4-day regimen for polycystic ovary syndrome-associated hirsutism: a double-blind, randomised, placebo-controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13877333",
+   "title": "Dual-hormone fully closed-loop therapy versus multiple daily insulin injections or hybrid closed-loop therapy in adults with type 1 diabetes: a multicentre, open-label, randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Nov"
+  },
+  {
+   "pmcid": "PMC12441875",
+   "title": "Remote Access to Urinary Incontinence Treatments for Women Veterans: The PRACTICAL Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC12876630",
+   "title": "Solvent-based or nab-paclitaxel plus ramucirumab for pretreated gastric cancer with peritoneal dissemination and prespecified biomarker analysis (P-SELECT/WJOG10617G): a randomised phase 2 trial in Japan.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Feb"
+  },
+  {
+   "pmcid": "PMC13520978",
+   "title": "Effectiveness of a nature-based social prescribing intervention on loneliness and health-related quality of life among vulnerable urban adults (RECETAS-BCN): an observer-blinded randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC12921518",
+   "title": "Albumin Replacement Therapy in Septic Shock: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12670951",
+   "title": "Implementation of a stepped anti-inflammatory reliever therapy intervention with budesonide-formoterol 160/4·5 mcg by Turbuhaler versus usual care for adults presenting during exacerbations of obstructive lung disease suggestive of asthma or chronic obstructive pulmonary disease in a resource-limited setting: an open-label, cluster randomised trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12690432",
+   "title": "Combined Gastric Electrical Stimulation and Pyloroplasty in Gastroparesis: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC12878427",
+   "title": "Cerebral Oximetry-Guided Treatment and Cerebral Oxygenation in Extremely Preterm Infants: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12396493",
+   "title": "Dose-optimised recombinant human thrombopoietin versus eltrombopag in patients with immune thrombocytopenia: a multicenter, randomised controlled trial (The TE-ITP Study).",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Sep"
+  },
+  {
+   "pmcid": "PMC12973098",
+   "title": "High-Frequency Oscillation vs Mechanical Ventilation for Neonatal Acute Respiratory Distress Syndrome: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC12322792",
+   "title": "Regulation of Cues vs Cognitive Behavioral Therapy for Binge Eating and Weight Loss Among Veterans: A Feasibility and Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13825001",
+   "title": "Educational Video and Telecare for Acute Musculoskeletal Pain in Older Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC12534854",
+   "title": "Electromagnetic Stimulation to Reduce Disability After Ischemic Stroke: The EMAGINE Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13096985",
+   "title": "Adaptive Mobile Health Intervention to Reduce Excess Gestational Weight Gain: A Cluster-Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12576495",
+   "title": "Message-Based vs Video-Based Psychotherapy for Depression: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13234685",
+   "title": "HRS-7535 for Type 2 Diabetes Inadequately Controlled With Metformin: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12766416",
+   "title": "Efficacy and safety of perospirone as adjunctive therapy in major depressive disorder patients with inadequate response to antidepressants: a randomized clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13568513",
+   "title": "Effect of a digitally augmented general health promotion intervention on abstinence from health-risk behaviors among emergency department discharge patients: A randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC12489667",
+   "title": "Memantine to Treat Social Impairment in Youths With Autism Spectrum Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13434869",
+   "title": "Conventional vs Video-Assisted Laryngoscopy for Perioperative Endotracheal Intubations: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13821350",
+   "title": "World Health Organization Emergency Care Toolkit Implementation in Ethiopian Hospitals: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13040403",
+   "title": "Radiofrequency Ablation and Chemotherapy vs Chemotherapy Only in Locally Advanced Pancreatic Cancer: The PELICAN Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13354008",
+   "title": "Compression therapies for venous leg ulcers: The VENous Ulcer Study 6 (VenUS 6), an open, multicentre, randomised clinical trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC12890141",
+   "title": "Acceptability and safety of one versus three months of rifapentine and isoniazid to prevent tuberculosis in people exposed in the household or workplace in Brazil: The Ultra-Curto randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Feb"
+  },
+  {
+   "pmcid": "PMC12761337",
+   "title": "ω-3 Fatty Acids in Pediatric Major Depressive Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13221685",
+   "title": "A Staff-Directed Electronic Medical Record Alert to Increase Chlamydia Screening: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC12776203",
+   "title": "Narrative Reminder Recall to Improve Pediatric Influenza Vaccination: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13662660",
+   "title": "Digital and Coaching Interventions for Uptake of Cancer Genetic Testing: The MiGHT Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13616567",
+   "title": "Safety, tolerability, and immunogenicity of SPVX02, a room temperature-stabilised tetanus-diphtheria vaccine, compared to two established tetanus-diphtheria booster vaccines: a multicentre, single-blind, randomised, first-in-human phase 1 trial in the UK.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC12357184",
+   "title": "Electronic Patient-Reported Outcomes With Vital Sign Monitoring During Trastuzumab Deruxtecan Therapy: The PRO-DUCE Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC12538942",
+   "title": "Avasopasem manganese treatment for severe oral mucositis from chemoradiotherapy for locally advanced head and neck cancer: phase 3 randomized controlled trial (ROMAN).",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC12215570",
+   "title": "A Prescribed Digital Health App and Number of Migraine Days: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC12572812",
+   "title": "Efficacy and safety of anamorelin for cancer cachexia in patients with unresectable or recurrent gastric cancer: a multicentre, open-label, randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC12797092",
+   "title": "Genetic Testing for All Breast Cancer Patients: The GET FACTS Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13756120",
+   "title": "Civil Society Organization-Led Home Visit Intervention to Reduce Unintentional Child Injury in Rural China: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13036590",
+   "title": "Medial retropharyngeal nodal region sparing radiotherapy in nasopharyngeal carcinoma: five year analysis of open label, non-inferiority, multicentre, randomised phase 3 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Mar 31"
+  },
+  {
+   "pmcid": "PMC13675817",
+   "title": "Clinical Decision Support for Fall Prevention in Primary Care: The eSTEPS Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC12447234",
+   "title": "Early Blood Pressure Targets in Acute Spinal Cord Injury: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13309866",
+   "title": "Direct Digital Referrals From Prenatal Care and WIC Enrollment Among Pregnant Individuals: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12995499",
+   "title": "Once-daily oral ritlecitinib or brepocitinib versus placebo in patients with moderate-to-severely active Crohn's disease (PIZZICATO): an international, randomised, phase 2a trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC13768968",
+   "title": "Clinician Training, Text Messages, and Human Papillomavirus Vaccination Among Children Aged 10 to 12 Years: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC12687098",
+   "title": "Home-Based Gamma Transcranial Alternating Current Stimulation in Patients With Alzheimer Disease: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC13503104",
+   "title": "Pancreatic enzymes and bile acids alone and in combination for acutely ill, severely malnourished children: a multi-country double-blind randomised placebo-controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13615466",
+   "title": "Integrating Nonpharmacological Options Into Perioperative Pain Care: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC12947021",
+   "title": "A Pharmacist Consultant Service for Deprescribing Opioids and Benzodiazepines in Older Adults: A Cluster Randomized Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC13347241",
+   "title": "Intermittent Theta-Burst Stimulation and Depressive Symptoms in Major Depressive Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC13876384",
+   "title": "Effect of Nutri-Score menu labelling on perceived labelling effectiveness and nutritional quality of food choices in UK restaurants: a cluster randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2027 Feb"
+  },
+  {
+   "pmcid": "PMC12371515",
+   "title": "Concurrent Treatment of Posttraumatic Stress Disorder and Alcohol Use Disorder in Women: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13156786",
+   "title": "Medication Samples and Smoking Cessation Among Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13266226",
+   "title": "Efficacy of a hybrid psychoeducational and skills-based therapy (Trauma PORTAL) for adults with PTSD related to childhood interpersonal trauma: a parallel-group, randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jun"
+  },
+  {
+   "pmcid": "PMC13147758",
+   "title": "Adjunctive betamethasone treatment of hypoxaemic adults hospitalised with Mycoplasma pneumoniae community-acquired pneumonia: an open-label, multicentre, randomised, controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 May"
+  },
+  {
+   "pmcid": "PMC13373667",
+   "title": "Octenidine or Sterile Water Cleansing and Late-Onset Sepsis in Neonates in the NICU: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC13471227",
+   "title": "Efficacy and safety of flow diverter therapy for unruptured intracranial aneurysms compared to conventional endovascular therapy: a multicentre, randomised, open-label trial in South Korea.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC13103805",
+   "title": "Digital Reminiscence for Predeath Grief Among Family Caregivers of Patients With Dementia: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12873770",
+   "title": "Behavioral Activation and Mindfulness Interventions in Reducing Loneliness and Improving Well-Being in Older Adults: The HEAL-HOA Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC13060543",
+   "title": "CORRECTION: Oral ivermectin versus 5% permethrin cream to treat children and adults with classic scabies: multicentre, assessor blinded, cluster randomised clinical trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Apr 8"
+  },
+  {
+   "pmcid": "PMC13681207",
+   "title": "A Conversation Tool to Enhance Care for People With Type 2 Diabetes: The QBSafe Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13343242",
+   "title": "Hospital-Based Psychosocial Case Management and Suicide Prevention in South Korea: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC13559825",
+   "title": "Use of procalcitonin point-of-care testing to guide de-escalation of antibiotic therapy in adults with suspected bacterial sepsis in a tertiary hospital in Bangladesh: a randomised controlled open-label trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13875121",
+   "title": "Milrinone and Oxygenation in Congenital Diaphragmatic Hernia: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC13720173",
+   "title": "Culturally adapted psychoeducation for bipolar disorder: a multicentre, assessor-masked, randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Nov"
+  },
+  {
+   "pmcid": "PMC12280346",
+   "title": "Efficacy and safety of transcutaneous auricular vagus nerve stimulation plus pregabalin for radiotherapy-related neuropathic pain in patients with head and neck cancer (RELAX): a phase 2 randomised trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Aug"
+  },
+  {
+   "pmcid": "PMC13186043",
+   "title": "Fosfomycin versus ciprofloxacin for febrile neutropenia prophylaxis in high-risk haematological patients (FOVOCIP): a phase 3, open-label, multicentre, randomised, non-inferiority trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC12811813",
+   "title": "Berberine and Adiposity in Diabetes-Free Individuals With Obesity and MASLD: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13634265",
+   "title": "Effect of a wearable-based individualised multidomain lifestyle intervention on cognitive and physical function in older adults at risk of decline (INSPIOR): a single-centre, open-label, randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC13109798",
+   "title": "Positive Affect Treatment for Depression, Anxiety, and Low Positive Affect: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13810246",
+   "title": "Simplified Regimen for Hypertension Management With Telemedicine and Blood Pressure Self-Monitoring: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13475650",
+   "title": "Splenic neuromodulation as monotherapy and in combination with biologic or targeted synthetic DMARDs for difficult-to-treat rheumatoid arthritis (ConsiderRAte): a randomised, sham-controlled, early feasibility trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12220484",
+   "title": "Smoking cessation for people accessing homeless support centres (SCeTCH): comparing the provision of an e-cigarette versus usual care in a cluster randomised controlled trial in Great Britain.",
+   "journal": "BMC medicine",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13355790",
+   "title": "Endolymphatic duct blockage for Ménière's disease: a double-blind, randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13100872",
+   "title": "Bright IDEAS-YA Skills Training and Psychosocial Outcomes of Young Adults With Cancer: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12829467",
+   "title": "Provision of knee bracing for knee osteoarthritis (PROP OA): multicentre, parallel group, superiority, statistician blinded, randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Jan 26"
+  },
+  {
+   "pmcid": "PMC13732503",
+   "title": "Full-Service Mobile Food Markets and Dietary Quality in Low-Income Housing Communities: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13156677",
+   "title": "Biopsy with same-session MRI-guided laser interstitial thermal therapy versus biopsy alone in patients with primary unresectable glioblastoma: a multicentre randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC12789950",
+   "title": "Metformin, Maternal Glycemic Control, and Neonatal Hypoglycemia After Antenatal Steroids: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13720163",
+   "title": "Low-dose prednisolone and B vitamins for post-COVID-19 syndrome in Germany: the PreVitaCOV randomised clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Nov"
+  },
+  {
+   "pmcid": "PMC13137605",
+   "title": "Bilateral sequential accelerated theta-burst stimulation for treatment-resistant depression: an open-label randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Mar 25"
+  },
+  {
+   "pmcid": "PMC13662658",
+   "title": "Patient Navigation Plus mHealth Incentives for Linkage to OUD Care for Adults Who Also Use Methamphetamines: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13187878",
+   "title": "Toxicant Exposures After Switching From Cigarettes to a Pod-Based Electronic Cigarette: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC12426884",
+   "title": "Effectiveness of YCMAP (youth culturally adapted manual assisted problem solving) intervention in adolescents after self-harm in Pakistan: multicentre, randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Sep 12"
+  },
+  {
+   "pmcid": "PMC13641716",
+   "title": "Assessing a multicomponent quality improvement strategy for chronic care of cardiovascular diseases in India: The C-QIP randomized feasibility trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC12944774",
+   "title": "Effectiveness of a digital clinical decision support algorithm for guiding antibiotic prescribing in pediatric outpatient care in Rwanda: A pragmatic cluster non-randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Feb"
+  },
+  {
+   "pmcid": "PMC13063907",
+   "title": "Neoadjuvant camrelizumab combined with metronomic chemotherapy in patients with advanced esophageal squamous cell carcinoma: a pilot randomized phase 2 trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Mar 3"
+  },
+  {
+   "pmcid": "PMC12509028",
+   "title": "Open-Label Placebos as Adjunct for the Preventive Treatment of Migraine: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12670926",
+   "title": "Omadacycline versus moxifloxacin for community-acquired bacterial pneumonia (OPTIC-2): a phase 3b, randomised, double-blind, multicentre, controlled, noninferiority trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13184787",
+   "title": "Efficacy of Antibiotics for Chronic Low Back Pain With Disc Herniation: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13126859",
+   "title": "Accelerated continuous theta burst stimulation targeting left primary motor cortex for children with autism spectrum disorder: multicentre randomised sham controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Apr 29"
+  },
+  {
+   "pmcid": "PMC13274572",
+   "title": "Low concentration atropine eye drops and progression of myopia in children: multicentre placebo controlled, double masked, randomised trial in the UK (CHAMP-UK).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Jun 11"
+  },
+  {
+   "pmcid": "PMC12397894",
+   "title": "The Evolution of Randomized Clinical Trial Designs to Assess Therapeutics in Alzheimer Disease.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC12603894",
+   "title": "Vernakalant versus procainamide for rapid cardioversion of patients with acute atrial fibrillation (RAFF4): randomised clinical trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Nov 11"
+  },
+  {
+   "pmcid": "PMC13871171",
+   "title": "A Diabetes Navigator and Use of Advanced Diabetes Technologies in Type 1 Diabetes: The IMPACT Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC12910397",
+   "title": "Enhanced Prenatal Care Models and Postpartum Depression: The EMBRACE Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC13312741",
+   "title": "Impact of a real-time automatic quality control system for magnetically controlled capsule gastroscopy: a multicenter randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 May 2"
+  },
+  {
+   "pmcid": "PMC13494728",
+   "title": "Threshold and Predictive Alerts of Continuous Glucose Monitoring and Glycemic Control in Hospitalized Adults With Diabetes: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC12805354",
+   "title": "Artemether-lumefantrine versus pyronaridine-artesunate for the treatment of malaria in patients with mild to moderate COVID-19 in Kenya and Burkina Faso: a randomised open-label trial (MALCOV).",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jan"
+  },
+  {
+   "pmcid": "PMC13863033",
+   "title": "Hypertension Management Among People Living With HIV: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC12573448",
+   "title": "Mesenchymal stromal cell infusions of umbilical cord-derived mesenchymal stromal cells in children with recessive dystrophic epidermolysis bullosa (MissionEB): a randomised, double-blind, placebo controlled, crossover, phase 3 trial with an internal phase 1 dose de-escalation phase.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC12702297",
+   "title": "Safety and efficacy of bio-engineered, autologous dermo-epidermal skin grafts in adolescent and adult burn patients: 1-year results of a prospective, randomized, controlled, multicenter phase IIB clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13409007",
+   "title": "Intraarterial Dexamethasone for Pain Relief After Uterine Fibroid Embolization: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC12439055",
+   "title": "Shift Schedule With Fewer Short Daily Rest Periods and Sickness Absence Among Health Care Workers: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13559926",
+   "title": "Effectiveness of the hope groups intervention on mental health, parenting practices, and violence against children among Ukrainian parents and caregivers affected by war and displacement: a cluster randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC12603856",
+   "title": "Safety Planning vs Standard Care for Suicide Prevention After Pretrial Jail Detention: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12591417",
+   "title": "Cervical pessary versus vaginal progesterone in women with a multiple pregnancy and a short cervix: A randomised controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC12712736",
+   "title": "Comparison of Extended-Release Buprenorphine Doses for Treating High-Risk Opioid Use: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC12395317",
+   "title": "Large Language Model Analysis of Reporting Quality of Randomized Clinical Trial Articles: A Systematic Review.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13522964",
+   "title": "A Multilevel Intervention to Identify Individuals for Genetic Testing and Treatment: The IGNITE-TX Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13227307",
+   "title": "Japanese Encephalitis Vaccine Decision Aid for Travelers: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12411977",
+   "title": "Human Telephone vs Text Message Counseling and Physical Activity Among Midlife and Older Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC12344539",
+   "title": "Pain Science Education, Stress Management, and Cognition-Targeted Exercise Therapy in Chronic Whiplash Disorders: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13310598",
+   "title": "Real-World Effectiveness of the Peer-Led Honest, Open, Proud Programme for Self-Stigma Among Adults With Mental Illness: A Pragmatic, Multicentre, Randomised Controlled Trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12776454",
+   "title": "Edaravone dexborneol versus placebo on functional outcomes in patients with acute ischaemic stroke undergoing endovascular thrombectomy (TASTE-2): randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Jan 7"
+  },
+  {
+   "pmcid": "PMC13463164",
+   "title": "Virtual Culturally Grounded Interventions for Substance Use in Urban American Indian and Alaska Native Emerging Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13644025",
+   "title": "The efficacy of intermittent metformin plus lifestyle intervention for diabetes prevention in women with prediabetes and prior gestational diabetes: a randomized clinical, non-inferiority trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jul 13"
+  },
+  {
+   "pmcid": "PMC12697981",
+   "title": "Impact of combined hormonal contraceptives and metformin on metabolic syndrome in women with hyperandrogenic polycystic ovary syndrome and obesity: The COMET-PCOS randomized clinical trial.",
+   "journal": "PLoS medicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12849501",
+   "title": "Impact of an eight-week isocaloric vegan dietary intervention on hemogram parameters and lymphocyte subsets: a randomized-controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jan 10"
+  },
+  {
+   "pmcid": "PMC13494731",
+   "title": "Weight Loss Intervention Promoting an Adapted Mediterranean-Style Dietary Pattern: The DELISH Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC12675033",
+   "title": "Metacognitive therapy and work-focus for patients with depression, anxiety or comorbid depression and anxiety on sick leave: a single-centre, open-label randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC12528923",
+   "title": "Shared decision making using digital twins in knee osteoarthritis care: a randomized clinical trial of an AI-enabled decision aid versus education alone on decision quality, physical function, and user experience.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC13096978",
+   "title": "Correction: Efficacy and safety of VPM1002 and Immuvac in preventing tuberculosis: phase 3 randomised clinical trial (PreVenTB trial).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Apr 21"
+  },
+  {
+   "pmcid": "PMC12980234",
+   "title": "Sivelestat and Incidence of Acute Respiratory Distress Syndrome After Cardiovascular Surgery: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC12334960",
+   "title": "A Digital Therapeutic Intervention for Inpatients With Elevated Suicide Risk: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13084433",
+   "title": "Pelvic Floor Workout for Preventing Stress Urinary Incontinence in Primiparous Women: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13463167",
+   "title": "Contingency Management for Smoking Cessation Among Adults Experiencing Homelessness: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC12579342",
+   "title": "Brief Digital Interventions for Psychological Distress: An AI-Enhanced Response-Adaptive Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12803880",
+   "title": "Efficacy of anakinra in reducing progression to organ dysfunction in patients with pneumonia (INSPIRE): a randomised, double-blind, placebo-controlled, phase IIa trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC12527131",
+   "title": "Zinc as adjunct treatment for clinical severe infection in young infants: A randomized double-blind placebo-controlled trial in India and Nepal.",
+   "journal": "PLoS medicine",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC13786043",
+   "title": "Milk Fat Globule Membrane-Enriched Formula and Cognition Among Formula-Fed Infants: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13871781",
+   "title": "Ameliorating effects and mechanisms of transcutaneous auricular vagus nerve stimulation on constipation in Parkinson's disease patients: a randomized, double-blind clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Dec 15"
+  },
+  {
+   "pmcid": "PMC13187876",
+   "title": "Dual-Site aiTBS for Suicidal Ideation in Adolescents With Major Depressive Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13291850",
+   "title": "Environmental Menu Labels and Food Selection Among US Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12445229",
+   "title": "Effects of a narrative-based psychoeducational intervention on medication adherence in individuals with schizophrenia: a multicentre, parallel-group randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC12873765",
+   "title": "Video Remote Sign Language Interpreting and Health Communication for Deaf Patients: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12514632",
+   "title": "E-Cigarette Sales to School-Uniformed Adolescents in China: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12789956",
+   "title": "Opportunistic Genomic Screening for Familial Hypercholesterolemia to Improve Low-Density Lipoprotein Cholesterol: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13270683",
+   "title": "Efficacy and safety of cyclosporine plus luspatercept versus cyclosporine in newly diagnosed non-transfusion-dependent non-severe aplastic anemia: A prospective randomized trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Apr 29"
+  },
+  {
+   "pmcid": "PMC13032160",
+   "title": "Transcutaneous Electrical Nerve Stimulation and Pain With Movement in People With Fibromyalgia: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13487549",
+   "title": "Transcranial Electrical Stimulation and Delirium Among Postoperative Patients: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13524659",
+   "title": "Reduced-frequency bictegravir, emtricitabine, and tenofovir alafenamide in virologically suppressed adults with HIV: a single-centre randomised phase 2 pilot trial in Spain.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13288738",
+   "title": "Hybrid Hospital at Home and Physical Activity for Adults Admitted to the Hospital With Acute Illness: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12449725",
+   "title": "Chemoradiotherapy With or Without Simultaneous Integrated Boost for Cervical Cancer With Full-Thickness Stromal Invasion: A Phase 3 Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13621620",
+   "title": "Effect of endoscopic screening for non-cardia gastric cancer: a 12-year report of a population-based randomized trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jul 6"
+  },
+  {
+   "pmcid": "PMC12337195",
+   "title": "Nasogastric tube after oesophagectomy and risk of anastomotic leak: a Nordic, multicentre, open-label, randomised, controlled, non-inferiority trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC13714657",
+   "title": "Preschool Physical Activity Policy and Children's Physical Activity: A Pragmatic Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13084460",
+   "title": "Computer-Assisted Colonoscopy in High-Adenoma Detection Rate Settings in a High-Risk Population: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12242707",
+   "title": "Palliative Video Consultation and Symptom Distress Among Rural Inpatients: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13019231",
+   "title": "Brief Prescribing Support and Buprenorphine Adoption in Rural Primary Care: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13598694",
+   "title": "DNL343 and Disease Progression in Amyotrophic Lateral Sclerosis: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC13037975",
+   "title": "Machine learning assisted differentiation of low acuity patients at dispatch: The MADLAD randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC13863192",
+   "title": "Dose-dependent efficacy and renal safety of pemafibrate versus fenofibrate in patients with metabolic dysfunction-associated steatotic liver disease (MASLD) and hypertriglyceridemia: a multicenter randomized controlled, open label trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC12359153",
+   "title": "Safety and effectiveness of the early-onset sepsis calculator to reduce antibiotic exposure in at-risk newborns: a cluster-randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Sep"
+  },
+  {
+   "pmcid": "PMC12340667",
+   "title": "Effectiveness of screening and ultra-brief intervention for hazardous drinking in primary care: pragmatic cluster randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Aug 12"
+  },
+  {
+   "pmcid": "PMC12853356",
+   "title": "REGENECYTE cord blood cell therapy in post-COVID syndrome: a phase IIa randomized, placebo-controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jan"
+  },
+  {
+   "pmcid": "PMC13156781",
+   "title": "Vunakizumab for Radiographic Axial Spondyloarthritis: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC12784228",
+   "title": "Acceptance and Commitment Training for Parents of Children With Autism Spectrum Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC12707674",
+   "title": "Effects of early water, sanitation, handwashing, and nutrition interventions on child development at school age: a follow-on study of a cluster-randomized trial in rural Bangladesh.",
+   "journal": "PLoS medicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13409013",
+   "title": "World Health Organization Multimodal Improvement Strategy for Hand Hygiene: A Stepped-Wedge Cluster Randomized Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC12639382",
+   "title": "Ivermectin to reduce malaria transmission- safety and efficacy results from the BOHEMIA cluster randomized trial in Mozambique.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13179547",
+   "title": "Short-Term and Late-Term Effects of Psilocybin on Symptoms in Major Depression: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13386768",
+   "title": "Digital Mental Health Treatment and Symptoms of Depression and Anxiety in Breast Cancer Survivors: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC12603858",
+   "title": "Resistance Exercise Therapy After COVID-19 Infection: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12723918",
+   "title": "Cotrimoxazole for infection prevention in glomerulonephritis treated with rituximab: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Dec 22"
+  },
+  {
+   "pmcid": "PMC13179548",
+   "title": "Extended Barrier Precautions vs Hand Hygiene Alone and Neonatal Sepsis in Intensive Care Patients: The BALTIC Cluster-Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC12924517",
+   "title": "Effects of aerobic or resistance exercise on sleep and cancer-related fatigue in patients with breast cancer during or after neoadjuvant chemotherapy: a 3-arm randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jan 28"
+  },
+  {
+   "pmcid": "PMC12498197",
+   "title": "Non-invasive high frequency oscillatory ventilation for primary respiratory support in extremely preterm infants: multicentre randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Oct 6"
+  },
+  {
+   "pmcid": "PMC12381666",
+   "title": "Poststroke Cardiorespiratory Exercise for Brain Volume and Cognition: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13213524",
+   "title": "Once-Weekly Semaglutide in Adults With Daily Cigarette Use: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13261496",
+   "title": "Antiseptic Cleansing to Reduce Vertical Transmission of Pathogens to Neonates: The NeoVT-AMR Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC13544329",
+   "title": "Corrigendum to \"Electroacupuncture for knee osteoarthritis: a multicentre randomised controlled trial assessing symptomatic and structural efficacy\".",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13153995",
+   "title": "Cognitive Behavioral Therapy for Individuals With Low Literacy and Perinatal Depression: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13879125",
+   "title": "Weight-loss maintenance after treatment of obesity with mobile health behaviour change support system: 18-month results of a randomised trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Dec 14"
+  },
+  {
+   "pmcid": "PMC13380094",
+   "title": "Efficacy and safety of HRS-7535, an oral small-molecule GLP-1 receptor agonist, in patients with diabetic kidney disease (SOLID-DKD): a randomised, double-blind, placebo-controlled, phase 2 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC13849397",
+   "title": "Intermittently Scanned Continuous Glucose Monitoring in Gestational Diabetes: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC13122394",
+   "title": "Heart Attack Education and EMS Response in High-Risk, Low EMS Usage Areas: A Stepped-Wedge Cluster-Randomized Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12924106",
+   "title": "CYP2D6-Guided Opioid Management and Postoperative Pain Control: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC13446286",
+   "title": "Endolymphatic duct blockage for Ménière's disease: insights from a double-blind randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC12399199",
+   "title": "Impact of mode of offer of self-sampling to people overdue cervical screening on screening participation: a randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Aug"
+  },
+  {
+   "pmcid": "PMC12351418",
+   "title": "Video and Infographic Messages From Primary Care Physicians and Influenza Vaccination Rates: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC12606380",
+   "title": "Self-Administered Hypnosis vs Sham Hypnosis for Hot Flashes: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC13092621",
+   "title": "Safety and efficacy of droxidopa for dysautonomia in adults with Menkes disease and occipital horn syndrome in the USA: a randomised phase 1/2a crossover trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Apr"
+  },
+  {
+   "pmcid": "PMC12522551",
+   "title": "Effect of sitagliptin vs. placebo on bone mineralization in women with type 2 diabetes: the SLowDOWN (SitagLiptin in Diabetes for Osteoporosis in WomeN) randomized clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Oct 14"
+  },
+  {
+   "pmcid": "PMC12770953",
+   "title": "Measurable residual disease-guided combination of ibrutinib plus venetoclax versus FCR in previously untreated patients with intermediate-risk chronic lymphocytic leukaemia: a phase 2, randomised trial (ERADIC) from the FILO group.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jan"
+  },
+  {
+   "pmcid": "PMC13782604",
+   "title": "Nurse-delivered cognitive behavioural therapy for anxiety in cardiac disease versus usual care: a randomised superiority trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2027 Jan"
+  },
+  {
+   "pmcid": "PMC13831786",
+   "title": "Cognitive and behavioral effects of prefrontal rTMS in post-stroke cognitive impairment: a randomized sham-controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Nov 13"
+  },
+  {
+   "pmcid": "PMC13022732",
+   "title": "Feeding Bottles With Different Venting Methods and Gastrointestinal Discomfort in Infants: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13003373",
+   "title": "Transradial vs Transfemoral Access for Cerebral Angiography: A Randomized Noninferiority Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC12374221",
+   "title": "Dual Immune Checkpoint Inhibition Plus Neoadjuvant Chemoradiotherapy in Rectal Cancer: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13734800",
+   "title": "Efficacy and safety of oxfendazole in adults with Trichuris spp. infection in Pemba Island, Tanzania: a double-blind, phase 2a, randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Nov"
+  },
+  {
+   "pmcid": "PMC13107227",
+   "title": "Behaviorally Informed Text Messaging to Promote Colon Cancer Screening: A Quality Improvement Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13863021",
+   "title": "Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants: A Cluster-Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC12290737",
+   "title": "Modified Target Delineation and Moderately Hypofractionated Radiotherapy for High-Grade Glioma: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC12423938",
+   "title": "Effect of methylcobalamin on capecitabine induced hand-foot syndrome in patients with HER2 negative early breast cancer: multicentre, double blind, randomised, placebo controlled, phase 3 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Sep 11"
+  },
+  {
+   "pmcid": "PMC12910436",
+   "title": "Vitamin D supplementation before in vitro fertilisation in women with polycystic ovary syndrome: multicentre, double blind, placebo controlled, randomised clinical trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Feb 17"
+  },
+  {
+   "pmcid": "PMC12303387",
+   "title": "Trastuzumab in early curative breast cancer: A target trial emulation benchmarked against two randomized clinical trials.",
+   "journal": "PLoS medicine",
+   "date": "2025 Jul"
+  },
+  {
+   "pmcid": "PMC12396495",
+   "title": "Supplemental parenteral nutrition within an enhanced recovery program for open pancreatoduodenectomy for cancer: a pragmatic, multicenter, randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Sep"
+  },
+  {
+   "pmcid": "PMC13571558",
+   "title": "Short-term versus long-course neoadjuvant chemotherapy for resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA): results from the second randomisation analysis of a randomised, open-label, 2 × 2 factorial phase 3 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13133539",
+   "title": "Effect of an mHealth-assisted multifaceted lifestyle intervention on body-mass index, hepatic fat content and stiffness in children with overweight or obesity: a cluster randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Apr"
+  },
+  {
+   "pmcid": "PMC12888333",
+   "title": "The clinical effects and cortical mechanism of rTMS in poststroke lateropulsion: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jan 14"
+  },
+  {
+   "pmcid": "PMC12670196",
+   "title": "Hospital-Level Care at Home for Adults Living in Rural Settings: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC13613575",
+   "title": "Brief digital narrative intervention for adolescent depression, anxiety, and insomnia during academic stress: a cluster randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jul 3"
+  },
+  {
+   "pmcid": "PMC12481228",
+   "title": "Multimodal Intervention and Child Passenger Safety Guideline Adherence in Young Children: A Sequential, Multiple-Assignment, Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC12606383",
+   "title": "E-Health Intervention for Fear of Cancer Recurrence: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12215568",
+   "title": "Video Streaming or Telephone Communication During Emergency Medical Services Dispatch Calls: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13382324",
+   "title": "Eye movement desensitisation and reprocessing for post-traumatic stress in survivors of critical illness (EMERALD): a mixed-methods, randomised, single-blind, parallel group-controlled, feasibility trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC12418603",
+   "title": "Time restricted eating and exercise training before and during pregnancy for people with increased risk of gestational diabetes: single centre randomised controlled trial (BEFORE THE BEGINNING).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Sep 9"
+  },
+  {
+   "pmcid": "PMC12316388",
+   "title": "Rapid molecular testing or chest X-ray or tuberculin skin testing for household contact assessment of tuberculosis infection: A cluster-randomized trial.",
+   "journal": "PLoS medicine",
+   "date": "2025 Jul"
+  },
+  {
+   "pmcid": "PMC13130777",
+   "title": "A culturally-safe primary care intervention for migrant/refugee women suffering domestic violence and abuse: HARMONY-a pragmatic cluster randomised controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Mar 21"
+  },
+  {
+   "pmcid": "PMC12344256",
+   "title": "Safety and efficacy of rotigotine in patients with frontotemporal dementia: a phase 2, double-blind, randomized, placebo-controlled, multicenter trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC12425212",
+   "title": "Nonoperative treatment versus volar locking plating for distal radius fracture in patients aged 65 years or older (DRIFT trial): A randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2025 Sep"
+  },
+  {
+   "pmcid": "PMC12514623",
+   "title": "Web-Based Guided Self-Help vs Treatment as Usual for Binge-Eating Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13845775",
+   "title": "Eplerenone After Kidney Transplant From Expanded Criteria Donors: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC13539392",
+   "title": "Care Navigation for Methamphetamine Use Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC13847006",
+   "title": "Effect of dapagliflozin on metabolic dysfunction-associated steatohepatitis: multicentre, double blind, randomised, placebo controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Dec 8"
+  },
+  {
+   "pmcid": "PMC13338806",
+   "title": "Tamsulosin Deprescribing for Lower Urinary Tract Symptoms in Older Men: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC13240766",
+   "title": "Sequential alternation of nal-IRI/5-FU and gemcitabine/nab-paclitaxel versus nal-IRI/5-FU versus gemcitabine/nab-paclitaxel in first-line metastatic pancreatic cancer: results of the randomized phase II PRODIGE 61-FUNGEMAX trial (France).",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jun"
+  },
+  {
+   "pmcid": "PMC13291851",
+   "title": "Palliative Care Coaching for Family Caregivers of Patients With Advanced Cancer: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12933283",
+   "title": "Morphine Plus Placebo vs Morphine Plus Acetaminophen for Acute Pain in the Emergency Department: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12771856",
+   "title": "The effectiveness and safety of a mobile application-based self-regulation intervention to support weight loss among adults living with obesity: a large-scale pragmatic randomised controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Nov 29"
+  },
+  {
+   "pmcid": "PMC12320331",
+   "title": "Placebo effects improve sickness symptoms and drug efficacy during systemic inflammation: a randomized controlled trial in human experimental endotoxemia.",
+   "journal": "BMC medicine",
+   "date": "2025 Aug 4"
+  },
+  {
+   "pmcid": "PMC12887744",
+   "title": "Cognitive Resilience Training to Prevent PTSD and Major Depressive Disorder in Paramedic Recruits: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12757463",
+   "title": "Efficacy of an online self-help programme with automated or individualised psychological support versus treatment as usual for caregivers of people with depression: a randomised, controlled, open-label, superiority trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC12406064",
+   "title": "Measurement-Based Care to Enhance Antidepressant Treatment Outcomes in Major Depressive Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC12639380",
+   "title": "Implementation and effectiveness of intermittent preventive treatment in school aged children using dihydroartemisinin-piperaquine to reduce malaria burden: an implementation research of a cluster randomised trial in Tanzania.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13531322",
+   "title": "Dose-Dependent Effects of Cannabis Edibles on Simulated Driving Performance: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC12702296",
+   "title": "Efficacy of a school-based, universal prevention programme for depression and anxiety in adolescents (OurFutures Mental Health): a two-arm cluster-randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12663657",
+   "title": "Pegylated granulocyte colony-stimulating factor primary prophylaxis versus no prophylaxis in patients with unresectable pancreatic cancer treated with modified-FOLFIRINOX: a randomized, open-label, multicenter, phase 2 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13507921",
+   "title": "Safety and Preliminary Efficacy of Dengue Monoclonal Antibody in Adult Patients: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC12301762",
+   "title": "Safety and immunogenicity of UB-612 heterologous booster in adults primed with mRNA, adenovirus, or inactivated COVID-19 vaccines: a randomized, active-controlled, Phase 3 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Aug"
+  },
+  {
+   "pmcid": "PMC12723751",
+   "title": "Preimplantation genetic testing for aneuploidy versus no genetic testing in couples undergoing intracytoplasmic sperm injection for severe male infertility: multicentre, open label, randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Dec 23"
+  },
+  {
+   "pmcid": "PMC13744022",
+   "title": "A Scalable Teacher Professional Development and Wellness Program in Primary Schools: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC12311714",
+   "title": "Early Cardiac Rehabilitation for Critically Ill Patients With Acute Decompensated Heart Failure: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13092074",
+   "title": "Remote ischaemic conditioning in patients with supratentorial intracerebral haemorrhage (RICH-2): a multicentre, randomised, sham-controlled phase 3 trial in China.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 May"
+  },
+  {
+   "pmcid": "PMC13084333",
+   "title": "Integrating clinical decision support and mobile health for differentiated HIV service delivery in Lesotho (VITAL): a cluster-randomised non-inferiority trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Apr"
+  },
+  {
+   "pmcid": "PMC13486860",
+   "title": "RAS/MAPK pathway modulation with simvastatin in children with Noonan syndrome: a multicentre, randomised, double-blind, placebo-controlled phase 3 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13559602",
+   "title": "Desmodium styracifolium Total Flavone Capsules for Urolithiasis: A Phase 3 Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC12539377",
+   "title": "Sonolysis during carotid endarterectomy: randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Oct 21"
+  },
+  {
+   "pmcid": "PMC13003563",
+   "title": "Effect of a clinical decision support system on stroke care quality and outcomes in patients with acute ischaemic stroke (GOLDEN BRIDGE II): cluster randomised clinical trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Mar 20"
+  },
+  {
+   "pmcid": "PMC12706686",
+   "title": "Ultrasound-Guided Regional Anesthesia by Emergency Physicians for Hip Fractures and Delirium: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC13147765",
+   "title": "Corticosteroids for Mycoplasma pneumoniae community-acquired pneumonia: promising evidence from a randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 May"
+  },
+  {
+   "pmcid": "PMC13059329",
+   "title": "Assessment of antibody responses to Anopheles SG6-P1 and Aedes N-term 34 kDa salivary peptides: a randomised human-challenge trial of controlled exposures to vector bites.",
+   "journal": "BMC medicine",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13466650",
+   "title": "Spectral focused imaging enables enhanced colorectal adenoma detection: a multicenter, parallel randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jun 8"
+  },
+  {
+   "pmcid": "PMC12964156",
+   "title": "Genetic Testing for APOL1 in Adults With Hypertension: The GUARDD-US Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC12268493",
+   "title": "Pharmacist-Led Education Intervention for Adults With Allergic Rhinitis: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13221691",
+   "title": "Group-Based Suicide Safety Planning and Skills Training for Veterans With High Suicide Risk: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13587408",
+   "title": "Effectiveness of structured lactation support and human donor milk banking in German NICUs: a stepped-wedge cluster-randomized trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Sep 11"
+  },
+  {
+   "pmcid": "PMC12712797",
+   "title": "RETRACTION: Intraosseous versus intravenous vascular access in upper extremity among adults with out-of-hospital cardiac arrest: cluster randomised clinical trial (VICTOR trial).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Dec 18"
+  },
+  {
+   "pmcid": "PMC13497253",
+   "title": "Effect of food swap recommendations on the healthfulness and carbon footprint of grocery purchases in a naturalistic online store: A randomized parallel trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC13576422",
+   "title": "Neonatal Ventilation Training Using a Low-Cost, High-Fidelity Simulator in a Low-Resource Setting: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC12570275",
+   "title": "Prevention of acute myocardial infarction induced heart failure by intracoronary infusion of mesenchymal stem cells: phase 3 randomised clinical trial (PREVENT-TAHA8).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Oct 29"
+  },
+  {
+   "pmcid": "PMC13822791",
+   "title": "Accelerated continuous theta burst stimulation targeting left primary motor cortex for children with autism spectrum disorder: multicentre randomised sham controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC13270272",
+   "title": "Adjuvant Chemoradiotherapy or Chemotherapy After D2 Gastrectomy in Gastric Cancer: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12673659",
+   "title": "Impact of population based breast density notification: multisite parallel arm randomised controlled trial in BreastScreen.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Dec 3"
+  },
+  {
+   "pmcid": "PMC12326282",
+   "title": "Guided Internet-Based Cognitive Behavior Therapy for Women With Bulimia Nervosa: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13129460",
+   "title": "Feasibility, accuracy, and effect of a rapid point-of-care serological test (SeroSelectTB) to identify presumptive pulmonary TB patients for confirmatory testing in Ethiopia, South Africa, and Tanzania: a multicenter, open-label, parallel-group, randomized, controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 May"
+  },
+  {
+   "pmcid": "PMC13647142",
+   "title": "Chatbot Intervention and Cancer Risk Knowledge in Adolescents and Young Adults With Cancer Predisposition: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13191380",
+   "title": "Intermittent Theta-Burst Stimulation for Depressive Symptoms in Parkinson Disease: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC12882655",
+   "title": "Effectiveness of an environmental nutrition and physical activity intervention in early childhood education and care settings (NAPSACC UK): a multicentre cluster randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Feb"
+  },
+  {
+   "pmcid": "PMC13491113",
+   "title": "Lumbar Belt for Nonspecific Low Back Pain: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13109799",
+   "title": "In-Vehicle Feedback With or Without Parent Communication Training and Teenage Driving Behaviors: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13355147",
+   "title": "Early Nephrology Consultation and Acute Kidney Injury in Hospitalized Patients: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC13639758",
+   "title": "A Policy-Based Intervention for Physical Activity and Screen Time in Childcare Outside School Hours: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC12531881",
+   "title": "Smartphone-Based Muscle Relaxation for Migraine in the Emergency Department: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12687096",
+   "title": "Preoperative Weight Loss in Patients With Excess Weight and Colorectal Cancer: The CARE Feasibility Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC12322791",
+   "title": "Ecolabels and the Healthfulness and Carbon Footprint of Restaurant Meal Selections: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC12351413",
+   "title": "Electric Fan Use With Dehydration in Extreme Heat and Humidity: A Randomized Crossover Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC12395640",
+   "title": "The effect of fruit smoothie supplementation on psychological distress and biomarkers among people with opioid dependence receiving opioid agonist therapy: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Aug 29"
+  },
+  {
+   "pmcid": "PMC12976795",
+   "title": "Psilocybin or Nicotine Patch for Smoking Cessation: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13776589",
+   "title": "Multilevel Mobility Intervention and Life-Space Mobility in Older Hospitalized Medical Patients: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC12219383",
+   "title": "Differential effects of inulin and fructooligosaccharides on gut microbiota composition and glycemic metabolism in overweight/obese and healthy individuals: a randomized, double-blind clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13273492",
+   "title": "Group Interpersonal Psychotherapy for Depression in Perinatal Adolescents in Kenya: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC13223986",
+   "title": "Electroacupuncture for knee osteoarthritis: a multicentre randomised controlled trial assessing symptomatic and structural efficacy.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jun"
+  },
+  {
+   "pmcid": "PMC13681204",
+   "title": "Home Transcranial Direct Current Stimulation With Gamified Cognitive Control Training for Depression: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13380101",
+   "title": "Remote programming versus standard in-person programming following deep brain stimulation in patients with Parkinson's disease: a randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC13694850",
+   "title": "Effects of an e-health enhanced multicomponent outpatient intervention for children and adolescents with overweight or obesity in routine primary care (STARKIDS): a cluster-randomized controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Dec"
+  },
+  {
+   "pmcid": "PMC13548459",
+   "title": "Intravenous iron to treat anaemia before cardiac surgery (ITACS): international, double blind, placebo controlled randomised trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Sep 7"
+  },
+  {
+   "pmcid": "PMC13216982",
+   "title": "Video-Based Peer Support and Exclusive Breastfeeding and Maternal Self-Efficacy: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13872539",
+   "title": "CORRECTION: Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Dec 15"
+  },
+  {
+   "pmcid": "PMC13670462",
+   "title": "Efficacy and safety of albendazole versus praziquantel in the treatment of Clonorchis sinensis infection: an infection intensity-stratified, open-label, phase 2, randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jul 20"
+  },
+  {
+   "pmcid": "PMC12706684",
+   "title": "Multidisciplinary Team Support for Patients With Head and Neck Cancer Receiving Radiotherapy: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC13762458",
+   "title": "Effect of a mHealth intervention on detectable HIV-1 viral load: a remote randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Nov"
+  },
+  {
+   "pmcid": "PMC12603854",
+   "title": "Home Health Aides Caring for Adults With Heart Failure: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12355279",
+   "title": "Just-in-Time Adaptive Intervention for Smoking Cessation in Low-Income Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13752734",
+   "title": "Inhaled Corticosteroids and Sickle Cell Disease Severity in Adults Without Asthma: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC12492051",
+   "title": "Implementation of Group Physical Therapy for Knee Osteoarthritis: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12821156",
+   "title": "Natural ovulation versus programmed regimens before frozen embryo transfer in ovulatory women: multicentre, randomised clinical trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Jan 21"
+  },
+  {
+   "pmcid": "PMC12983528",
+   "title": "Antimicrobial catheters coated with poly-L-lysine for the prevention of bacteriuria in adults requiring short-term catheterization: a multicenter randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Feb 9"
+  },
+  {
+   "pmcid": "PMC12455389",
+   "title": "Factors in the Initial Resuscitation of Patients With Severe Trauma: The FiiRST-2 Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13063398",
+   "title": "Efficacy and safety of VPM1002 and Immuvac in preventing tuberculosis: phase 3 randomised clinical trial (PreVenTB trial).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Apr 9"
+  },
+  {
+   "pmcid": "PMC13046272",
+   "title": "Effect of enhanced peer PrEP referral with HIV self-testing delivery among young Kenyan women: A randomized controlled trial of peer networks.",
+   "journal": "PLoS medicine",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC13247808",
+   "title": "Large Language Model Chatbot Conversations vs Public Health Materials and Parental HPV Vaccination Intentions: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12464787",
+   "title": "Antioxidant Treatment and the Chance to Conceive in Men Seeking Fertility Care: The SUMMER Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC12242701",
+   "title": "Morning vs Bedtime Dosing and Nocturnal Blood Pressure Reduction in Patients With Hypertension: The OMAN Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC12869336",
+   "title": "Blended Delivery of a Primary Care Parenting Program for Child Development: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12553072",
+   "title": "Systematic intensive therapy in addition to continuous glucose monitoring in adults with type 1 diabetes: a multicentre, open-label, randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12958082",
+   "title": "Drying Very Preterm Infants Before Plastic Wrapping at Birth: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13463168",
+   "title": "A Hybrid Lifestyle Program and Metabolic Health in Adults With Obesity: The PRAMEV Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13644140",
+   "title": "Efficacy of leflunomide in active Takayasu arteritis: a randomized double-blind placebo-controlled trial : Takayasu arteritis clinical trial in China (TACTIC).",
+   "journal": "BMC medicine",
+   "date": "2026 Jul 3"
+  },
+  {
+   "pmcid": "PMC13675861",
+   "title": "Immunogenicity and safety of an interchangeable vaccination schedule of two inactivated Japanese encephalitis vaccines: a multicentric, phase IV, open-label, randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC12595534",
+   "title": "Low-Molecular-Weight Heparin Plus Insulin in Hypertriglyceridemic Acute Pancreatitis: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12664402",
+   "title": "The personalized approach to rituximab treatment in membranous nephropathy: a multi-center randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13098334",
+   "title": "Metformin and epigenetic age in non-diabetic older people with HIV in Madrid (METFORAGING): a double-blind, randomised, placebo-controlled, pilot trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 May"
+  },
+  {
+   "pmcid": "PMC12489695",
+   "title": "Gemcitabine and Cisplatin Plus Polymeric Micellar Paclitaxel and Survival in Advanced Biliary Tract Cancer: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12619104",
+   "title": "Quality Improvement Intervention to Increase Sleep Apnea Diagnostic Testing After Stroke and Transient Ischemic Attack: A Cluster Randomized Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC13133689",
+   "title": "Audiovisual Augmentation of Electronic Consent to Improve Consent Rates and Comprehension: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12831153",
+   "title": "Interactive Virtual Assistant for Health Promotion Among Older Adults With Type 2 Diabetes: The IVAM-ED Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC13276347",
+   "title": "Physiotherapy and optimised enteral nutrition in the post-acute phase of critical illness (PHOENIX): a randomised controlled feasibility trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jun"
+  },
+  {
+   "pmcid": "PMC12529187",
+   "title": "COVID-19 Booster Vaccine Messaging in Emergency Departments: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13147896",
+   "title": "Impact of the family cohesion-centered frailty intervention on older gastric cancer patients: a non-randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Mar 27"
+  },
+  {
+   "pmcid": "PMC12609181",
+   "title": "EXPRESSION OF CONCERN: Prevention of acute myocardial infarction induced heart failure by intracoronary infusion of mesenchymal stem cells: phase 3 randomised clinical trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Nov 12"
+  },
+  {
+   "pmcid": "PMC13153991",
+   "title": "Psilocybin in the Treatment of Cocaine Use Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13170071",
+   "title": "Prophylactic tranexamic acid for the prevention of postpartum haemorrhage in women with placenta praevia: multicentre, double blind, randomised, placebo controlled, phase 3 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 May 13"
+  },
+  {
+   "pmcid": "PMC12426800",
+   "title": "Personalized High-Definition Transcranial Direct Current Stimulation for the Treatment of Depression: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13821357",
+   "title": "Health Action Process Approach-Based Physical Activity for Gestational Diabetes: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13539505",
+   "title": "Intravenous iron to treat anaemia before cardiac surgery (ITACS): international, double blind, placebo controlled randomised trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Sep 3"
+  },
+  {
+   "pmcid": "PMC12996226",
+   "title": "Corrigendum to 'Intradiscal linezolid (PP353) treatment for chronic low back pain associated with Modic change type 1: an international, first-in-human, randomised, sham procedure-controlled, double-blind, phase 1b clinical trial' eClinicalMedicine 2026; 92: 103764.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC13521649",
+   "title": "Adherence to smartphone-delivered antimicrobial prescribing guidelines in hospitals in Lao PDR: A stepped-wedge cluster randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12238905",
+   "title": "Protection Against Persistent HPV-16/18 Infection After Different Number of Doses of Quadrivalent Vaccine in Girls and Young Women: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13133530",
+   "title": "Efficacy, safety, and completion of modified short-course rifapentine and isoniazid for latent tuberculosis infection in patients with high-risk rheumatic disease: a multicentre, open-label, randomized, non-inferiority trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Apr"
+  },
+  {
+   "pmcid": "PMC12590299",
+   "title": "Text Messaging and Video Stories to Support Hypertension Self-Management in Black Veterans: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12570273",
+   "title": "Risk of infection and wound dehiscence after use of prophylactic antibiotics in episiotomy or second degree tear (REPAIR study): single centre, double blind, placebo controlled randomised trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Oct 29"
+  },
+  {
+   "pmcid": "PMC12729390",
+   "title": "Three vs 12-month DAPT after implantation of biodegradable-polymer sirolimus-eluting coronary stent: a randomised clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Dec 24"
+  },
+  {
+   "pmcid": "PMC12452093",
+   "title": "Effect of BCG Danish and oral polio vaccine on neonatal mortality in newborn babies weighing less than 2000 g in India: multicentre open label randomised controlled trial (BLOW2).",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Sep 22"
+  },
+  {
+   "pmcid": "PMC12774699",
+   "title": "Abbreviated dual antiplatelet therapy after percutaneous coronary intervention with ultrathin-strut drug-eluting stents in South Korea: 3-year outcomes of the multicentre, randomised HOST-IDEA trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jan"
+  },
+  {
+   "pmcid": "PMC12917679",
+   "title": "Pharmacist Intervention for Safer Prescribing in Patients With Type 2 Diabetes at High Risk: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC13653284",
+   "title": "Urolithin A and Endothelial and Cerebrovascular Function in Middle-Aged Adults With Obesity: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC12861286",
+   "title": "Efficacy, safety, and tolerability of arbaclofen in Autistic children and adolescents, the AIMS-2-TRIALS-CT1: a randomized, double-blind, placebo-controlled phase II trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Feb"
+  },
+  {
+   "pmcid": "PMC13653277",
+   "title": "A Community-Based Behavioral Intervention and Body Mass Index in School-Aged Children: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC12751656",
+   "title": "Impact of fiber-containing enteral nutrition on microbial community dynamics in critically ill trauma patients: a pilot-randomized trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Dec 29"
+  },
+  {
+   "pmcid": "PMC12675013",
+   "title": "Effects of nicotinamide riboside on NAD+ levels, cognition, and symptom recovery in long-COVID: a randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC13545672",
+   "title": "Cognitive Behavioral Therapy vs Media Literacy for Prevention of Gaming Disorder and Unspecified Internet Use Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC12973104",
+   "title": "Virtual Reality-Based Vision Therapy for Intermittent Exotropia: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13320647",
+   "title": "Single-Use vs Reusable Catheters for Intermittent Catheterization in Patients With Urinary Retention: The COMPARE Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12766481",
+   "title": "Efficacy and safety of a modified sound therapy for patients with subjective tinnitus (MOST): a multicentre, double-blind, randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13720694",
+   "title": "User Interface Designs to Address Cancer Misinformation: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13483184",
+   "title": "Low-Dose Hydrocortisone and Cognition in Women With HIV: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13386762",
+   "title": "Instructional Emphasis and PHQ-9 and GAD-7 Scores Among Participants With Anxiety or Depression: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC13343679",
+   "title": "Efficacy and safety of albumin-bound paclitaxel combined with simvastatin in the second-line treatment of small cell lung cancer: a phase II randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Apr 6"
+  },
+  {
+   "pmcid": "PMC12809740",
+   "title": "Botulinum toxin for endometriosis-associated chronic pelvic pain: a randomised, double-masked, parallel, phase 2 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jan"
+  },
+  {
+   "pmcid": "PMC13615468",
+   "title": "A Digital Therapeutic Intervention for Negative Symptoms of Schizophrenia: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC13815205",
+   "title": "Pan-PPAR agonist chiglitazar in patients with at-risk MASH and type 2 diabetes: a randomized, double-blind, placebo-controlled phase 2 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Dec"
+  },
+  {
+   "pmcid": "PMC12766421",
+   "title": "A barrier-forming gel for oral mucositis in head and neck cancers patients undergoing radiotherapy: randomized, controlled, multicenter trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12995704",
+   "title": "Transcutaneous spinal cord stimulation plus locomotor training versus sham-stimulation plus locomotor training in chronic spinal cord injury (eWALK): a multicentre, triple-blind, randomised, sham-controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC12573037",
+   "title": "Liraglutide and Weight Loss Among Suboptimal Responders to Metabolic Bariatric Surgery: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12362199",
+   "title": "Efficacy and safety of anrikefon in patients with pruritus undergoing haemodialysis: multicentre, double blind, randomised placebo controlled phase 3 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Aug 19"
+  },
+  {
+   "pmcid": "PMC13522970",
+   "title": "Cognitive Behavior vs Bright Light Therapy for Insomnia in Women Undergoing Chemotherapy for Breast Cancer: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13043320",
+   "title": "Zegocractin for acute pancreatitis with systemic inflammatory response syndrome: a randomized, controlled, dose-ranging, phase 2b trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC13744128",
+   "title": "Motivation in adolescents and caretakers undergoing a weight management program - longitudinal data from the cluster-randomized, motivation-focused STARKIDS trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Nov 4"
+  },
+  {
+   "pmcid": "PMC12455375",
+   "title": "Adaptive vs Monthly Support for Weight-Loss Maintenance: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC12704308",
+   "title": "Efficacy of a mechanism-based psychological intervention for persistent gastrointestinal symptoms in ulcerative colitis and irritable bowel syndrome: results of a three-arm randomised controlled trial (SOMA.GUT-RCT).",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13818726",
+   "title": "Donepezil for chronic oxaliplatin-induced peripheral neuropathy: a randomized, triple-blind, phase II signal-seeking trial (PRODIGE S8-FFCD 1705-DONEPEZOX).",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Dec"
+  },
+  {
+   "pmcid": "PMC12391990",
+   "title": "Automated Tobacco Cessation Intervention for Parents in Pediatric Primary Care: A Cluster-Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13492819",
+   "title": "Effect of a digital intervention on mental health symptoms in adults with chronic conditions: A three-arm randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12801910",
+   "title": "Efficacy and safety of Janus kinase 1/2 inhibitor KL130008 in active rheumatoid arthritis: a randomized, double-blind, placebo-controlled phase II trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Dec 9"
+  },
+  {
+   "pmcid": "PMC13626781",
+   "title": "Integrated care management and comprehensive geriatric assessment using a mHealth-based approach in older multimorbid patients with atrial fibrillation: the AFFIRMO cluster-randomised trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Nov"
+  },
+  {
+   "pmcid": "PMC13077512",
+   "title": "Genetic Cascade Screening for Familial Hypercholesterolemia: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13613600",
+   "title": "Efficacy of remote ischemic conditioning on cerebral blood flow regulation in patients with endovascular stenting: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jul 4"
+  },
+  {
+   "pmcid": "PMC12272283",
+   "title": "One-Page Patient Fact Sheets for Low Back Pain in Primary Care: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13081374",
+   "title": "fMRI-guided V1-targeted rTMS improves depressive symptoms in adolescents and young adults with bipolar disorder: a double-blind randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Mar 7"
+  },
+  {
+   "pmcid": "PMC12723525",
+   "title": "Effect of adjuvant carboplatin intensified chemotherapy versus standard chemotherapy on survival in women with high risk, early stage, triple negative breast cancer (CITRINE): randomised, open label phase 3 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Dec 23"
+  },
+  {
+   "pmcid": "PMC13602016",
+   "title": "Text Message Delivery of a Digital Tool for Reproductive Health Discussions in Primary Care: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC12538382",
+   "title": "Anti-CD38 monoclonal antibody CM313 for primary immune thrombocytopenia: multicentre, randomised, placebo controlled, phase 2 trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Oct 21"
+  },
+  {
+   "pmcid": "PMC13272180",
+   "title": "Immunoadsorption Versus Sham Treatment for Post-COVID Syndrome: A Randomised Sham-Controlled Crossover Trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12220164",
+   "title": "Effect of a ketogenic diet, time-restricted eating, or alternate-day fasting on weight loss in adults with obesity: a randomized clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC12945526",
+   "title": "Dapiglutide, a dual GLP-1 and GLP-2 receptor agonist, for obesity: a randomised, double-blind, placebo-controlled parallel-group, proof-of-concept trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Mar"
+  },
+  {
+   "pmcid": "PMC13280704",
+   "title": "Letrozole and Infertility Among Males With Spermatogenic Failure: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12973101",
+   "title": "Digital Microsteps as Scalable Adjuncts for Adults Using GLP-1 Receptor Agonists: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC12219606",
+   "title": "The promoting effects of digital targeted cognitive training in medication treatment for children with ADHD: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Jul 1"
+  },
+  {
+   "pmcid": "PMC13032152",
+   "title": "Enhanced Weight Management Program for Veterans With Posttraumatic Stress Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13613656",
+   "title": "Effect of Vitamin C on bleeding and pain after kidney biopsy: a randomized controlled trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jul 3"
+  },
+  {
+   "pmcid": "PMC12603861",
+   "title": "Digital Detection of Dementia in Primary Care: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC13330259",
+   "title": "Safety and efficiency of peanut oral immunotherapy in preschool children with slow up-dosing and low maintenance dosing: a randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC12612994",
+   "title": "Early stoppage of empirical antibiotic therapy in paediatric acute leukaemia with high-risk febrile neutropenia: a randomized, open-label, phase 3, non-inferiority trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC13794046",
+   "title": "ABBV-CLS-7262 in Amyotrophic Lateral Sclerosis: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13734584",
+   "title": "Immunogenicity and safety of Institut Pasteur du Cambodge (IPC) and updated Thai Red Cross (UTRC) intradermal rabies vaccine regimens among healthy adults in India: A phase 4, open label, equivalence randomised controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC13000538",
+   "title": "Effect of reminder phone calls in the language of origin on colorectal cancer screening participation among immigrants in Norway: a randomised controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Apr"
+  },
+  {
+   "pmcid": "PMC13352034",
+   "title": "Effect of engineered mesoporous silica particles with tailored pore size on glycaemic control in individuals with prediabetes or type 2 diabetes: a randomised, double-blind, placebo-controlled SHINE trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jul"
+  },
+  {
+   "pmcid": "PMC13463982",
+   "title": "The Gestational Diabetes Antenatal Milk Expression (GAME) trial: effects on breastfeeding outcomes and maternal mental health-A randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12485641",
+   "title": "Electroacupuncture in Patients With Early Urinary Incontinence After Radical Prostatectomy: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13760514",
+   "title": "Procalcitonin- and Presepsin-Guided Antibiotics for Early-Onset Sepsis in Preterm Infants: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13688725",
+   "title": "Minocycline for acute basilar artery occlusion stroke undergoing endovascular treatment: a randomized, evaluator-blinded, open-label, pilot trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Jul 27"
+  },
+  {
+   "pmcid": "PMC12362200",
+   "title": "Effect of lateral versus supine positioning on hypoxaemia in sedated adults: multicentre randomised controlled trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2025 Aug 19"
+  },
+  {
+   "pmcid": "PMC13480649",
+   "title": "Effectiveness of a scalable, remotely delivered stepped-care intervention for psychological distress among Polish migrant workers in the Netherlands: The RESPOND randomised controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC13445531",
+   "title": "Safety and efficacy of topical OCS-01 ophthalmic suspension for the treatment of diabetic macular oedema: stage 1 of a multicentre, double-blind, randomised, vehicle-controlled phase 2/3 trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12645333",
+   "title": "Chatbot-Delivered Real-Time Support to Improve HIV Self-Testing Rates: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12331080",
+   "title": "Effect of a pay-it-forward strategy on reducing HPV vaccine delay and increasing uptake among 15- to 18-year-old girls in China: A randomized controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2025 Jul"
+  },
+  {
+   "pmcid": "PMC13571158",
+   "title": "Intravenous ferric carboxymaltose and exercise capacity in iron-deficient kidney transplant recipients: a randomised, placebo-controlled trial in the Netherlands.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Sep"
+  },
+  {
+   "pmcid": "PMC13224038",
+   "title": "A digitally embedded intervention to enhance psychological decentering and reduce depression severity in at-risk adolescents: a randomised controlled trial of the 'One Step Back' programme.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jun"
+  },
+  {
+   "pmcid": "PMC13280705",
+   "title": "Group Therapy for Posttraumatic Stress Disorder Symptoms Among Veterans With Military Sexual Trauma: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC13374185",
+   "title": "Phase 1 randomized trial of HS-10353, a novel GABA(A) positive allosteric modulator for treatment of major depressive disorder.",
+   "journal": "BMC medicine",
+   "date": "2026 May 21"
+  },
+  {
+   "pmcid": "PMC13849351",
+   "title": "Corrigendum to \"Steroid, thiamine, and ascorbic acid for comatose out-of-hospital cardiac arrest survivors (STAR): a randomised, placebo-controlled, phase 2 trial\".",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Dec"
+  },
+  {
+   "pmcid": "PMC13292246",
+   "title": "Utility of bronchial blocker placement in the lateral versus supine position for thoracoscopic surgery: a randomised controlled trial in China.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jun"
+  },
+  {
+   "pmcid": "PMC12552930",
+   "title": "Digital Emotion Regulation Interventions for Patients With Congenital Heart Disease: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC12572793",
+   "title": "Efficacy of inhaled nebulised unfractionated heparin to prevent intubation or death in hospitalised patients with COVID-19: an investigator-initiated international meta-trial of randomised clinical studies.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC12362228",
+   "title": "Smartwatch Use and Physician Well-Being: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC12639483",
+   "title": "Walking Aids and Locomotion Training in the Emergency Department: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC12947024",
+   "title": "A Multicomponent Strategy to Increase Human Papillomavirus Vaccination Rates in Primary Care: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC13559598",
+   "title": "Smoke-Free Home Intervention in Permanent Supportive Housing: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC13760513",
+   "title": "Hand-Arm Bimanual Intensive Therapy Including Lower Extremities in Preschoolers With Bilateral Cerebral Palsy: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13519852",
+   "title": "Bilevel Positive Airway Pressure and Continuous Albuterol for Pediatric Asthma Exacerbations: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13250708",
+   "title": "High-Intensity Transcranial Alternating Current Stimulation for Emotion Regulation and Attentional Bias in Adolescents With Nonsuicidal Self-Injury: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12475421",
+   "title": "Antitubercular therapy for uveitis of undetermined cause with positive interferon-gamma release assay: a single-blind, single-centre, phase 2 randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Oct"
+  },
+  {
+   "pmcid": "PMC13261490",
+   "title": "Remote Monitoring Approaches to Reduce Readmissions After Infection and Sepsis: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12333291",
+   "title": "The efficacy and safety of hydroxychloroquine in patients with chronic inflammatory cardiomyopathy: a multicenter randomized study (HYPIC trial).",
+   "journal": "BMC medicine",
+   "date": "2025 Aug 8"
+  },
+  {
+   "pmcid": "PMC12751528",
+   "title": "Quantification and impact of circulating cardiotonic steroids in the RATE-AF randomised trial of patients with atrial fibrillation and heart failure.",
+   "journal": "BMC medicine",
+   "date": "2025 Dec 29"
+  },
+  {
+   "pmcid": "PMC13320649",
+   "title": "Nasal Continuous Positive Airway Pressure vs Nasal Intermittent Positive Pressure Ventilation in Preterm Infants With Respiratory Distress Syndrome: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jun 1"
+  },
+  {
+   "pmcid": "PMC12407539",
+   "title": "Effect of pre-exposure prophylaxis on risky sexual behaviour of female sex workers in Dakar, Senegal: A randomised controlled trial.",
+   "journal": "PLoS medicine",
+   "date": "2025 Aug"
+  },
+  {
+   "pmcid": "PMC13835198",
+   "title": "Early vs Late Time-Restricted Eating in Youths With Obesity: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC13197867",
+   "title": "Messaging Modality and Content for Recruitment of Research Participants: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC12709377",
+   "title": "Next-Day HIV Viral Load Test Result and Linkage to Care Among Persons Living With or at Risk of HIV: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC12432643",
+   "title": "Acupuncture for Chronic Low Back Pain in Older Adults: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13080544",
+   "title": "Efficacy of a Conversational AI Agent for Psychiatric Symptoms and Digital Therapeutic Alliance: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12616461",
+   "title": "Multiple Suggested Care Alternatives and Decision-Making of Primary Care Physicians: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC13602004",
+   "title": "Prophylactic vs Therapeutic Anticoagulation in Hospitalized Patients With COVID-19: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC13147807",
+   "title": "Time to diagnosis and treatment of obstructive sleep apnoea using mandibular jaw movement monitoring versus polysomnography: an open-label, multicentre, randomised, controlled trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 May"
+  },
+  {
+   "pmcid": "PMC13156789",
+   "title": "Clinical Decision Support for Chronic Kidney Disease in Primary Care: A Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 May 1"
+  },
+  {
+   "pmcid": "PMC13742308",
+   "title": "Single-dose/day versus extended antibiotic prophylaxis for elective urological surgery: a prospective randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Nov"
+  },
+  {
+   "pmcid": "PMC12706678",
+   "title": "Feasibility of Digital Augmentation of Parent-Child Interaction Therapy: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC13880824",
+   "title": "Identifying efficient person-centered care strategies for men after HIV treatment disengagement in Malawi: The IDEaL randomized clinical trial.",
+   "journal": "PLoS medicine",
+   "date": "2026 Dec"
+  },
+  {
+   "pmcid": "PMC12702300",
+   "title": "Sertraline to reduce recidivism in impulsive violent offenders (ReINVEST): a randomised double blind clinical trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Dec"
+  },
+  {
+   "pmcid": "PMC12271772",
+   "title": "Effectiveness of introducing pulse oximetry and clinical decision support algorithms for the management of sick children in primary care in India and Tanzania on hospitalisation and mortality: the TIMCI pragmatic cluster randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Jul"
+  },
+  {
+   "pmcid": "PMC13453948",
+   "title": "Dose Reduction of IL17 and IL23 Inhibitors in Psoriasis (BeNeBio study): An International, Pragmatic, Multicentre, Randomised, Controlled, Non-Inferiority Trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2026 Aug"
+  },
+  {
+   "pmcid": "PMC12805446",
+   "title": "Electronic Intervention for Patient-Managed Benzodiazepine Tapering: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jan 2"
+  },
+  {
+   "pmcid": "PMC12326676",
+   "title": "Efficiency of remote monitoring and guidance in blood pressure management: a randomized controlled trial : The role of remote monitoring in improving hypertension management.",
+   "journal": "BMC medicine",
+   "date": "2025 Aug 5"
+  },
+  {
+   "pmcid": "PMC13735852",
+   "title": "RELAX Perinatal Digital Intervention to Prevent Increasing Anxiety: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Nov 2"
+  },
+  {
+   "pmcid": "PMC13628317",
+   "title": "Skills Training in Affective Recovery Video and Text Programs for Recent Sexual Assault Survivors: A Pilot Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC13047465",
+   "title": "Sequenced Care Pathway vs Pain Navigator Pathway for Veterans With Low Back Pain: The AIM-Back Cluster Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13010266",
+   "title": "Home based, tailored intervention to reduce rate of falls after stroke (FAST): randomised trial.",
+   "journal": "BMJ (Clinical research ed.)",
+   "date": "2026 Mar 24"
+  },
+  {
+   "pmcid": "PMC13126214",
+   "title": "Controlling Fecal Incontinence With a Novel Anal Device: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC13878495",
+   "title": "A Fentanyl Test Strip Distribution Behavioral Intervention and Nonfatal Overdoses: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Dec 1"
+  },
+  {
+   "pmcid": "PMC13653278",
+   "title": "Roxadustat Treatment After PCI Among Patients With ST-Segment Elevation Myocardial Infarction: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Oct 1"
+  },
+  {
+   "pmcid": "PMC13451979",
+   "title": "Care Navigation, Self-Measured Blood Pressure, and Health Coaching for Postpartum Care: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Aug 3"
+  },
+  {
+   "pmcid": "PMC13672966",
+   "title": "Interdisciplinary intervention (GAIN) vs. enhanced usual care for reducing severe post-concussion symptoms in adults 2-4 months post-injury: a stepped wedge cluster randomised controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC12706682",
+   "title": "Digital Cognitive Behavioral Treatment for Generalized Anxiety Disorder: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC12676363",
+   "title": "Biomarker-Guided Cardioprotection for Patients Treated With Anthracyclines: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC12681036",
+   "title": "Food Compass Score vs FDA Healthy Labeling and Consumer Purchases: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Dec 1"
+  },
+  {
+   "pmcid": "PMC12344533",
+   "title": "Minimal vs Specialized Exercise Equipment for Pulmonary Rehabilitation: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Aug 1"
+  },
+  {
+   "pmcid": "PMC13347238",
+   "title": "Prevention of Surgical Site Contamination With Cutibacterium acnes During Cardiac Surgery: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  },
+  {
+   "pmcid": "PMC13122393",
+   "title": "Bowel Management and Standard Urotherapy in Pediatric Bladder and Bowel Dysfunction: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Apr 1"
+  },
+  {
+   "pmcid": "PMC12534843",
+   "title": "Nutrition Info and Other Front-of-Package Labels and Simulated Food and Beverage Purchases: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Oct 1"
+  },
+  {
+   "pmcid": "PMC13659669",
+   "title": "High-dose vitamin D(3) supplementation in the prevention of viral-induced asthma in high-morbidity preschoolers (DIVA): a randomised controlled trial in Canada.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC13284432",
+   "title": "Cediranib with weekly paclitaxel or olaparib versus weekly paclitaxel for advanced or recurrent endometrial cancer (COPELIA): a multicentre, open-label, randomised, phase 2 trial in the UK.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Jun"
+  },
+  {
+   "pmcid": "PMC13595185",
+   "title": "AI Chatbot Use for Human Papillomavirus Vaccine Literacy in Japan: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Sep 1"
+  },
+  {
+   "pmcid": "PMC12361995",
+   "title": "Cord red blood cell transfusions for severe retinopathy in preterm neonates in Italy: a multicenter randomized controlled trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2025 Sep"
+  },
+  {
+   "pmcid": "PMC12464786",
+   "title": "Eye Movement Desensitization and Reprocessing Therapy in Persons With Personality Disorders: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Sep 2"
+  },
+  {
+   "pmcid": "PMC13214313",
+   "title": "WISE-Therapy (What's Important: Schedule and Engage) and bouldering psychotherapy for depression: A randomized clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2026 May 27"
+  },
+  {
+   "pmcid": "PMC12866248",
+   "title": "Prophylactic effect of intraoperative sodium oxybate on postoperative delirium in older patients undergoing major orthopedic surgery: a randomized clinical trial.",
+   "journal": "BMC medicine",
+   "date": "2025 Dec 31"
+  },
+  {
+   "pmcid": "PMC13022735",
+   "title": "Continuous vs Intermittent Postoperative Vital Sign Monitoring: A Cluster Randomized Crossover Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Mar 2"
+  },
+  {
+   "pmcid": "PMC13098333",
+   "title": "\"Magical relief\": the effectiveness of three stages of a video-based magic intervention on distress and pain in children aged 9-11 years during HPV mass vaccinations-a cluster-randomized trial.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 May"
+  },
+  {
+   "pmcid": "PMC12593102",
+   "title": "Diphenhydramine, Sodium Bicarbonate, or Combination for Acute Peripheral Vertigo: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2025 Nov 3"
+  },
+  {
+   "pmcid": "PMC13107616",
+   "title": "Effects of Tai Chi combined with transcranial direct current stimulation on pain in knee osteoarthritis: a randomized controlled neuroimaging trial.",
+   "journal": "BMC medicine",
+   "date": "2026 Mar 17"
+  },
+  {
+   "pmcid": "PMC13838547",
+   "title": "Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2027 Feb"
+  },
+  {
+   "pmcid": "PMC13579691",
+   "title": "Interferon-α vs hydroxyurea in patients with myeloproliferative neoplasms (DALIAH): a multicentre, randomised, open-label, phase 3 trial in Denmark.",
+   "journal": "EClinicalMedicine",
+   "date": "2026 Oct"
+  },
+  {
+   "pmcid": "PMC12878437",
+   "title": "Self-Acupressure for Fatigue in Patients Surviving Ovarian Cancer: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Feb 2"
+  },
+  {
+   "pmcid": "PMC12478259",
+   "title": "A care bundle added to standard care versus standard care for the prevention of surgical site infections after abdominal surgery (EPO(2)CH trial): a randomised, open label, pragmatic, superiority multicentre trial.",
+   "journal": "The Lancet regional health. Europe",
+   "date": "2025 Nov"
+  },
+  {
+   "pmcid": "PMC13379740",
+   "title": "Music Listening and Multiple Dimensions of Well-Being in Acute Stroke: A Randomized Clinical Trial.",
+   "journal": "JAMA network open",
+   "date": "2026 Jul 1"
+  }
+ ]
+}

@@ -29,7 +29,8 @@ export default function HowItWorks() {
         </div>
         <div>
           <h2 className="font-serif text-xl font-semibold">Self-correction</h2>
-          <p className="mt-2 text-muted">If the comparer skips outcomes, it is asked again about just those. If the letter fails a check (an outcome
+          <p className="mt-2 text-muted">If the comparer skips outcomes, it is asked again about just those. Disputed verdicts go to a referee
+            with a fresh context and only verified evidence; it must cite what it used. If the letter fails a check (an outcome
             described with the wrong verdict, a missing count), the writer gets the failed checks back and rewrites once.</p>
         </div>
         <div>

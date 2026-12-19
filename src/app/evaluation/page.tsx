@@ -145,6 +145,7 @@ export default function EvaluationPage() {
         <ul className="list-disc pl-5 space-y-2 text-muted">
           <li>Twelve trials is a small set; differences of a few outcomes are not meaningful.</li>
           <li>Before the split was fixed, a summary of the whole answer key was printed once. It showed that COMPare labelled no outcome in these trials as switched. That fact was not used for tuning, but it was seen.</li>
+          <li>After the test run a referee agent was added to re-check disputed verdicts. On the tuning set it changed no scored verdict (41/48 before and after); a diagnostic on the already-used test set went from 48 to 49 of 63. Neither is a claim.</li>
           <li>After the test run, the comparer was changed to name a difference type and count only real switches as switched. The replays on this site use that later code, so their per-trial agreement can differ from the scored numbers above. Only the scored numbers are claims.</li>
           <li>COMPare took pre-specified outcomes from the protocol or the registry entry as it stood before the trial. The live app can read only the current registry record, which may have been edited later; it says so when the record changed after the trial began.</li>
           <li>Models may have seen COMPare&apos;s public letters during training. A fresh set of recent trials would test this; it is not done yet.</li>
