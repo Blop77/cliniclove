@@ -1,0 +1,683 @@
+{
+  "trial": {
+    "id": 10,
+    "pmcid": "PMC5023520",
+    "source": "registry"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 32,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Composite cognitive score of the Bayley Scales of Infant and Toddler Development, Third Edition (Bayley-III)",
+        "timepoint": "two years of age",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The secondary outcome is neurodevelopmental outcome at two years of age and is reported here."
+          },
+          {
+            "location": "sec-8",
+            "quote": "The main outcome for the analysis at 2 years of age was pre-specified to be the composite cognitive score of the Bayley-III."
+          },
+          {
+            "location": "sec-10",
+            "quote": "For the Cognitive Composite score there was evidence for equivalence in means between RA and GA arms"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Cognitive, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Cognitive, Scaled Score | 238, 9·7 (2·8) | 294, 9·6 (2·9) | 292, 9·7 (2·8) | 295, 9·6 (2·9)"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Cognitive, Composite Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The five composite scores (Cognitive, Language, Motor, Adaptive Behaviour, and Social-Emotional Scales) are standardised to have a mean of 100 and a SD of 15 in the reference population."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Cognitive, CompositeScore | 238, 98·6 (14·2) | 294, 98·2 (14·7) | 292, 98·6 (14·2) | 295, 98·2 (14·6)"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Receptive Language, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Receptive Language,Scaled Score | 236, 8·7 (2·9) | 285, 8·6 (2·9) | 287, 8·8 (2·9) | 286, 8·6 (2·9)"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Expressive Language, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Expressive LanguageScaled Score | 235, 9·3 (2·9) | 290, 9·3 (3·0) | 287, 9·4 (2·9) | 291, 9·3 (3·0)"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Language, Composite Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The five composite scores (Cognitive, Language, Motor, Adaptive Behaviour, and Social-Emotional Scales) are standardised to have a mean of 100 and a SD of 15 in the reference population."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Language, CompositeScore | 235, 94·6 (15·4) | 285, 94·0 (15·6) | 286, 94·9 (15·5) | 286, 94·0 (15·6)"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Fine Motor, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The sub-scales (e.g., fine motor scale) are reported as scaled scores, with a mean of 10 and a SD of 3."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Fine Motor, ScaledScore | 234, 10·5 (2·7) | 287, 10·4 (2·7) | 287, 10·6 (2·8) | 288, 10·4 (2·7)"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Gross Motor, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The sub-scales (e.g., fine motor scale) are reported as scaled scores, with a mean of 10 and a SD of 3."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Gross Motor, ScaledScore | 234, 8·8 (2·4) | 279, 8·7 (2·6) | 285, 8·9 (2·5) | 280, 8·7 (2·6)"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Motor, Composite Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The five composite scores (Cognitive, Language, Motor, Adaptive Behaviour, and Social-Emotional Scales) are standardised to have a mean of 100 and a SD of 15 in the reference population."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Motor, Composite Score | 232, 98·3 (13·2) | 274, 97·9 (13·4) | 283, 98·9 (13·5) | 275, 97·8 (13·4)"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Social Emotional, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Social Emotional, ScaledScore | 218, 9·5 (3·8) | 267, 9·1 (3·7) | 267, 9·5 (3·8) | 268, 9·1 (3·7)"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Social Emotional, Composite Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The five composite scores (Cognitive, Language, Motor, Adaptive Behaviour, and Social-Emotional Scales) are standardised to have a mean of 100 and a SD of 15 in the reference population."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Social Emotional,Composite Score | 218, 97·4 (19·0) | 267, 95·4 (18·3) | 267, 97·4 (19·2) | 268, 95·4 (18·3)"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Communication, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Communication ScaledScore | 233, 9·7 (2·9) | 291, 9·6 (2·9) | 288, 9·8 (2·9) | 292, 9·6 (2·9)"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Community Use, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Community Use ScaledScore | 233, 9·8 (2·8) | 291, 9·9 (2·7) | 288, 9·9 (2·8) | 292, 9·8 (2·7)"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Functional Pre-Academics, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Functional Pre-Academics Scaled Score | 233, 9·0 (3·0) | 291, 9·2 (2·9) | 288, 9·1 (3·0) | 292, 9·2 (2·9)"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Home Living, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Home Living ScaledScore | 233, 9·9 (2·8) | 291, 10·1 (2·7) | 288, 9·9 (2·9) | 292, 10·1 (2·7)"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Health and Safety, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Health and Safety ScaledScore | 233, 9·0 (2·8) | 291, 9·3 (2·7) | 288, 9·0 (2·9) | 292, 9·3 (2·7)"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Leisure, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Leisure Scaled Score | 233, 9·4 (3·0) | 291, 9·9 (2·8) | 288, 9·5 (3·1) | 292, 9·9 (2·8)"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Self-Care, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Self-Care Scaled Score | 233, 6·8 (2·6) | 291, 6·6 (2·5) | 288, 6·8 (2·6) | 292, 6·6 (2·5)"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Self-Direction, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Self-Direction ScaledScore | 233, 9·7 (3·2) | 291, 10·0 (3·2) | 288, 9·8 (3·2) | 292, 10·0 (3·2)"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Social, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Social Scaled Score | 233, 9·3 (2·9) | 291, 9·5 (2·8) | 288, 9·4 (2·9) | 292, 9·5 (2·8)"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Motor, Scaled Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Motor Scaled Score | 233, 9·8 (3·2) | 291, 10·0 (2·9) | 288, 9·9 (3·3) | 292, 10·0 (2·9)"
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Bayley-III Adaptive Behaviour, Composite Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The five composite scores (Cognitive, Language, Motor, Adaptive Behaviour, and Social-Emotional Scales) are standardised to have a mean of 100 and a SD of 15 in the reference population."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "Adaptive BehaviourComposite Score | 233, 93·1 (15·6) | 291, 94·3 (14·7) | 288, 93·4 (16·1) | 292, 94·3 (14·7)"
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "MacArthur-Bates Communicative Development Inventory: Words and Sentences, Percentile Score",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-7",
+            "quote": "Parents completed the Bayley-III Social-Emotional and Adaptive Behavior Questionnaires and the MacArthur-Bates Communicative Development Inventory: Words and Sentences (MacArthur-Bates)."
+          },
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III and the age-adjusted Vocabulary Production Score from the MacArthur-Bates."
+          },
+          {
+            "location": "tbl-3",
+            "quote": "MacArthur BatesPercentile Score | 195, 32·4 (27·9) | 247, 34·7 (28·7) | 240, 33·6 (28·0) | 247, 34·7 (28·7)"
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Diagnosis of cerebral palsy",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Diagnosis of cerebral palsy was another pre-specified secondary outcome"
+          },
+          {
+            "location": "tbl-5",
+            "quote": "Child has CerebralPalsy | 1 (<1%) | 4 (1%) | 1 (0%) | 4 (1%)"
+          }
+        ],
+        "id": "R24",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Hearing defect",
+        "timepoint": "two years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Overall a low number of children had a diagnosis of cerebral palsy, hearing or visual impairment or specific behavioural diagnoses such as autistic spectrum disorder (ASD) (table 5)."
+          },
+          {
+            "location": "tbl-5",
+            "quote": "Child has a hearingDefect"
+          }
+        ],
+        "id": "R25",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Hearing aid",
+        "timepoint": "two years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "Child has a hearingaid | 1 (8%) | 3 (25%) | 2 (15%) | 3 (23%)"
+          }
+        ],
+        "id": "R26",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Legal blindness (<6/60 in both eyes)",
+        "timepoint": "two years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "Child is legallyblind (<6/60 in botheyes) | 1 (2%) | 0 | 1 (2%) | 0"
+          }
+        ],
+        "id": "R27",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Autism Spectrum Disorder",
+        "timepoint": "two years of age",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Overall a low number of children had a diagnosis of cerebral palsy, hearing or visual impairment or specific behavioural diagnoses such as autistic spectrum disorder (ASD) (table 5)."
+          },
+          {
+            "location": "tbl-5",
+            "quote": "The child hasAutism SpectrumDisorder | 2 (1%) | 0 | 2 (1%) | 0"
+          }
+        ],
+        "id": "R28",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 56,
+    "quotesVerified": 56
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "The pre-specified outcome is WPPSI-III full scale IQ at 5 years corrected age, but none of the reported outcomes measure that same instrument or timepoint."
+      },
+      {
+        "id": "S1",
+        "verdict": "incorrect",
+        "reportedIds": [
+          "R1",
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15",
+          "R16",
+          "R17",
+          "R18",
+          "R19",
+          "R20",
+          "R21",
+          "R22",
+          "R23"
+        ],
+        "changed": true,
+        "difference": "different_metric",
+        "reason": "The pre-specified outcome is a Bayley neurodevelopmental scale at 2 years, and the paper reports multiple Bayley-III subscales/composites and related developmental measures at the same age, but these are not the same single outcome definition.",
+        "location": "tbl-3"
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome clearly measures frequency of postoperative apnea.",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S3",
+        "verdict": "correct",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome clearly measures characteristics of postoperative apnea.",
+        "location": "tbl-1"
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R24",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R25",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R26",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R27",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R28",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": [
+      "round 2: re-asked about 1 skipped outcome(s)"
+    ]
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "tbl-3",
+      "quote": "Bayley-III"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": "tbl-1",
+      "quote": "Any significant apnoea to 12hrs postop***"
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": "tbl-1",
+      "quote": "Any significant apnoea to 12hrs postop***"
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "incorrect",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S2",
+      "ours": "correct",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "correct",
+      "compare": "not_reported",
+      "scored": true
+    }
+  ]
+}

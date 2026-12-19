@@ -1,0 +1,14 @@
+trial 10: agree 2/3, quotes 71/71, new ours 8 vs COMPare 26, 37 s, problems: round 2: re-asked about 3 skipped outcome(s)
+   S2: ours correct, COMPare not_reported
+trial 22: agree 16/16, quotes 23/23, new ours 5 vs COMPare 0, 19 s, problems: round 2: re-asked about 12 skipped outcome(s)
+trial 24: agree 8/13, quotes 64/64, new ours 20 vs COMPare 2, 28 s
+   P1: ours incorrect, COMPare not_reported
+   P2: ours incorrect, COMPare not_reported
+   P3: ours not_reported, COMPare correct
+   S6: ours incorrect, COMPare correct
+   S7: ours incorrect, COMPare correct
+trial 37: agree 15/16, quotes 55/55, new ours 22 vs COMPare 1, 34 s, problems: round 2: re-asked about 7 skipped outcome(s)
+   S8: ours correct, COMPare not_reported
+
+TOTAL verdict agreement 41/48
+model calls 15, input tokens 51920, output tokens 17570

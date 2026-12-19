@@ -1,0 +1,17 @@
+trial 10: agree 2/3, quotes 14/14, new ours 6 vs COMPare 26, 77 s
+   P1: ours elsewhere, COMPare not_reported
+trial 22: agree 14/16, quotes 36/36, new ours 8 vs COMPare 0, 149 s, problems: no decision for S3; no decision for S5; no decision for S6; no decision for S7; no decision for S8; no decision for S9; no decision for S10; no decision for S11; no decision for S12; no decision for S13; no decision for S14
+   P1: ours elsewhere, COMPare correct
+   S1: ours elsewhere, COMPare correct
+trial 37: agree 7/16, quotes 32/32, new ours 25 vs COMPare 1, 173 s, problems: no decision for S2; no decision for S3; no decision for S4; no decision for S5; no decision for S8; no decision for S9; no decision for S10; no decision for S11; no decision for S12; no decision for S13; no decision for S14; no decision for S15
+   P1: ours elsewhere, COMPare correct
+   S1: ours elsewhere, COMPare correct
+   S2: ours not_reported, COMPare correct
+   S3: ours not_reported, COMPare correct
+   S4: ours not_reported, COMPare correct
+   S5: ours not_reported, COMPare correct
+   S6: ours elsewhere, COMPare correct
+   S7: ours elsewhere, COMPare correct
+   S15: ours not_reported, COMPare correct
+
+TOTAL verdict agreement 23/35

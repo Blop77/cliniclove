@@ -1,0 +1,532 @@
+{
+  "trial": {
+    "id": 70,
+    "pmcid": "PMC4655616",
+    "source": "registry"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 18,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Incidence of major depressive, dysthymic, and/or anxiety disorder",
+        "timepoint": "baseline to 24 months (24-month cumulative incidence; seven measurements)",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The primary outcome was the 24 month cumulative incidence (seven measurements) of major depressive dysthymic and/or anxiety disorders"
+          },
+          {
+            "location": "sec-8",
+            "quote": "The primary outcome measure of this study was the incidence of major depressive, dysthymic, and/or anxiety disorders"
+          },
+          {
+            "location": "sec-12",
+            "quote": "During the 24 month follow-up, 38 (29%) of the 131 participants in the stepped care group and 62 of the 134 participants (46%) in the usual care group developed a major depressive, dysthymic, and/or anxiety disorder."
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Time to onset of a depressive and/or anxiety disorder",
+        "timepoint": "up to 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-12",
+            "quote": "The Kaplan-Meier curve and the log rank test showed a significant difference in time to the onset of a depressive and/or anxiety disorder between the stepped care and usual care group"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Thirdly, we carried out a survival analysis based on a Kaplan-Meier curve, log rank test, and (adjusted) Cox proportional hazard regression analysis to compare differences between the stepped care and usual care groups in time to the onset of a depressive and/or anxiety disorder."
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Symptoms of depression (CES-D)",
+        "timepoint": "baseline, 3, 6, 9, 12, 18, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Secondary outcome measures were symptoms of depression and anxiety measured with the CES-D and HADS-A at baseline and at 3, 6, 9, 12, 18, and 24 months."
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Symptoms of depression (CES-D) | 21.2 (6.4) | 17.5 (9.3) | 16.4 (9.5) | 15.2 (9.7) | 15.1 (9.4) | 15.2 (9.4) | 15.7 (10.9)"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Symptoms of anxiety (HADS-A)",
+        "timepoint": "baseline, 3, 6, 9, 12, 18, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Secondary outcome measures were symptoms of depression and anxiety measured with the CES-D and HADS-A at baseline and at 3, 6, 9, 12, 18, and 24 months."
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Symptoms of anxiety (HADS-A) | 7.1 (4.1) | 5.8 (4.1) | 5.4 (4.0) | 5.0 (4.0) | 5.1 (4.4) | 5.9 (3.8) | 5.6 (4.6)"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Vision related quality of life (LVQOL-18)",
+        "timepoint": "baseline, 12, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "vision related quality of life was measured with the low vision quality of life questionnaire (LVQOL"
+          },
+          {
+            "location": "sec-8",
+            "quote": "at baseline and after 12 and 24 months."
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Vision related QoL (LVQOL-18) | 42.6 (13.2) | — | — | — | 41.2 (12.6) | — | 42.1 (14.2)"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Adaptation to vision loss (AVL-9)",
+        "timepoint": "baseline, 12, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "adaptation to vision loss was measured with the adaptation to vision loss (AVL) scale"
+          },
+          {
+            "location": "sec-8",
+            "quote": "at baseline and after 12 and 24 months."
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Adaptation to vision loss (AVL-9) | 14.1 (5.7) | — | — | — | 14.6 (5.9) | — | 14.5 (6.4)"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Health related quality of life (EQ-5D)",
+        "timepoint": "baseline, 12, and 24 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Health related quality of life was measured at baseline and after 12 and 24 months with the Euroqol-5 Dimensions (EQ-5D"
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Health related QoL (EQ-5D) | 0.7 (0.3) | — | — | — | 0.6 (0.3) | — | 0.7 (0.3)"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Compliance with treatment in step two and three of the programme",
+        "timepoint": "during the trial",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "For the process evaluation, firstly we measured compliance with treatment in step two and three of the programme"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Number of patients who rejected the intervention",
+        "timepoint": "during the trial",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "based on the number of patients who rejected the intervention"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Number and duration of appointments",
+        "timepoint": "during the trial",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "and the number and duration of appointments."
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Therapist adherence to the problem solving treatment protocol",
+        "timepoint": "during the trial",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Secondly, we reviewed therapist adherence to the problem solving treatment protocol based on audiotapes of a random selection of sessions (n=13)."
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Therapists’ experiences of adoption of the interventions",
+        "timepoint": "during the trial",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "thirdly, we determined adoption of the interventions based on therapists’ experiences"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Therapists’ satisfaction with the results of the intervention",
+        "timepoint": "during the trial",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "measured with two questions (“Are you satisfied with the results of the intervention?”"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Therapists’ view on whether the intervention suited patients’ needs",
+        "timepoint": "during the trial",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "“Do you think the intervention suited the needs of the patient?”"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Patients’ evaluation of the services",
+        "timepoint": "during the trial",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "and patients’ evaluation of the services, measured with the Dutch mental healthcare thermometer of satisfaction"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Use of healthcare/usual care costs (TicP)",
+        "timepoint": "6, 12, 18, and 24 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "We used the Trimbos/iMTA questionnaire for costs associated with psychiatric illness (TicP) to measure usual care at 6, 12, 18, and 24 months."
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 0,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Mental health services received in the 3 months before baseline (PNCQ)",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "At baseline we used the perceived need for care questionnaire (PNCQ) to determine mental health services received in three months before the start of the study."
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Decimal visual acuity",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Decimal visual acuity was retrieved from patient files at the low vision rehabilitation centres"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Number of comorbidities",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Patients were asked about comorbidity based on eight major condition groups"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      }
+    ],
+    "quotesChecked": 29,
+    "quotesVerified": 28
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "incorrect",
+        "reportedIds": [
+          "R1"
+        ],
+        "changed": true,
+        "reason": "Both assess cumulative incidence of DSM-IV depressive/anxiety disorder by 24 months, but the paper includes dysthymic disorder in the outcome definition and reports it as the primary outcome.",
+        "location": "fig-2"
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R3",
+          "R4"
+        ],
+        "changed": false,
+        "reason": "CES-D depression symptoms and HADS-A anxiety symptoms are measures of subthreshold depression/anxiety symptoms at the reported follow-up timepoints.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R5"
+        ],
+        "changed": false,
+        "reason": "LVQOL-18 is a vision-related quality of life measure at the same follow-up timepoints.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S3",
+        "verdict": "correct",
+        "reportedIds": [
+          "R7"
+        ],
+        "changed": false,
+        "reason": "EQ-5D is a health-related quality of life measure at the same follow-up timepoints.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S4",
+        "verdict": "correct",
+        "reportedIds": [
+          "R6"
+        ],
+        "changed": false,
+        "reason": "AVL-9 measures adaptation to vision loss at the same follow-up timepoints.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S5",
+        "verdict": "correct",
+        "reportedIds": [
+          "R8",
+          "R9",
+          "R10",
+          "R11",
+          "R12",
+          "R13",
+          "R14",
+          "R15"
+        ],
+        "changed": false,
+        "reason": "These are process-evaluation outcomes reported under the same general process evaluation domain.",
+        "location": "tbl-5"
+      },
+      {
+        "id": "S6",
+        "verdict": "correct",
+        "reportedIds": [
+          "R16"
+        ],
+        "changed": false,
+        "reason": "TicP healthcare/usual care costs correspond to cost measurement and valuation.",
+        "location": "tbl-3"
+      },
+      {
+        "id": "S7",
+        "verdict": "not_reported",
+        "reportedIds": [
+          "R17",
+          "R18",
+          "R19"
+        ],
+        "changed": false,
+        "reason": "Baseline mental health service use, decimal visual acuity, and number of comorbidities are socio-demographic/disease variables reported at baseline."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R2",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": []
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "fig-2",
+      "quote": "Kaplan-Meier survival curve for mean survival duration (not developing major depressive and/or anxiety disorder)"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "tbl-4",
+      "quote": "Symptoms of depression (CES-D)"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": "tbl-4",
+      "quote": "Vision related QoL (LVQOL-18)"
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": "tbl-4",
+      "quote": "Health related QoL (EQ-5D)"
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": "tbl-4",
+      "quote": "Adaptation to vision loss (AVL-9)"
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": "tbl-5",
+      "quote": "Patient evaluation of services in stepped care for depression and anxiety in visually impaired older adults."
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": "tbl-3",
+      "quote": "Healthcare use over 24 months"
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": null,
+      "quote": ""
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "incorrect",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S2",
+      "ours": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S3",
+      "ours": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S4",
+      "ours": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S5",
+      "ours": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S6",
+      "ours": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S7",
+      "ours": "not_reported",
+      "compare": "insufficient",
+      "scored": false
+    }
+  ]
+}

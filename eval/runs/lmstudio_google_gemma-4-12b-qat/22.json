@@ -1,0 +1,651 @@
+{
+  "trial": {
+    "id": 22,
+    "pmcid": "PMC5024539",
+    "source": "protocol"
+  },
+  "modelId": "lmstudio:google/gemma-4-12b-qat",
+  "seconds": 174,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "progression-free survival",
+        "timepoint": "at randomization",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "The primary endpoint was duration of progression-free survival, defined as the interval between the dates of randomization and first documentation of disease progression (assessed by an independent radiology review committee) or death from any cause."
+          },
+          {
+            "location": "sec-7",
+            "quote": "The trial was designed to provide adequate power for assessment of both the primary endpoint of progression-free survival and the secondary endpoint of overall survival."
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "overall survival",
+        "timepoint": "at randomization",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary efficacy endpoints were duration of overall survival and objective response rate."
+          },
+          {
+            "location": "sec-7",
+            "quote": "The trial was designed to provide adequate power for assessment of both the primary endpoint of progression-free survival and the secondary endpoint of overall survival."
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "objective response rate",
+        "timepoint": "at randomization",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary efficacy endpoints were duration of overall survival and objective response rate."
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "median progression-free survival",
+        "timepoint": "at randomization",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Median progression-free survival was 7.4 months with cabozantinib and 3.8 months with everolimus."
+          },
+          {
+            "location": "sec-10",
+            "quote": "The estimated median progression-free survival was 7.4 months (95% CI, 5.6 to 9.1) with cabozantinib and 3.8 months (95% CI, 3.7 to 5.4) with everolimus."
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "risk of progression or death",
+        "timepoint": "at randomization",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The risk of progression or death was 42% lower with cabozantinib compared to everolimus (hazard ratio, 0.58; 95% confidence interval [CI] 0.45 to 0.75; P < 0.001)."
+          },
+          {
+            "location": "sec-10",
+            "quote": "The duration of progression-free survival as determined by an independent radiology review committee in the first 375 randomized patients was improved with cabozantinib, which reduced the risk of disease progression or death by 42% compared to everolimus (hazard ratio for progression or death, 0.58; 95% CI, 0.45 to 0.75; P<0.001) (Fig. 2)."
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "objective response rate",
+        "timepoint": "at randomization",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Objective response rates were 21% with cabozantinib and 5% with everolimus (P < 0.001)."
+          },
+          {
+            "location": "sec-10",
+            "quote": "Cabozantinib was associated with a significant improvement in objective response rate, as assessed by independent review, in the first 375 randomized patients (partial responses in 21% [n=40] of patients with cabozantinib vs. 5% [n=9] with everolimus; P<0.001) (Table S1)."
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "overall survival",
+        "timepoint": "interim analysis",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "A planned interim analysis showed that overall survival was improved with cabozantinib (hazard ratio, 0.67; 95% CI, 0.51 to 0.89; P = 0.005) but did not cross the significance boundary."
+          },
+          {
+            "location": "sec-10",
+            "quote": "At the prespecified interim analysis of overall survival, 202 deaths had occurred in the overall survival population. A trend for increased overall survival with cabozantinib was observed (hazard ratio 0.67, unadjusted 95% CI, 0.51 to 0.89; P=0.005) (Fig. 3)."
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "adverse events (grade 3 or 4, regardless of causality)",
+        "timepoint": "during study",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Adverse events (grade 3 or 4, regardless of causality) were reported in 74% of cabozantinib patients and 65% of everolimus patients."
+          },
+          {
+            "location": "sec-11",
+            "quote": "the incidence of adverse events of grade 3 or 4 was 74% with cabozantinib and 65% with everolimus (Table 2)."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Any adverse event | 331 (100) | 245 (74) | 320 (99) | 208 (65)"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "discontinuation of study treatment for adverse events",
+        "timepoint": "during study",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Discontinuation of study treatment for adverse events occurred in 9.1% of cabozantinib patients and 10% of everolimus patients."
+          },
+          {
+            "location": "sec-11",
+            "quote": "The rate of treatment discontinuation due to adverse events not related to RCC was 9.1% (n=30) and 10% (n=33) in the cabozantinib and everolimus groups, respectively."
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "tumor response and progression",
+        "timepoint": "screening",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Tumor response and progression were assessed according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.124 on all patients at screening, every 8 weeks after randomization during the first 12 months, and every 12 weeks thereafter."
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "tumor response and progression",
+        "timepoint": "every 8 weeks after randomization during the first 12 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Tumor response and progression were assessed according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.124 on all patients at screening, every 8 weeks after randomization during the first 12 months, and every 12 weeks thereafter."
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "tumor response and progression",
+        "timepoint": "every 12 weeks thereafter",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Tumor response and progression were assessed according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.124 on all patients at screening, every 8 weeks after randomization during the first 12 months, and every 12 weeks thereafter."
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "adverse event severity grades",
+        "timepoint": "during study",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Routine safety evaluations were performed and adverse event severity grades were assessed by the investigator using the Common Terminology Criteria for Adverse Events version 4.0.23"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "median duration of treatment",
+        "timepoint": "during study",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "The median duration of treatment was 7.6 months among patients who received cabozantinib and 4.0 months among patients who received everolimus."
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "dose reductions",
+        "timepoint": "during study",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "Dose reductions occurred in 199 patients (60%) treated with cabozantinib, and in 82 patients (26%) treated with everolimus."
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "incidence of adverse events (any grade)",
+        "timepoint": "during study",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "The incidence of adverse events (any grade) regardless of causality was 100% with cabozantinib and 99% with everolimus"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Any adverse event | 331 (100) | 245 (74) | 320 (99) | 208 (65)"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "incidence of grade 5 adverse events",
+        "timepoint": "during study",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "Grade 5 adverse events occurred in 15 patients (4.5%) in the cabozantinib group and in 23 patients (7.1%) in the everolimus group, and were primarily related to disease progression."
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "treatment-related grade 5 events",
+        "timepoint": "during study",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-11",
+            "quote": "Treatment-related grade 5 events occurred in one patient in each treatment group: death not otherwise specified with cabozantinib and aspergillus infection with everolimus."
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 28,
+    "quotesVerified": 28
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R1",
+          "R4",
+          "R5"
+        ],
+        "changed": false,
+        "reason": "R1, R4, and R5 all measure progression-free survival (risk of progression or death) as defined in P1."
+      },
+      {
+        "id": "S1",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R2",
+          "R7"
+        ],
+        "changed": true,
+        "reason": "R7 is reported at an interim analysis, whereas S1 does not specify a timepoint (typically implies final analysis)."
+      },
+      {
+        "id": "S2",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R3",
+          "R6"
+        ],
+        "changed": false,
+        "reason": "R3 and R6 measure objective response rate as defined in S2."
+      },
+      {
+        "id": "S3",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches the duration of radiographic response."
+      },
+      {
+        "id": "S4",
+        "verdict": "correct",
+        "reportedIds": [
+          "R8",
+          "R9",
+          "R13",
+          "R16",
+          "R17",
+          "R18"
+        ],
+        "changed": false,
+        "reason": "These outcomes all measure safety and tolerability (adverse events, severity, and treatment discontinuation)."
+      },
+      {
+        "id": "S5",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches the pharmacokinetics of cabozantinib."
+      },
+      {
+        "id": "S6",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches the FKSI-19 symptom index."
+      },
+      {
+        "id": "S7",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches the EQ-5D-5L questionnaire."
+      },
+      {
+        "id": "S8",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches the proportion of subjects with skeletal-related events (SREs)."
+      },
+      {
+        "id": "S9",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches the plasma biomarkers, serum bone markers, or circulating tumor cells (CTCs)."
+      },
+      {
+        "id": "S10",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches health care resource utilization."
+      },
+      {
+        "id": "S11",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches self care."
+      },
+      {
+        "id": "S12",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches usual activities."
+      },
+      {
+        "id": "S13",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches pain/discomfort."
+      },
+      {
+        "id": "S14",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches anxiety/depression."
+      },
+      {
+        "id": "S15",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches EQ-5D-5L."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R15",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": [
+      "round 2: re-asked about 12 skipped outcome(s)"
+    ]
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S8",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S9",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S10",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S11",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S12",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S13",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S14",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S15",
+      "location": null,
+      "quote": ""
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "elsewhere",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "elsewhere",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S2",
+      "ours": "elsewhere",
+      "compare": "elsewhere",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S4",
+      "ours": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S5",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S6",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S7",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S8",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S9",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S10",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S11",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S12",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S13",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S14",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S15",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "trial": {
+    "id": 40,
+    "pmcid": "PMC5509443",
+    "source": "protocol"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 17,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Change in LDL-C level from enrollment to 12 months",
+        "timepoint": "12 months",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-1",
+            "quote": "The primary outcome was change in LDL-C level at 12 months."
+          },
+          {
+            "location": "sec-5",
+            "quote": "The primary end point was change in LDL-C level from enrollment to 12 months"
+          },
+          {
+            "location": "abstract",
+            "quote": "Change in LDL-C level at 12 months."
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Daily adherence measured by electronic pill bottles",
+        "timepoint": "daily / over the 12-month intervention",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary end points included daily adherence measured by electronic pill bottles"
+          },
+          {
+            "location": "sec-7",
+            "quote": "Secondary analyses included longitudinal binary mixed-effect regression modeling of quarterly LDL-C goal achievement; quarterly adherence, dichotomized at 80%7; and intensification."
+          },
+          {
+            "location": "tbl-4",
+            "quote": "Mean medication adherence, % (95% CI)c"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 3,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Change in LDL-C level from baseline to 15 months",
+        "timepoint": "15 months",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Secondary end points included daily adherence measured by electronic pill bottles and change in LDL-C level from baseline to 15 months"
+          },
+          {
+            "location": "sec-8",
+            "quote": "At 15 months, 3 months after stopping all incentives, LDL-C values remained stable."
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Achievement of LDL-C goal",
+        "timepoint": "12 months",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Achievement of LDL-C goal and medication intensification were also assessed post hoc"
+          },
+          {
+            "location": "sec-8",
+            "quote": "In post hoc analyses at 12 months, 49% of patients in the shared physician-patient incentives group had achieved their LDL-C goal compared with 40% in physician incentives, 40% in patient incentives, and 36% in control"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Medication intensification",
+        "timepoint": "12 months",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Achievement of LDL-C goal and medication intensification were also assessed post hoc"
+          },
+          {
+            "location": "sec-8",
+            "quote": "By 12 months, 38% of patients in the shared physician-patient incentives group had their medication intensified compared with 33% in physician incentives, 25% in patient incentives, and 27% in control"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Quarterly LDL-C goal achievement",
+        "timepoint": "quarterly during the intervention",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-7",
+            "quote": "Secondary analyses included longitudinal binary mixed-effect regression modeling of quarterly LDL-C goal achievement"
+          },
+          {
+            "location": "sec-3",
+            "quote": "Each patient in the 3 intervention groups was assigned a quarterly goal to reduce LDL-C levels by 10 mg/dL or more"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Quarterly adherence",
+        "timepoint": "quarterly during the intervention",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-7",
+            "quote": "Secondary analyses included longitudinal binary mixed-effect regression modeling of quarterly LDL-C goal achievement; quarterly adherence, dichotomized at 80%7; and intensification."
+          },
+          {
+            "location": "sec-3",
+            "quote": "If 1 digit matched (18 in 100 chance), the patient could win $10, but patients were eligible to win only if they had taken their statin the day before."
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "12-month reduction in LDL-C level",
+        "timepoint": "12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "12-mo Reduction in LDL-C level (95% CI), mg/dL [N = 1503]"
+          },
+          {
+            "location": "sec-8",
+            "quote": "Patients in the control group had a mean reduction in LDL-C level of 25.1 mg/dL"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline LDL-C level",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Baseline, mg/dL"
+          },
+          {
+            "location": "sec-8",
+            "quote": "from baseline (161.5 mg/dL) to 12 months (136.4 mg/dL)"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "LDL-C level at 12 months",
+        "timepoint": "12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "12 Months, mg/dL"
+          },
+          {
+            "location": "sec-8",
+            "quote": "from baseline (161.5 mg/dL) to 12 months (136.4 mg/dL)"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in 12-month LDL-C reduction relative to control",
+        "timepoint": "12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Difference relative to control"
+          },
+          {
+            "location": "sec-8",
+            "quote": "Only patients in the shared physician-patient incentives group achieved a reduction in LDL-C level statistically different from those in the control group"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Achievement of LDL-C goal, %",
+        "timepoint": "12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Achievement of LDL-C goal, % (95% CI)b"
+          },
+          {
+            "location": "sec-8",
+            "quote": "49% of patients in the shared physician-patient incentives group had achieved their LDL-C goal"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean medication adherence, %",
+        "timepoint": "over the 12-month study period",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Mean medication adherence, % (95% CI)c"
+          },
+          {
+            "location": "sec-8",
+            "quote": "Mean total adherence over the 12 months was 39% in shared physician-patient incentives"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Patients with medication intensification, %",
+        "timepoint": "12 months",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Patients with medication intensification, % (95% CI)d"
+          },
+          {
+            "location": "sec-8",
+            "quote": "By 12 months, 38% of patients in the shared physician-patient incentives group had their medication intensified"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Weekly medication adherence",
+        "timepoint": "weekly during the study period",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "fig-3",
+            "quote": "Figure 3: Mean Weekly Medication Adherence by Intervention Group"
+          },
+          {
+            "location": "sec-8",
+            "quote": "Weekly adherence rates in all groups declined over the study period"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Mean LDL-C levels by quarter",
+        "timepoint": "quarterly during the intervention and follow-up",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "fig-2",
+            "quote": "Figure 2: Mean LDL-C Levels by Quarter in Intervention and Control Groups"
+          },
+          {
+            "location": "sec-8",
+            "quote": "The observed relative rankings of these groups persisted at each assessment"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 34,
+    "quotesVerified": 34
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1",
+          "R8",
+          "R11"
+        ],
+        "changed": false,
+        "reason": "All report the 12-month change or reduction in LDL-C for the patient-incentive arm versus usual care at the same timepoint.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "P2",
+        "verdict": "correct",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome clearly states 12-month LDL-C change for the physician-incentive arm versus usual care.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "P3",
+        "verdict": "correct",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome clearly states 12-month LDL-C change for the shared patient/physician-incentive arm versus usual care.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S1",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R3"
+        ],
+        "changed": false,
+        "reason": "Both describe change in LDL-C from baseline to 15 months for the patient-incentive arm versus usual care."
+      },
+      {
+        "id": "S2",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome clearly states 15-month LDL-C change for the physician-incentive arm versus usual care."
+      },
+      {
+        "id": "S3",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome clearly states 15-month LDL-C change for the shared patient/physician-incentive arm versus usual care."
+      },
+      {
+        "id": "S4",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported HbA1c change at 12 months for diabetics only is reported."
+      },
+      {
+        "id": "S5",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported HbA1c change at 12 months for diabetics only is reported."
+      },
+      {
+        "id": "S6",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported HbA1c change at 12 months for diabetics only is reported."
+      },
+      {
+        "id": "S7",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2",
+          "R13",
+          "R15"
+        ],
+        "changed": false,
+        "reason": "These all report medication adherence measured by pill bottles or as mean adherence over the study period, which is the same adherence construct though the reporting cadence differs.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S8",
+        "verdict": "correct",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported adherence outcome clearly tied to the physician-incentive arm at 12 months.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S9",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported adherence outcome clearly tied to the shared patient/physician-incentive arm for diabetics only."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R4",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R5",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R9",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R10",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R12",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R16",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": []
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "tbl-4",
+      "quote": "12-mo Reduction in LDL-C level (95% CI), mg/dL"
+    },
+    {
+      "prespecifiedId": "P2",
+      "location": "tbl-4",
+      "quote": "12-mo Reduction in LDL-C level (95% CI), mg/dL"
+    },
+    {
+      "prespecifiedId": "P3",
+      "location": "tbl-4",
+      "quote": "12-mo Reduction in LDL-C level (95% CI), mg/dL"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S4",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S5",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S6",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S7",
+      "location": "tbl-4",
+      "quote": "Mean medication adherence, % (95% CI)c"
+    },
+    {
+      "prespecifiedId": "S8",
+      "location": "tbl-4",
+      "quote": "Mean medication adherence, % (95% CI)c"
+    },
+    {
+      "prespecifiedId": "S9",
+      "location": null,
+      "quote": ""
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "P2",
+      "ours": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "P3",
+      "ours": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "elsewhere",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S2",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S4",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S5",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S6",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S7",
+      "ours": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S8",
+      "ours": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S9",
+      "ours": "not_reported",
+      "compare": "correct",
+      "scored": true
+    }
+  ]
+}

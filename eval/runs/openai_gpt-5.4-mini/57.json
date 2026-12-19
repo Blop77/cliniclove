@@ -1,0 +1,1139 @@
+{
+  "trial": {
+    "id": 57,
+    "pmcid": "PMC4655321",
+    "source": "unknown"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 30,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Average home systolic blood pressure across both visits for each treatment cycle",
+        "timepoint": "throughout each 12-week treatment cycle (mid-cycle 6 weeks and end-of-cycle 12 weeks)",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "The primary analysis used an average of home systolic blood pressure recorded throughout the treatment cycle."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Table 2: Home systolic blood pressure averaged across both visits for each cycle"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in home systolic blood pressure between spironolactone and placebo",
+        "timepoint": "throughout each treatment cycle",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "(1) the difference in the home systolic blood pressure between spironolactone and placebo"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Spironolactone vs placebo | 8·70 (−9·72 to −7·69) | p<0·0001"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in home systolic blood pressure between spironolactone and the average of bisoprolol and doxazosin",
+        "timepoint": "throughout each treatment cycle",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "(2) the difference in home systolic blood pressure between spironolactone and the average of the other two active drugs"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Spironolactone vs mean bisoprolol and doxazosin | −4·26 (−5·13 to −3·38) | p<0·0001"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in home systolic blood pressure between spironolactone and doxazosin",
+        "timepoint": "throughout each treatment cycle",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "(3) the difference in home systolic blood pressure between spironolactone and each of the other two active drugs."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Spironolactone vs doxazosin | −4·03 (−5·04 to −3·02) | p<0·0001"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in home systolic blood pressure between spironolactone and bisoprolol",
+        "timepoint": "throughout each treatment cycle",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "(3) the difference in home systolic blood pressure between spironolactone and each of the other two active drugs."
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Spironolactone vs bisoprolol | −4·48 (−5·50 to −3·46) | p<0·0001"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Clinic blood pressure responses to randomized treatments",
+        "timepoint": "during treatment cycles",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "The secondary objectives included evaluation of; (1) clinic blood pressure responses to randomised treatments;"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The results for seated clinic systolic blood pressure largely mirror those seen with home systolic blood pressure"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Seated clinic systolic blood pressure",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-3",
+            "quote": "seated clinic systolic blood pressure 140 mm Hg or greater"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The results for seated clinic systolic blood pressure largely mirror those seen with home systolic blood pressure"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Home systolic blood pressure control rate <135 mm Hg",
+        "timepoint": "during treatment cycles",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "(2) blood pressure control rates—ie, home systolic blood pressure less than 135 mm Hg;"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Overall 219 (68·9% [95% CI 63·6–73·8]) of 314 patients achieved target home systolic blood pressure of less than 135 mm Hg."
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Plasma renin concentration",
+        "timepoint": "baseline (following run-in on background A+C+D and placebo)",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Plasma renin was measured at baseline"
+          },
+          {
+            "location": "sec-6",
+            "quote": "whether plasma renin concentrations and other baseline characteristics could help personalise treatment by predicting the best drug treatment"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Relationship between plasma renin and reduction of home systolic blood pressure with each drug",
+        "timepoint": "baseline renin vs treatment response",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "we examined the relationship between plasma renin and the reduction of home systolic blood pressure with each drug, adjusted for the placebo response."
+          },
+          {
+            "location": "fig-3",
+            "quote": "Regression (90% CI) of placebo corrected change in home systolic blood pressure versus renin for spironolactone"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Best treatment for each patient",
+        "timepoint": "during the trial",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "We also identified the best treatment for each patient—ie, the one on which they achieved the lowest blood pressure"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Analysis of each patient's best drug clearly showed that"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Likelihood that each drug would provide the best response as a function of baseline renin",
+        "timepoint": "baseline renin vs treatment response",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "and estimated for each drug the relationship between baseline renin and the likelihood that it would provide the best response."
+          },
+          {
+            "location": "sec-9",
+            "quote": "the likelihood of being superior, and the magnitude of this superiority, was several-fold higher for spironolactone"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Adverse event rates during each treatment cycle",
+        "timepoint": "each treatment cycle",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "(4) adverse event rates during each treatment cycle."
+          },
+          {
+            "location": "tbl-5",
+            "quote": "Table 5: Adverse events and withdrawals"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serious adverse events",
+        "timepoint": "during each treatment cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "Serious adverse events | 7 (2%) | 5 (2%) | 8 (3%) | 5 (2%) | 0·82"
+          },
+          {
+            "location": "sec-9",
+            "quote": "All active treatments were well tolerated with similar low rates of adverse events and withdrawals due to adverse events"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Any adverse event",
+        "timepoint": "during each treatment cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "Any adverse event | 58 (19%) | 67 (23%) | 68 (23%) | 42 (15%) | 0·036"
+          },
+          {
+            "location": "sec-9",
+            "quote": "All active treatments were well tolerated with similar low rates of adverse events"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Withdrawals for adverse events",
+        "timepoint": "during each treatment cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-5",
+            "quote": "Withdrawals for adverse events | 4 (1%) | 9 (3%) | 4 (1%) | 3 (1%) | 0·28"
+          },
+          {
+            "location": "sec-9",
+            "quote": "and withdrawals due to adverse events"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Home systolic blood pressure at final visit of each cycle",
+        "timepoint": "end of each 12-week cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Table 3: Home systolic blood pressure at final visit of each cycle"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The differences in favour of spironolactone were greater when restricted to home systolic blood pressure values measured on the higher doses at the end of each treatment cycle"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in home systolic blood pressure at final visit between spironolactone and placebo",
+        "timepoint": "end of each 12-week cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Spironolactone vs placebo | −10·2 (−11·7 to −8·74) | p<0·0001"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The differences in favour of spironolactone were greater when restricted to home systolic blood pressure values measured on the higher doses at the end of each treatment cycle"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in home systolic blood pressure at final visit between spironolactone and the average of bisoprolol and doxazosin",
+        "timepoint": "end of each 12-week cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Spironolactone vs mean bisoprolol and doxazosin | −5·64 (−6·91 to −4·36) | p<0·0001"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The differences in favour of spironolactone were greater when restricted to home systolic blood pressure values measured on the higher doses at the end of each treatment cycle"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in home systolic blood pressure at final visit between spironolactone and doxazosin",
+        "timepoint": "end of each 12-week cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Spironactone vs doxazosin | −5·30 (−6·77 to −3·83) | p<0·0001"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The differences in favour of spironolactone were greater when restricted to home systolic blood pressure values measured on the higher doses at the end of each treatment cycle"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Difference in home systolic blood pressure at final visit between spironolactone and bisoprolol",
+        "timepoint": "end of each 12-week cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Spironolactone vs bisoprolol | −5·98 (−7·45 to −4·51) | p<0·0001"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The differences in favour of spironolactone were greater when restricted to home systolic blood pressure values measured on the higher doses at the end of each treatment cycle"
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Dose response in home systolic blood pressure (higher vs lower dose) for spironolactone",
+        "timepoint": "6 weeks vs 12 weeks within each cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Spironolactone | −3·86 (−5·28 to −2·45) | <0·0001"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Spironolactone showed the largest difference between high and low doses"
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Dose response in home systolic blood pressure (higher vs lower dose) for doxazosin",
+        "timepoint": "6 weeks vs 12 weeks within each cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Doxazosin | −0·88 (−2·32 to 0·56) | 0·23"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Spironolactone showed the largest difference between high and low doses"
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Dose response in home systolic blood pressure (higher vs lower dose) for bisoprolol",
+        "timepoint": "6 weeks vs 12 weeks within each cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Bisoprolol | −1·49 (−2·94 to −0·04) | 0·04"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Spironolactone showed the largest difference between high and low doses"
+          }
+        ],
+        "id": "R24",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Dose response in home systolic blood pressure (higher vs lower dose) for placebo",
+        "timepoint": "6 weeks vs 12 weeks within each cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Placebo | −0·68 (−2·10 to 0·75) | 0·35"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Spironolactone showed the largest difference between high and low doses"
+          }
+        ],
+        "id": "R25",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serum sodium",
+        "timepoint": "end of treatment cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "Serum sodium was reduced with spironolactone"
+          },
+          {
+            "location": "fig-4",
+            "quote": "Values on the x axis are the measurement at the end of each 12-week cycle"
+          }
+        ],
+        "id": "R26",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serum potassium",
+        "timepoint": "end of treatment cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "whereas some increase in potassium levels was observed with both bisoprolol and spironolactone"
+          },
+          {
+            "location": "fig-4",
+            "quote": "Distribution of potassium (A)"
+          }
+        ],
+        "id": "R27",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serum creatinine",
+        "timepoint": "end of treatment cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "Serum creatinine levels increased"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Serum creatinine levels increased and estimated glomerular filtration rate (eGFR) decreased"
+          }
+        ],
+        "id": "R28",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Estimated glomerular filtration rate (eGFR)",
+        "timepoint": "end of treatment cycle",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "estimated glomerular filtration rate (eGFR) decreased"
+          },
+          {
+            "location": "fig-4",
+            "quote": "Distribution of potassium (A), sodium (B), and estimated glomerular filtration rate (eGFR; C)"
+          }
+        ],
+        "id": "R29",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Potassium >6.0 mmol/L on one occasion among patients exposed to spironolactone",
+        "timepoint": "during spironolactone exposure",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "In six of the 285 patients who received spironolactone, serum potassium exceeded 6·0 mmol/L on one occasion."
+          },
+          {
+            "location": "sec-9",
+            "quote": "Only six (2%) of 285 patients exposed to spironolactone developed a serum potassium on a single occasion greater than 6·0 mmol/L"
+          }
+        ],
+        "id": "R30",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline age",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Age (years) | 61·4 (9·6)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R31",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline sex",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Sex"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R32",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline weight",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Weight (kg) | 93·5 (18·1)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R33",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline smoking status",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Smoker | 26 (7·8%)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R34",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline home systolic blood pressure",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Home | Systolic blood pressure (mm Hg) | 147·6 (13·2)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R35",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline home diastolic blood pressure",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Home | Diastolic blood pressure (mm Hg) | 84·2 (10·9)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R36",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline home heart rate",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Home | Heart rate (beats per min) | 73·3 (9·9)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R37",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline clinic systolic blood pressure",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Clinic | Systolic blood pressure (mm Hg) | 157·0 (14·3)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R38",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline clinic diastolic blood pressure",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Clinic | Diastolic blood pressure (mm Hg) | 90·0 (1·5)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R39",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline clinic heart rate",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Clinic | Heart rate (beats per min) | 77·2 (12·2)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R40",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline 24 h urine sodium",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "24 h urine (mmol/24 h) | Sodium | 137·1 (71·8)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R41",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline 24 h urine potassium",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "24 h urine (mmol/24 h) | Potassium | 70·5 (29·5)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R42",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline blood sodium",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Blood electrolytes (mmol/L) | Sodium | 139·6 (3·0)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R43",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline blood potassium",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Blood electrolytes (mmol/L) | Potassium | 4·1 (0·5)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R44",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline eGFR",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "eGFR (mL/min) | 91·1 (26·8)"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Table 1 shows the baseline of characteristics of the randomised patients."
+          }
+        ],
+        "id": "R45",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Baseline diabetes status",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-1",
+            "quote": "Diabetic | 46 (14%)"
+          },
+          {
+            "location": "sec-3",
+            "quote": "or ≥135 mm Hg for patients with diabetes"
+          }
+        ],
+        "id": "R46",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      }
+    ],
+    "quotesChecked": 92,
+    "quotesVerified": 86
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "incorrect",
+        "reportedIds": [
+          "R2",
+          "R18"
+        ],
+        "changed": true,
+        "reason": "Both report spironolactone vs placebo effects on home systolic BP, but the paper presents results across the treatment cycle/final visit rather than the specified 12-week average at max tolerated dose only.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "P2",
+        "verdict": "correct",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome gives doxazosin vs placebo home systolic BP difference at the specified 12-week average timepoint.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "P3",
+        "verdict": "correct",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome gives bisoprolol vs placebo home systolic BP difference at the specified 12-week average timepoint.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R10",
+          "R12",
+          "R11"
+        ],
+        "changed": false,
+        "reason": "These outcomes address the relation of baseline plasma renin to which drug gives the best home BP response, matching the prespecified comparison between renin-predicted best drug and observed best drug.",
+        "location": "fig-3"
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R1",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R3",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R4",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R5",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R6",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R7",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R8",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R13",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R15",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R16",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R17",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R19",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R20",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R21",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R22",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R23",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R24",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R25",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R26",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R27",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R28",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R29",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R30",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R31",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R32",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R33",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R34",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R35",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R36",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R37",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R38",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R39",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R40",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R41",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R42",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R43",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R44",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R45",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": []
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "tbl-2",
+      "quote": "Spironolactone vs placebo"
+    },
+    {
+      "prespecifiedId": "P2",
+      "location": "tbl-2",
+      "quote": "Doxazosin"
+    },
+    {
+      "prespecifiedId": "P3",
+      "location": "tbl-2",
+      "quote": "Bisoprolol"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "fig-3",
+      "quote": "Blood pressure response versus renin"
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "incorrect",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "P2",
+      "ours": "correct",
+      "compare": null,
+      "scored": false
+    },
+    {
+      "id": "P3",
+      "ours": "correct",
+      "compare": null,
+      "scored": false
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "compare": "not_reported",
+      "scored": true
+    }
+  ]
+}

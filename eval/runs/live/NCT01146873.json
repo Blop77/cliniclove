@@ -1,0 +1,1043 @@
+{
+  "trial": {
+    "title": "Treatment Options for Protease Inhibitor-exposed Children",
+    "nctId": "NCT01146873",
+    "sourceUrl": "https://clinicaltrials.gov/study/NCT01146873",
+    "warnings": [
+      "The record was last updated on 2017-03-13, after the study start (2010-07). This is the current version: outcomes may differ from those registered before the trial began."
+    ]
+  },
+  "source": "ClinicalTrials.gov NCT01146873 (current record)",
+  "paper": {
+    "pmcid": "PMC4655876",
+    "title": "Efavirenz-Based Antiretroviral Therapy Among Nevirapine-Exposed HIV-Infected Children in South Africa: A Randomized Clinical Trial"
+  },
+  "prespecified": [
+    {
+      "id": "P1",
+      "kind": "primary",
+      "text": "Probability of viral rebound defined as \u001e1 HIV RNA measurements >50 copies/ml using survival analysis by 48 weeks post-randomization. [time frame: 48 weeks]"
+    },
+    {
+      "id": "P2",
+      "kind": "primary",
+      "text": "Probability of viral failure defined as \u001e2 HIV RNA measurements >1000 copies/ml using survival analysis by 48 weeks post-randomization. [time frame: 48 weeks]"
+    },
+    {
+      "id": "S1",
+      "kind": "secondary",
+      "text": "CD4 Cell Percentage at 48 Weeks After Randomization. [time frame: 48 weeks]"
+    },
+    {
+      "id": "S2",
+      "kind": "secondary",
+      "text": "Percentage of participants with elevated total cholesterol, elevated LDL, abnormal HDL, or abnormal triglycerides at 40 weeks after randomization. [time frame: 40 weeks]"
+    },
+    {
+      "id": "S3",
+      "kind": "secondary",
+      "text": "Highest grade ALT after randomization, graded by the Division of AIDS (2004) Toxicity Tables (0 none, 1 mild, 2 moderate, 3 severe, 4 potentially life-threatening), through 48 weeks post randomization. [time frame: through 48 weeks post randomization]"
+    }
+  ],
+  "reported": {
+    "outcomes": [
+      {
+        "measure": "viral rebound (one or more HIV-1 RNA measurements >50 copies/ml)",
+        "timepoint": "by 48 weeks after randomization",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "viral rebound, defined as one or more HIV-1 RNA measurements >50 copies/ml"
+          },
+          {
+            "location": "sec-9",
+            "quote": "The Kaplan-Meier probability of viral rebound >50 copies/ml by 48 weeks was 0.176 (n=26)"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Viral rebound (one or more HIV-1 RNA measurement >50 copies/ml)"
+          },
+          {
+            "location": "abstract",
+            "quote": "The Kaplan-Meier probability of viral rebound by 48 weeks was 0.176 (n=26) in the efavirenz group and 0.284 (n=42)"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 4,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "viral failure (confirmed HIV-1 RNA measurements >1000 copies/ml)",
+        "timepoint": "by 48 weeks after randomization",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "viral failure, defined as confirmed (i.e., two or more) HIV-1 RNA measurements >1000 copies/ml by 48 weeks after randomization"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Probabilities of viral failure (i.e., confirmed HIV RNA > 1000 copies/ml) were 0.027 (n=4)"
+          },
+          {
+            "location": "tbl-2",
+            "quote": "Viral failure (two or more HIV-1 RNA measurements >1000 copies/ml)"
+          },
+          {
+            "location": "abstract",
+            "quote": "Probabilities of viral failure were 0.027 (n=4) in the efavirenz and 0.020 (n=3) in the ritonavir-boosted lopinavir group."
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 4,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "CD4 cell count",
+        "timepoint": "baseline",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "CD4 cell count and CD4 percentage were measured at baseline, 24, and 48 weeks."
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "CD4 percentage",
+        "timepoint": "baseline",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "CD4 cell count and CD4 percentage were measured at baseline, 24, and 48 weeks."
+          },
+          {
+            "location": "tbl-1",
+            "quote": "Baseline CD4 %, N (%)"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "CD4 cell count",
+        "timepoint": "24 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "CD4 cell count and CD4 percentage were measured at baseline, 24, and 48 weeks."
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "CD4 percentage",
+        "timepoint": "24 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "CD4 cell count and CD4 percentage were measured at baseline, 24, and 48 weeks."
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "CD4 cell count",
+        "timepoint": "48 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "CD4 cell count and CD4 percentage were measured at baseline, 24, and 48 weeks."
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "CD4 percentage",
+        "timepoint": "48 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "CD4 cell count and CD4 percentage were measured at baseline, 24, and 48 weeks."
+          },
+          {
+            "location": "sec-10",
+            "quote": "By 48 weeks, CD4 percentage was 2.88 (95% CI: 1.26, 4.49) units higher"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "complete blood count",
+        "timepoint": "baseline",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Complete blood count was performed at baseline and 24 weeks"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "complete blood count",
+        "timepoint": "24 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Complete blood count was performed at baseline and 24 weeks"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "alanine transaminase (ALT)",
+        "timepoint": "baseline",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "alanine transaminase (ALT) at baseline and 32 weeks"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "alanine transaminase (ALT)",
+        "timepoint": "32 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "alanine transaminase (ALT) at baseline and 32 weeks"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "fasting lipid panel",
+        "timepoint": "baseline",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Fasting lipid panel was performed at baseline and 40 weeks."
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "fasting lipid panel",
+        "timepoint": "40 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Fasting lipid panel was performed at baseline and 40 weeks."
+          },
+          {
+            "location": "sec-10",
+            "quote": "The lipid profile of children in the efavirenz group was better than that of the ritonavir-boosted lopinavir group 40 weeks after randomization."
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "weight",
+        "timepoint": "at each study visit after randomization",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Weight and height, concomitant medications, and other clinical conditions were recorded at each visit."
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "height",
+        "timepoint": "at each study visit after randomization",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Weight and height, concomitant medications, and other clinical conditions were recorded at each visit."
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "concomitant medications",
+        "timepoint": "at each study visit after randomization",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Weight and height, concomitant medications, and other clinical conditions were recorded at each visit."
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "other clinical conditions",
+        "timepoint": "at each study visit after randomization",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Weight and height, concomitant medications, and other clinical conditions were recorded at each visit."
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Strengths and Difficulties Questionnaire (SDQ) score",
+        "timepoint": "baseline",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "The Strengths and Difficulties Questionnaire (SDQ), a validated standardized screening questionnaire of emotional/behavioral problems,13 was administered at baseline and 40 weeks."
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Strengths and Difficulties Questionnaire (SDQ) score",
+        "timepoint": "40 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "The Strengths and Difficulties Questionnaire (SDQ), a validated standardized screening questionnaire of emotional/behavioral problems,13 was administered at baseline and 40 weeks."
+          },
+          {
+            "location": "sec-10",
+            "quote": "There were no significant differences between the groups in behavioral problems on the SDQ"
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "adherence",
+        "timepoint": "at each study visit after randomization",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "These were reconciled by the pharmacist with the expected usage of each drug as a measure of adherence."
+          },
+          {
+            "location": "sec-6",
+            "quote": "For comparison of adherence outcomes between the two groups, generalized estimating equation (GEE) models were used."
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "viral outcomes in those receiving stavudine vs abacavir",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "There were no differences in viral outcomes in those receiving stavudine vs abacavir."
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "lipids: total cholesterol",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Total Cholesterol, N (%)"
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "lipids: total cholesterol",
+        "timepoint": "40 weeks",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Total Cholesterol, N (%)"
+          }
+        ],
+        "id": "R24",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "lipids: LDL",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "LDL, N (%)"
+          }
+        ],
+        "id": "R25",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "lipids: LDL",
+        "timepoint": "40 weeks",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "LDL, N (%)"
+          }
+        ],
+        "id": "R26",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "lipids: HDL",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "HDL, N (%)"
+          }
+        ],
+        "id": "R27",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "lipids: HDL",
+        "timepoint": "40 weeks",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "HDL, N (%)"
+          }
+        ],
+        "id": "R28",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "lipids: triglycerides",
+        "timepoint": "baseline",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Triglycerides, N (%)"
+          }
+        ],
+        "id": "R29",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "lipids: triglycerides",
+        "timepoint": "40 weeks",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-4",
+            "quote": "Triglycerides, N (%)"
+          }
+        ],
+        "id": "R30",
+        "verifiedEvidence": 1,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "weight-for-age z-score",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Weight- and height-for-age Z-scores were calculated using WHO software."
+          },
+          {
+            "location": "sec-10",
+            "quote": "There were no significant differences in weight- or height-for-age z-scores between groups at visits after randomization."
+          }
+        ],
+        "id": "R31",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "height-for-age z-score",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "Weight- and height-for-age Z-scores were calculated using WHO software."
+          },
+          {
+            "location": "sec-10",
+            "quote": "There were no significant differences in weight- or height-for-age z-scores between groups at visits after randomization."
+          }
+        ],
+        "id": "R32",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "anemia",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Neither anemia nor neutropenia were more common in the efavirenz group."
+          }
+        ],
+        "id": "R33",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "neutropenia",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Neither anemia nor neutropenia were more common in the efavirenz group."
+          }
+        ],
+        "id": "R34",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "ALT elevations",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "ALT elevations were more common in the efavirenz group"
+          }
+        ],
+        "id": "R35",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "skin manifestations",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Skin manifestations did not differ across the groups."
+          }
+        ],
+        "id": "R36",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "deaths",
+        "timepoint": "48 weeks after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "No children died in the 48 weeks after randomization"
+          },
+          {
+            "location": "sec-10",
+            "quote": "There were no deaths in either group"
+          }
+        ],
+        "id": "R37",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "hospital admissions",
+        "timepoint": "48 weeks after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "hospital admissions were rare."
+          }
+        ],
+        "id": "R38",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "tuberculosis medication initiation",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Two children in the efavirenz group were initiated on tuberculosis medication after randomization"
+          }
+        ],
+        "id": "R39",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "trouble sleeping or having nightmares",
+        "timepoint": "4 weeks after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Four weeks after randomization, 26% of children in the efavirenz group reported trouble sleeping or having nightmares"
+          }
+        ],
+        "id": "R40",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "trouble sleeping or having nightmares",
+        "timepoint": "8 weeks through the end of the study",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "this difference between groups was no longer present after 8 weeks through the end of the study."
+          }
+        ],
+        "id": "R41",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "behavioral problems on the SDQ",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "There were no significant differences between the groups in behavioral problems on the SDQ"
+          }
+        ],
+        "id": "R42",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "nausea",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Nausea was reported slightly more frequently in the efavirenz group"
+          }
+        ],
+        "id": "R43",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "other symptoms",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Other symptoms were similar across the groups"
+          }
+        ],
+        "id": "R44",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "seizure disorders suspected to be related to efavirenz",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Two children experienced seizure disorders suspected to be related to efavirenz."
+          }
+        ],
+        "id": "R45",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "adherence based on returned medication containers",
+        "timepoint": "over all follow-up visits",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Over all follow-up visits, 73.2% of children in the ritonavir-boosted lopinavir group returned the medication containers for adherence calculations"
+          }
+        ],
+        "id": "R46",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "non-adherence to ritonavir-boosted lopinavir or efavirenz",
+        "timepoint": "over all follow-up visits",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Non-adherence defined as returning >10% of the expected volume of either ritonavir-boosted lopinavir or efavirenz was similar in the two groups"
+          }
+        ],
+        "id": "R47",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "non-adherence with the other two drugs in the regimen",
+        "timepoint": "over all follow-up visits",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-10",
+            "quote": "Non-adherence with the other two drugs in the regimen was also similar in the two groups"
+          }
+        ],
+        "id": "R48",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "viral elevation following treatment interruption due to elevated ALT",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "Viral elevation in one child occurred following treatment interruption due to elevated ALT."
+          }
+        ],
+        "id": "R49",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "viral failure with severe household disruption",
+        "timepoint": "after randomization",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "The fourth child in the efavirenz group had viral failure in association with severe household disruption."
+          }
+        ],
+        "id": "R50",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 64,
+    "quotesVerified": 64
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Both assess viral rebound as HIV RNA >50 copies/ml by 48 weeks after randomization using survival analysis.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "P2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Both assess viral failure as HIV RNA >1000 copies/ml by 48 weeks after randomization using survival analysis, with the reported wording adding confirmation but not changing the measure.",
+        "location": "tbl-2"
+      },
+      {
+        "id": "S1",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R8"
+        ],
+        "changed": false,
+        "difference": "none",
+        "reason": "Both measure CD4 percentage at 48 weeks after randomization."
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [
+          "R24",
+          "R26",
+          "R28",
+          "R30"
+        ],
+        "changed": false,
+        "difference": "more_detail",
+        "reason": "The prespecified outcome is a composite of elevated total cholesterol, LDL, abnormal HDL, or abnormal triglycerides at 40 weeks, and the paper reports the individual lipid components at that timepoint rather than the composite.",
+        "location": "tbl-4"
+      },
+      {
+        "id": "S3",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "difference": "none",
+        "reason": "No reported outcome clearly matches highest ALT grade through 48 weeks using the specified toxicity grading."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R20",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R22",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R23",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R25",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R27",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R29",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R31",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R32",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R33",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R34",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R35",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R36",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R37",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R38",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R39",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R40",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R41",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R42",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R43",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R44",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R45",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R46",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R47",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R48",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R49",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R50",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": []
+  },
+  "tally": {
+    "prespecified": 5,
+    "correct": 3,
+    "incorrect": 0,
+    "elsewhere": 1,
+    "notReported": 1,
+    "undecided": 0,
+    "newDisclosed": 0,
+    "newUndisclosed": 27
+  },
+  "letter": {
+    "letter": "The trial report for Treatment Options for Protease Inhibitor-exposed Children (PMC4655876) appears to have reported 5 pre-specified outcomes from ClinicalTrials.gov NCT01146873. Of these, 3 were correctly reported, 0 were reported differently from how they were pre-specified, 1 was reported only outside the main results, and 1 was not reported; 0 were not assessed.\n\nOne pre-specified outcome was reported elsewhere rather than in the main results: CD4 Cell Percentage at 48 Weeks After Randomization [S1]. One pre-specified outcome was not reported: Highest grade ALT after randomization, graded by the Division of AIDS (2004) Toxicity Tables, through 48 weeks post randomization [S3].\n\nThe paper also added 27 outcomes that were not pre-specified, and 27 of these were not declared as new. These included fasting lipid panel at 40 weeks [R14], Strengths and Difficulties Questionnaire (SDQ) score at 40 weeks [R20], viral outcomes in those receiving stavudine vs abacavir [R22], lipids: total cholesterol at baseline [R23], lipids: LDL at baseline [R25], lipids: HDL at baseline [R27], lipids: triglycerides at baseline [R29], and weight-for-age z-score at after randomization [R31].\n\nThese findings are machine-generated and should be checked by a person.",
+    "problems": []
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 12099,
+    "outputTokens": 4464
+  },
+  "seconds": 34
+}

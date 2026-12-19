@@ -1,0 +1,317 @@
+{
+  "trial": {
+    "id": 10,
+    "pmcid": "PMC5023520",
+    "source": "registry"
+  },
+  "modelId": "lmstudio:google/gemma-4-12b-qat",
+  "seconds": 106,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "neurodevelopmental outcome at 5 years of age",
+        "timepoint": "5 years of age",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The primary outcome for the trial is neurodevelopmental outcome at 5 years of age."
+          },
+          {
+            "location": "sec-8",
+            "quote": "The sample size was based on the primary outcome for the GAS trial; the five year follow up WPPSI-III Full Scale IQ score."
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "neurodevelopmental outcome at two years of age",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The secondary outcome is neurodevelopmental outcome at two years of age and is reported here."
+          },
+          {
+            "location": "sec-7",
+            "quote": "Assessments were performed within two months either side of two years of age (corrected for prematurity)."
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "composite cognitive score of the Bayley Scales of Infant and Toddler Development, Third Edition",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The outcome for analysis was the composite cognitive score of the Bayley Scales of Infant and Toddler Development, Third Edition."
+          },
+          {
+            "location": "sec-8",
+            "quote": "The main outcome for the analysis at 2 years of age was pre-specified to be the composite cognitive score of the Bayley-III."
+          },
+          {
+            "location": "sec-10",
+            "quote": "For the Cognitive Composite score there was evidence for equivalence in means between RA and GA arms in both the APP and the ITT analyses using multiple imputation to account for missing outcome data (RA-GA: +0·169, 95% CI −2·30 to +2·64; and RA-GA: +0·256, 95% CI −2·06 to +2·57 for APP and ITT respectively)."
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "language score from the Bayley-III",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "sec-10",
+            "quote": "There was also evidence for equivalence between arms in the Composite Motor scores, Composite Language scores and the Composite Adaptive Behavior scores (Table 4)."
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "motor score from the Bayley-III",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "sec-10",
+            "quote": "There was also evidence for equivalence between arms in the Composite Motor scores, Composite Language scores and the Composite Adaptive Behavior scores (Table 4)."
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "social-emotional score from the Bayley-III",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "sec-10",
+            "quote": "With mean differences of one and two score points (multiple imputation and complete case analysis for APP/ITT) and upper 95% confidence interval limits exceeding the pre-specified five point equivalence margin, evidence for equivalence with regard to the Social-Emotional Composite scale of the Bayley-III was not compelling."
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "adaptive behaviour score from the Bayley-III",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III"
+          },
+          {
+            "location": "sec-10",
+            "quote": "There was also evidence for equivalence between arms in the Composite Motor scores, Composite Language scores and the Composite Adaptive Behavior scores (Table 4)."
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "age-adjusted Vocabulary Production Score from the MacArthur-Bates",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "The other secondary outcomes for this analysis are the language, motor, social-emotional, and adaptive behaviour scores from the Bayley-III and the age-adjusted Vocabulary Production Score from the MacArthur-Bates."
+          },
+          {
+            "location": "sec-10",
+            "quote": "There was no evidence for a difference between groups in MacArthur-Bates scores (Table 4)."
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Diagnosis of cerebral palsy",
+        "timepoint": "two years of age",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Diagnosis of cerebral palsy was another pre-specified secondary outcome"
+          },
+          {
+            "location": "sec-10",
+            "quote": "Overall a low number of children had a diagnosis of cerebral palsy, hearing or visual impairment or specific behavioural diagnoses such as autistic spectrum disorder (ASD) (table 5)."
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "proportion of individuals that fall below one and two SDs of the composite cognitive score",
+        "timepoint": "two years of age",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-8",
+            "quote": "Risk ratios with 95% confidence intervals were reported for the proportion of individuals that fall below one and two SDs of the composite cognitive score."
+          },
+          {
+            "location": "sec-10",
+            "quote": "There was no evidence for a difference between arms in the proportion of children one or two SDs below the age mean on the cognitive composite score (appendix)."
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 21,
+    "quotesVerified": 21
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "elsewhere",
+        "reportedIds": [
+          "R1"
+        ],
+        "changed": true,
+        "reason": "The pre-specified outcome is a specific test (WPPSI-III full scale IQ), while the reported outcome is a broader 'neurodevelopmental outcome'."
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7"
+        ],
+        "changed": false,
+        "reason": "",
+        "location": "tbl-3"
+      },
+      {
+        "id": "S2",
+        "verdict": "correct",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches the frequency of apnea in the post-operative period.",
+        "location": "tbl-1"
+      },
+      {
+        "id": "S3",
+        "verdict": "not_reported",
+        "reportedIds": [],
+        "changed": false,
+        "reason": "No reported outcome matches the characteristics of apnea in the post-operative period."
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R8",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R9",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R10",
+        "verdict": "new_disclosed"
+      }
+    ],
+    "problems": [
+      "round 2: re-asked about 2 skipped outcome(s)"
+    ]
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": null,
+      "quote": ""
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "tbl-3",
+      "quote": "Bayley-III"
+    },
+    {
+      "prespecifiedId": "S2",
+      "location": "tbl-1",
+      "quote": "Any significant apnoea to 12hrs postop***"
+    },
+    {
+      "prespecifiedId": "S3",
+      "location": null,
+      "quote": ""
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "elsewhere",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "compare": "insufficient",
+      "scored": false
+    },
+    {
+      "id": "S2",
+      "ours": "correct",
+      "compare": "not_reported",
+      "scored": true
+    },
+    {
+      "id": "S3",
+      "ours": "not_reported",
+      "compare": "not_reported",
+      "scored": true
+    }
+  ]
+}

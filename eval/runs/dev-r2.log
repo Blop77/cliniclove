@@ -1,0 +1,23 @@
+trial 10: agree 2/3, quotes 21/21, new ours 3 vs COMPare 26, 96 s, problems: round 2: re-asked about 2 skipped outcome(s)
+   P1: ours elsewhere, COMPare not_reported
+trial 22: agree 14/16, quotes 28/28, new ours 2 vs COMPare 0, 139 s, problems: round 2: re-asked about 12 skipped outcome(s)
+   P1: ours elsewhere, COMPare correct
+   S1: ours elsewhere, COMPare correct
+trial 24: agree 9/13, quotes 48/53, new ours 16 vs COMPare 2, 257 s, problems: round 2: re-asked about 4 skipped outcome(s)
+   P3: ours incorrect, COMPare correct
+   S3: ours not_reported, COMPare elsewhere
+   S6: ours not_reported, COMPare correct
+   S7: ours not_reported, COMPare correct
+trial 37: agree 6/16, quotes 36/37, new ours 23 vs COMPare 1, 279 s, problems: round 2: re-asked about 11 skipped outcome(s); round 3: re-asked about 2 skipped outcome(s)
+   P1: ours elsewhere, COMPare correct
+   S1: ours elsewhere, COMPare correct
+   S2: ours elsewhere, COMPare correct
+   S3: ours elsewhere, COMPare correct
+   S4: ours elsewhere, COMPare correct
+   S5: ours elsewhere, COMPare correct
+   S6: ours elsewhere, COMPare correct
+   S7: ours elsewhere, COMPare correct
+   S8: ours elsewhere, COMPare not_reported
+   S15: ours elsewhere, COMPare correct
+
+TOTAL verdict agreement 31/48

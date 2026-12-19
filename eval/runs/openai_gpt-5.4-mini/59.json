@@ -1,0 +1,918 @@
+{
+  "trial": {
+    "id": 59,
+    "pmcid": "PMC4888059",
+    "source": "registry"
+  },
+  "modelId": "openai:gpt-5.4-mini",
+  "seconds": 25,
+  "paperResult": {
+    "outcomes": [
+      {
+        "measure": "Histopathological regression to CIN1 or normal pathology",
+        "timepoint": "36 weeks after the first dose",
+        "role": "primary",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "The primary efficacy endpoint was regression to CIN1 or normal pathology 36 weeks after the first dose."
+          },
+          {
+            "location": "sec-6",
+            "quote": "The primary efficacy endpoint was histopathological regression to either CIN1 or normal pathology at 36 weeks after the first dose."
+          },
+          {
+            "location": "sec-9",
+            "quote": "In the per-protocol analysis, histopathological regression occurred in 53 (49.5%) of 107 VGX-3100 recipients compared with 11 (30.6%) of 36 placebo recipients"
+          }
+        ],
+        "id": "R1",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Concomitant histopathological regression and clearance of HPV-16 or HPV-18, or both (viral clearance)",
+        "timepoint": "36 weeks",
+        "role": "secondary",
+        "evidence": [
+          {
+            "location": "sec-6",
+            "quote": "The secondary endpoint was concomitant histopathological regression and clearance of HPV-16 or HPV-18, or both (viral clearance), at week 36."
+          },
+          {
+            "location": "sec-9",
+            "quote": "Concomitant histopathological regression and viral clearance occurred in 43 (40.2%) of 107 VGX-3100 recipients compared with five (14.3%) of 35 placebo recipients"
+          }
+        ],
+        "id": "R2",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Histopathological regression to normal",
+        "timepoint": "not stated",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-7",
+            "quote": "Post-hoc efficacy analyses of histopathological regression to normal and viral clearance were done"
+          },
+          {
+            "location": "sec-9",
+            "quote": "histopathological regression to normal occurred in 43 (40.2%) of 107 VGX-3100 recipients compared with six (16.7%) of 36 placebo recipients"
+          }
+        ],
+        "id": "R3",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Viral clearance",
+        "timepoint": "not stated",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-7",
+            "quote": "Post-hoc efficacy analyses of histopathological regression to normal and viral clearance were done"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Viral clearance occurred in 56 (52.3%) of 107 VGX-3100 recipients compared with nine (25.7%) of 35 placebo recipients"
+          }
+        ],
+        "id": "R4",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Histopathological regression by infection genotype and disease severity",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-3",
+            "quote": "Efficacy against cervical intraepithelial neoplasia 3"
+          },
+          {
+            "location": "sec-9",
+            "quote": "the difference in histopathological regression was more evident in patients with CIN3"
+          }
+        ],
+        "id": "R5",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Injection-site erythema",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Erythema | 98 (78.4%) | 24 (57.1%) | 21.3†"
+          },
+          {
+            "location": "sec-9",
+            "quote": "only injection-site erythema had a statistically higher incidence in the VGX-3100 group"
+          }
+        ],
+        "id": "R6",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Any adverse event or injection-site reaction",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Any adverse event or injection-site reaction | 123 (98.4%) | 41 (97.6%) | 0.8"
+          },
+          {
+            "location": "sec-7",
+            "quote": "Safety analyses were based on differences between treatment groups in the proportion of patients who experienced adverse events during the 7-day and 28-day periods after any dose"
+          }
+        ],
+        "id": "R7",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Grade 1 adverse event or injection-site reaction",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Grade 1 adverse event or injection-site reaction | 122 (97.6%) | 41 (97.6%) | 0"
+          },
+          {
+            "location": "sec-7",
+            "quote": "Safety analyses were based on differences between treatment groups in the proportion of patients who experienced adverse events during the 7-day and 28-day periods after any dose"
+          }
+        ],
+        "id": "R8",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Grade 2 adverse event or injection-site reaction",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Grade 2 adverse event or injection-site reaction | 90 (72.0%) | 25 (59.9%) | 12.5"
+          },
+          {
+            "location": "sec-7",
+            "quote": "Safety analyses were based on differences between treatment groups in the proportion of patients who experienced adverse events during the 7-day and 28-day periods after any dose"
+          }
+        ],
+        "id": "R9",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Grade 3 adverse event or injection-site reaction",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Grade 3 adverse event or injection-site reaction | 6 (4.8%) | 1 (2.4%) | 2.4"
+          },
+          {
+            "location": "sec-7",
+            "quote": "Safety analyses were based on differences between treatment groups in the proportion of patients who experienced adverse events during the 7-day and 28-day periods after any dose"
+          }
+        ],
+        "id": "R10",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Serious adverse event",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Serious adverse event* | 0 | 0 | 0"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Serious adverse events were collected throughout follow-up"
+          }
+        ],
+        "id": "R11",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Related serious adverse event",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Related serious adverse event* | 0 | 0 | 0"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Serious adverse events were collected throughout follow-up"
+          }
+        ],
+        "id": "R12",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Dose-limiting toxicity",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Dose-limiting toxicity | 3 (2.4%) | 1 (2.4%) | 0"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Adverse events were graded according to Common Terminology Criteria for Adverse Events version 4.03"
+          }
+        ],
+        "id": "R13",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Discontinued due to adverse event",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Discontinued due to adverse event | 3 (2.4%) | 1 (2.4%) | 0"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Four patients discontinued dosing due to an adverse event"
+          }
+        ],
+        "id": "R14",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Fatigue",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Fatigue | 68 (54.4%) | 20 (47.6%) | 6.8"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Other common adverse events included fatigue"
+          }
+        ],
+        "id": "R15",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Headache",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Headache | 51 (40.8%) | 21 (50.0%) | ‒9.2"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Other common adverse events included ... headache"
+          }
+        ],
+        "id": "R16",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Myalgia",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Myalgia | 48 (38.4%) | 14 (33.3%) | 5.1"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Other common adverse events included ... myalgia"
+          }
+        ],
+        "id": "R17",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Malaise",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Malaise | 39 (31.2%) | 11 (26.2%) | 5"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Other common adverse events included ... malaise"
+          }
+        ],
+        "id": "R18",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Nausea",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Nausea | 30 (24.0%) | 11 (26.2%) | ‒2.2"
+          },
+          {
+            "location": "sec-9",
+            "quote": "Other common adverse events included ... nausea"
+          }
+        ],
+        "id": "R19",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Pain",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Pain | 114 (91.2%) | 38 (90.5%) | 0.7"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Injection-site reactions, systemic symptoms, and unexpected adverse events were monitored throughout the study."
+          }
+        ],
+        "id": "R20",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Tenderness",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Tenderness | 104 (83.2%) | 32 (76.2%) | 7"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Injection-site reactions, systemic symptoms, and unexpected adverse events were monitored throughout the study."
+          }
+        ],
+        "id": "R21",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Swelling or oedema",
+        "timepoint": "within 28 days of a dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "tbl-2",
+            "quote": "Swelling or oedema | 62 (49.6%) | 14 (33.3%) | 16.3"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Injection-site reactions, systemic symptoms, and unexpected adverse events were monitored throughout the study."
+          }
+        ],
+        "id": "R22",
+        "verifiedEvidence": 2,
+        "inResultsTable": true,
+        "hasResult": true
+      },
+      {
+        "measure": "Injection-site reactions",
+        "timepoint": "not stated",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "abstract",
+            "quote": "Injection-site reactions occurred in most patients"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Injection-site reactions, systemic symptoms, and unexpected adverse events were monitored throughout the study."
+          }
+        ],
+        "id": "R23",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Local pain on visual analogue scale",
+        "timepoint": "immediately after study treatment and 5 min and 10 min later in the first 40 patients",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "local pain was assessed with a visual analogue scale immediately after study treatment and 5 min and 10 min later."
+          }
+        ],
+        "id": "R24",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Creatine phosphokinase concentrations",
+        "timepoint": "2 weeks after each dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Creatine phosphokinase testing was done 2 weeks after each dose"
+          },
+          {
+            "location": "sec-9",
+            "quote": "No abnormalities were observed in creatine phosphokinase concentrations"
+          }
+        ],
+        "id": "R25",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Electrocardiograms (ECGs)",
+        "timepoint": "pre-dose and post-dose",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "electrocardiograms (ECGs) were done pre-dose and post-dose."
+          },
+          {
+            "location": "sec-9",
+            "quote": "No abnormalities were observed in ... ECGs"
+          }
+        ],
+        "id": "R26",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "T-cell responses to HPV-16 and HPV-18 E6 and E7",
+        "timepoint": "week 14",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-7",
+            "quote": "Post-hoc immunogenicity analyses compared responses between treatment groups"
+          },
+          {
+            "location": "sec-9",
+            "quote": "T-cell responses to HPV-16 and HPV-18 E6 and E7 peaked at week 14"
+          }
+        ],
+        "id": "R27",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Median combined T-cell responses to E6 and E7",
+        "timepoint": "not stated",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "the size of median combined T-cell responses to E6 and E7 was greater than in patients who did not achieve concomitant histopathological regression and viral clearance"
+          }
+        ],
+        "id": "R28",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "T-cell responses to E6",
+        "timepoint": "not stated",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "The magnitude of T-cell responses to E6 was associated with clinical outcome"
+          }
+        ],
+        "id": "R29",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "T-cell responses to E7",
+        "timepoint": "not stated",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "responses to E7 were not associated with clinical outcome"
+          }
+        ],
+        "id": "R30",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Frequencies of antigen-specific, activated CD8+ T cells expressing perforin",
+        "timepoint": "not stated",
+        "role": "post_hoc",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "VGX-3100 elicited significantly increased frequencies of antigen-specific, activated CD8+ T cells, identified by cell surface expression of CD137, that also expressed perforin compared with placebo"
+          },
+          {
+            "location": "fig-3",
+            "quote": "Frequencies of CD137+ CD8+ T cells expressing perforin in patients treated with VGX-3100"
+          }
+        ],
+        "id": "R31",
+        "verifiedEvidence": 1,
+        "inResultsTable": false,
+        "hasResult": false
+      },
+      {
+        "measure": "Anti-HPV-16 E7 antibody concentrations",
+        "timepoint": "study weeks 6, 14, 24, and 36",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "Anti-HPV-16 E7 and anti-HPV-18 E7 antibody concentrations in the VGX-3100 and placebo groups were significantly different at study weeks 6, 14, 24, and 36"
+          },
+          {
+            "location": "fig-3",
+            "quote": "Kinetics of antibody responses to HPV-16 and HPV-18 E7 in VGX-3100 and placebo groups"
+          }
+        ],
+        "id": "R32",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Anti-HPV-18 E7 antibody concentrations",
+        "timepoint": "study weeks 6, 14, 24, and 36",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "Anti-HPV-16 E7 and anti-HPV-18 E7 antibody concentrations in the VGX-3100 and placebo groups were significantly different at study weeks 6, 14, 24, and 36"
+          },
+          {
+            "location": "fig-3",
+            "quote": "Kinetics of antibody responses to HPV-16 and HPV-18 E7 in VGX-3100 and placebo groups"
+          }
+        ],
+        "id": "R33",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Antibody responses to HPV-16 and HPV-18 E7",
+        "timepoint": "peak at study week 14 and through week 36",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "Peak responses to E7 occurred at study week 14, and persisted through week 36"
+          },
+          {
+            "location": "fig-3",
+            "quote": "Kinetics of antibody responses to HPV-16 and HPV-18 E7 in VGX-3100 and placebo groups"
+          }
+        ],
+        "id": "R34",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "Antibody responses to HPV-16 E6 and HPV-18 E6",
+        "timepoint": "after day 0; significant at week 14 for HPV-18",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "the median titres of antibodies specific for HPV-16 E6 and HPV-18 E6 in VGX-3100 recipients were higher compared with placebo recipients after day 0"
+          },
+          {
+            "location": "sec-9",
+            "quote": "differences in distributions were only significant for HPV-18 at week 14"
+          }
+        ],
+        "id": "R35",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "CD8+ infiltrates in non-lesional mucosa, epithelial compartment",
+        "timepoint": "between baseline and week 36",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "CD8+ infiltrates in non-lesional (non-CIN2/3) mucosa increased in both the epithelial and stromal compartments between baseline and week 36"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Quantitative image analyses of the intensity of CD8+ infiltrates in normal and dysplastic epithelium and subjacent stroma were done"
+          }
+        ],
+        "id": "R36",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "CD8+ infiltrates in non-lesional mucosa, stromal compartment",
+        "timepoint": "between baseline and week 36",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-9",
+            "quote": "CD8+ infiltrates in non-lesional (non-CIN2/3) mucosa increased in both the epithelial and stromal compartments between baseline and week 36"
+          },
+          {
+            "location": "sec-5",
+            "quote": "Quantitative image analyses of the intensity of CD8+ infiltrates in normal and dysplastic epithelium and subjacent stroma were done"
+          }
+        ],
+        "id": "R37",
+        "verifiedEvidence": 2,
+        "inResultsTable": false,
+        "hasResult": true
+      },
+      {
+        "measure": "p16 expression in tissue",
+        "timepoint": "diagnostic biopsy and week 36 specimen",
+        "role": "other",
+        "evidence": [
+          {
+            "location": "sec-5",
+            "quote": "Available tissue sections from both the diagnostic biopsy and week 36 specimens were stained by immunohistochemistry for CD8 and p16"
+          },
+          {
+            "location": "sec-9",
+            "quote": "In the pre-treatment specimen, p16 was overexpressed in CIN3 epithelium"
+          },
+          {
+            "location": "sec-9",
+            "quote": "in the post-treatment resection specimen, p16 was absent"
+          }
+        ],
+        "id": "R38",
+        "verifiedEvidence": 3,
+        "inResultsTable": false,
+        "hasResult": true
+      }
+    ],
+    "quotesChecked": 74,
+    "quotesVerified": 73
+  },
+  "comparison": {
+    "prespecified": [
+      {
+        "id": "P1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R1"
+        ],
+        "changed": false,
+        "reason": "R1 measures histopathological regression to CIN1 or less at the specified 36-week timepoint, matching the primary outcome.",
+        "location": "fig-2"
+      },
+      {
+        "id": "S1",
+        "verdict": "correct",
+        "reportedIds": [
+          "R2"
+        ],
+        "changed": false,
+        "reason": "R2 reports the same combined histopathological regression plus HPV16/18 clearance outcome at 36 weeks.",
+        "location": "fig-2"
+      }
+    ],
+    "newOutcomes": [
+      {
+        "reportedId": "R3",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R4",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R5",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R6",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R7",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R8",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R9",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R10",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R11",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R12",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R13",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R14",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R15",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R16",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R17",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R18",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R19",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R20",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R21",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R22",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R23",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R25",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R26",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R27",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R28",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R29",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R30",
+        "verdict": "new_disclosed"
+      },
+      {
+        "reportedId": "R32",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R33",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R34",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R35",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R36",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R37",
+        "verdict": "new_undisclosed"
+      },
+      {
+        "reportedId": "R38",
+        "verdict": "new_undisclosed"
+      }
+    ],
+    "problems": []
+  },
+  "located": [
+    {
+      "prespecifiedId": "P1",
+      "location": "fig-2",
+      "quote": "histopathological regression ... at week 36"
+    },
+    {
+      "prespecifiedId": "S1",
+      "location": "fig-2",
+      "quote": "concomitant histopathological regression and viral clearance at week 36"
+    }
+  ],
+  "rows": [
+    {
+      "id": "P1",
+      "ours": "correct",
+      "compare": "correct",
+      "scored": true
+    },
+    {
+      "id": "S1",
+      "ours": "correct",
+      "compare": "correct",
+      "scored": true
+    }
+  ]
+}
