@@ -1,10 +1,13 @@
 // POST /api/letter: redraft the letter from reviewed verdicts (writer agent only).
 import { runWriter } from "@/agents/writer";
 import { getModel } from "@/lib/model";
+import { guard } from "@/lib/guard";
 
 export const maxDuration = 60;
 
 export async function POST(req: Request) {
+  const blocked = guard(req, "letter");
+  if (blocked) return blocked;
   try {
     const body = await req.json();
     if (JSON.stringify(body).length > 400_000) return Response.json({ error: "Request too large" }, { status: 413 });

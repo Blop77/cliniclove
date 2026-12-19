@@ -90,14 +90,25 @@ export async function runPipeline(input: RunInput, model: LanguageModel, emit: (
   } else split = await step("Registry agent", `Splitting ${entries.length} entries into single outcomes`, () => runRegistryAgent(entries, model),
     (r) => `${r.outcomes.length} outcomes (${r.outcomes.filter((o) => o.kind === "primary").length} primary)` + (r.problems.length ? `; ${r.problems.length} fixed in code` : ""), (r) => r);
 
-  let paperRef = input.paper?.trim();
-  if (!paperRef && record) {
-    const linked = record.references.find((r) => r.type === "RESULT") ?? record.references[0];
-    if (linked) paperRef = linked.pmid;
+  // Paper: the one given, or the registry's linked results papers. Main reports usually come first,
+  // so linked RESULT papers are tried oldest PMID first, up to 5, until one has free full text.
+  const given = input.paper?.trim();
+  let candidates: string[] = given ? [given] : [];
+  if (!given && record) {
+    const results = record.references.filter((r) => r.type === "RESULT").sort((a, b) => Number(a.pmid) - Number(b.pmid));
+    candidates = (results.length ? results : record.references).slice(0, 5).map((r) => r.pmid);
   }
-  if (!paperRef) throw new Error("No results paper given, and the registry record links none. Paste a PMCID, PMID or DOI.");
-  const paper: Paper = await step("Paper reader", `Fetching full text for ${paperRef} from PubMed Central`, () => fetchPaper(paperRef!),
-    (p) => `${p.pmcid}: ${p.sections.length} sections, ${p.tables.length} tables, ${p.figures.length} figures`,
+  if (!candidates.length) throw new Error("No results paper given, and the registry record links none. Paste a PMCID, PMID or DOI.");
+  const paper: Paper = await step("Paper reader",
+    given ? `Fetching full text for ${given} from PubMed Central` : `Trying ${candidates.length} results paper(s) linked in the registry, oldest first`,
+    async () => {
+      let last: unknown;
+      for (const c of candidates) {
+        try { return await fetchPaper(c); } catch (e) { last = e; }
+      }
+      throw last instanceof Error ? new Error(`${last.message}${candidates.length > 1 ? ` (tried ${candidates.length} linked papers)` : ""}`) : last;
+    },
+    (p) => `${p.pmcid}: ${p.sections.length} sections, ${p.tables.length} tables, ${p.figures.length} figures${given ? "" : ` (picked from the registry's links: ${p.title.slice(0, 80)})`}`,
     (p) => ({ pmcid: p.pmcid, title: p.title }));
 
   const reported = await step("Paper agent", "Listing every outcome the paper reports, with quotes", () => runPaperAgent(paper, model),

@@ -57,7 +57,7 @@ export async function runWriter(input: {
 }, model: LanguageModel): Promise<WriterResult> {
   const t = tally(input.comparison);
   const text = new Map(input.prespecified.map((p) => [p.id, p.text]));
-  const rep = new Map(input.reported.map((r) => [r.id, `${r.measure} at ${r.timepoint}`]));
+  const rep = new Map(input.reported.map((r) => [r.id, `${r.measure} (${r.timepoint})`]));
   const byVerdict = (v: string) => input.comparison.prespecified.filter((p) => p.verdict === v);
   const line = (p: ComparerResult["prespecified"][number]) =>
     `[${p.id}] ${text.get(p.id)}${p.difference && p.difference !== "none" ? ` (difference: ${p.difference.replace(/_/g, " ")})` : ""}. ${p.reason}`;

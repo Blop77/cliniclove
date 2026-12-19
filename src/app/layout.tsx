@@ -26,7 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-screen flex flex-col">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 bg-card px-3 py-2 rounded">Skip to content</a>
         <header className="border-b border-line">
-          <nav className="mx-auto max-w-6xl px-5 h-14 flex items-center gap-6 text-sm" aria-label="Main">
+          <nav className="mx-auto max-w-6xl px-5 h-14 flex items-center gap-4 sm:gap-6 text-sm" aria-label="Main">
             <Link href="/" className="font-serif text-lg font-semibold tracking-tight flex items-center gap-2">
               <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
                 <circle cx="6" cy="10" r="4" fill="none" stroke="var(--v-correct)" strokeWidth="2" />
@@ -35,9 +35,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               ClinicLove
             </Link>
             <div className="flex-1" />
-            <Link href="/#examples" className="text-muted hover:text-ink">Examples</Link>
+            <Link href="/#examples" className="hidden sm:inline text-muted hover:text-ink">Examples</Link>
             <Link href="/evaluation" className="text-muted hover:text-ink">Evaluation</Link>
-            <Link href="/how-it-works" className="text-muted hover:text-ink">How it works</Link>
+            <Link href="/how-it-works" className="text-muted hover:text-ink whitespace-nowrap">How it works</Link>
             <ThemeToggle />
           </nav>
         </header>

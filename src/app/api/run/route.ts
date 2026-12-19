@@ -1,10 +1,13 @@
 // POST /api/run  { nctId?, paper?, pastedOutcomes? }  ->  NDJSON stream of trace events.
 import { runPipeline, type RunInput, type TraceEvent } from "@/lib/pipeline";
 import { getModel } from "@/lib/model";
+import { guard } from "@/lib/guard";
 
 export const maxDuration = 300; // seconds; a full run takes 1-3 minutes on a hosted model
 
 export async function POST(req: Request) {
+  const blocked = guard(req, "run");
+  if (blocked) return blocked;
   let input: RunInput;
   try {
     const body = (await req.json()) as RunInput;

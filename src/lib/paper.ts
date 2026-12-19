@@ -151,7 +151,7 @@ export function parseJats(xml: string, pmcid: string): Paper {
   return {
     pmcid,
     title: titleNode ? plain(titleNode) : "",
-    journal: journalNode ? plain(journalNode) : undefined,
+    journal: journalNode ? plain(journalNode).replace(/\s*\(.*\)\s*$/, "").replace(/^The /, "").replace(/^new england journal of medicine$/i, "NEJM") : undefined,
     published: year ? (month ? `${year}-${month.padStart(2, "0")}` : year) : undefined,
     abstract: abstractNode ? clean(textOf(abstractNode, new Set(["title", "label"]))) : "",
     sections,

@@ -4,7 +4,7 @@ import { defaultSettingsMiddleware, wrapLanguageModel, type LanguageModel } from
 
 // CLINICLOVE_MODEL: "lmstudio:<model>" for local runs, "openai:<model>" (needs OPENAI_API_KEY),
 // otherwise an AI Gateway model id.
-export function getModel(id = process.env.CLINICLOVE_MODEL ?? "lmstudio:google/gemma-4-12b-qat"): LanguageModel {
+export function getModel(id = process.env.CLINICLOVE_MODEL ?? (process.env.VERCEL ? "openai:gpt-5.4-mini" : "lmstudio:google/gemma-4-12b-qat")): LanguageModel {
   if (id.startsWith("lmstudio:")) {
     const lmstudio = createOpenAICompatible({
       name: "lmstudio",

@@ -4,7 +4,7 @@
   "registryId": "NCT01673867",
   "set": "test",
   "title": "Nivolumab versus Docetaxel in Advanced Non-squamous Non-small Cell Lung Cancer",
-  "journal": "The New England journal of medicine",
+  "journal": "NEJM",
   "published": "2015-09",
   "tally": {
    "prespecified": 5,
@@ -22,7 +22,7 @@
   "registryId": "NCT00756600",
   "set": "tuning",
   "title": "Neurodevelopmental outcome at two years of age after general and awake-regional anaesthesia in infancy: a randomised controlled trial",
-  "journal": "Lancet (London, England)",
+  "journal": "Lancet",
   "published": "2015-11",
   "tally": {
    "prespecified": 4,
@@ -40,7 +40,7 @@
   "registryId": "NCT01865747",
   "set": "tuning",
   "title": "Cabozantinib versus everolimus in advanced renal cell carcinoma",
-  "journal": "The New England journal of medicine",
+  "journal": "NEJM",
   "published": "2015-09",
   "tally": {
    "prespecified": 16,
@@ -58,7 +58,7 @@
   "registryId": "NCT01668784",
   "set": "test",
   "title": "Nivolumab versus Everolimus in Advanced Renal Cell Carcinoma",
-  "journal": "The New England journal of medicine",
+  "journal": "NEJM",
   "published": "2015-09",
   "tally": {
    "prespecified": 8,
@@ -94,7 +94,7 @@
   "registryId": "NCT00807040",
   "set": "test",
   "title": "Two-Year Outcomes of Surgical Treatment of Severe Ischemic Mitral Regurgitation",
-  "journal": "The New England journal of medicine",
+  "journal": "NEJM",
   "published": "2015-11",
   "tally": {
    "prespecified": 23,
@@ -112,7 +112,7 @@
   "registryId": "NCT01206062",
   "set": "tuning",
   "title": "A Randomized Trial of Intensive versus Standard Blood-Pressure Control",
-  "journal": "The New England journal of medicine",
+  "journal": "NEJM",
   "published": "2015-11",
   "tally": {
    "prespecified": 16,
@@ -148,7 +148,7 @@
   "registryId": "ISRCTN91947481",
   "set": "test",
   "title": "Computerised cognitive behaviour therapy (cCBT) as treatment for depression in primary care (REEACT trial): large scale pragmatic randomised controlled trial",
-  "journal": "The BMJ",
+  "journal": "BMJ",
   "published": "2015",
   "tally": {
    "prespecified": 14,
@@ -166,7 +166,7 @@
   "registryId": "NCT02369081",
   "set": "test",
   "title": "Spironolactone versus placebo, bisoprolol, and doxazosin to determine the optimal treatment for drug-resistant hypertension (PATHWAY-2): a randomised, double-blind, crossover trial",
-  "journal": "Lancet (London, England)",
+  "journal": "Lancet",
   "published": "2015-11",
   "tally": {
    "prespecified": 4,
@@ -184,7 +184,7 @@
   "registryId": "NCT01304524",
   "set": "test",
   "title": "Safety, efficacy, and immunogenicity of VGX-3100, a therapeutic synthetic DNA vaccine targeting human papillomavirus 16 and 18 E6 and E7 proteins for cervical intraepithelial neoplasia 2/3: a randomised, double-blind, placebo-controlled phase 2b trial",
-  "journal": "Lancet (London, England)",
+  "journal": "Lancet",
   "published": "2015-09",
   "tally": {
    "prespecified": 2,
@@ -202,7 +202,7 @@
   "registryId": null,
   "set": "test",
   "title": "Stepped care for depression and anxiety in visually impaired older adults: multicentre randomised controlled trial",
-  "journal": "The BMJ",
+  "journal": "BMJ",
   "published": "2015",
   "tally": {
    "prespecified": 8,
