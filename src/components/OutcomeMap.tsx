@@ -17,6 +17,7 @@ export interface Row {
   reason: string;
   matched: Reported[];
   location?: string;
+  refereed?: boolean; // the referee changed this verdict
   compare?: string | null; // COMPare's verdict, in replays of the evaluation trials
 }
 
@@ -69,6 +70,7 @@ export function OutcomeMap({ rows, onOpen }: { rows: Row[]; onOpen: (id: string)
                 <Connector verdict={r.verdict} />
                 <span className="relative flex items-center gap-1 rounded-full bg-paper">
                   <Pill verdict={r.verdict} />
+                  {r.refereed && !r.overridden && <span className="text-[10px] text-muted" title="Verdict changed by the referee after re-checking the evidence">refereed</span>}
                   {r.overridden && <span className="text-[10px] text-muted" title={`Changed by a reviewer from "${verdictOf(r.modelVerdict).label}"`}>edited</span>}
                 </span>
                 {r.difference && r.difference !== "none" && (

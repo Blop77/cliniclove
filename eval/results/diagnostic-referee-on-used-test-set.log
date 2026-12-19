@@ -1,0 +1,34 @@
+trial 3: agree 3/4, quotes 55/56, new ours 14 vs COMPare 0, 18 s, problems: round 2: re-asked about 1 skipped outcome(s)
+   S2: ours correct, COMPare elsewhere
+trial 23: agree 6/7, quotes 33/33, new ours 8 vs COMPare 3, 13 s
+   S7: ours not_reported, COMPare elsewhere
+trial 35: agree 15/23, quotes 40/40, new ours 0 vs COMPare 2, 22 s, problems: round 2: re-asked about 9 skipped outcome(s)
+   P1: ours not_reported, COMPare elsewhere
+   S3: ours correct, COMPare not_reported
+   S4: ours correct, COMPare not_reported
+   S10: ours elsewhere, COMPare not_reported
+   S16: ours correct, COMPare elsewhere
+   S17: ours not_reported, COMPare elsewhere
+   S18: ours correct, COMPare elsewhere
+   S19: ours elsewhere, COMPare not_reported
+   referee S8 (switched): incorrect -> correct; COMPare correct; The paper reports recurrent moderate or severe mitral regurgitation during the 2-year period, which matches the pre-specified MR outcome; th
+   referee S17 (locator_only): correct -> not_reported; COMPare elsewhere; The figure reports SF-12 quality-of-life scores, but the provided evidence does not show a reported outcome matching a change-from-baseline 
+   referee S18 (switched): incorrect -> correct; COMPare elsewhere; The figure reports EQ-5D quality-of-life scores, which matches the pre-specified EuroQoL outcome. The evidence gives the specific EQ-5D pane
+trial 40: agree 12/12, quotes 31/31, new ours 6 vs COMPare 6, 14 s
+trial 47: agree 10/13, quotes 90/94, new ours 18 vs COMPare 3, 28 s, problems: round 2: re-asked about 1 skipped outcome(s)
+   P1: ours incorrect, COMPare not_reported
+   S1: ours incorrect, COMPare correct
+   S2: ours incorrect, COMPare correct
+   referee P1 (switched): incorrect -> incorrect (not applied); COMPare not_reported; The pre-specified primary outcome is PHQ-9 at four months, but the reported primary outcome evidence is the dichotomised PHQ-9 outcome at 4 
+   referee S1 (switched): incorrect -> incorrect (not applied); COMPare correct; The prespecified secondary outcome is PHQ-9 at 12 months, but the evidence shows the reported 12-month PHQ-9 result as dichotomised PHQ-9 ≥1
+   referee S2 (switched): incorrect -> incorrect (not applied); COMPare correct; The prespecified secondary outcome is PHQ-9 at 24 months, but the reported 24-month evidence is the dichotomised PHQ-9 outcome (≥10/<10), no
+trial 57: agree 1/2, quotes 51/58, new ours 26 vs COMPare 0, 19 s
+   S1: ours correct, COMPare not_reported
+   referee P2 (locator_only): correct -> not_reported; COMPare null; Table 2 reports doxazosin and placebo home systolic BP averages, but only gives a comparison for spironolactone vs placebo and spironolacton
+   referee P3 (locator_only): correct -> not_reported; COMPare null; Table 2 reports bisoprolol and placebo home systolic BP averages, but it does not report a bisoprolol vs placebo contrast; only spironolacto
+trial 59: agree 2/2, quotes 57/57, new ours 36 vs COMPare 18, 17 s
+trial 70: agree 0/0, quotes 82/83, new ours 6 vs COMPare 22, 27 s, problems: round 2: re-asked about 3 skipped outcome(s)
+   referee S7 (locator_only): correct -> not_reported; COMPare insufficient; The closest reported items in Table 2 are baseline demographics such as sex, age, education, nationality, and living independently (E2-E6), 
+
+TOTAL verdict agreement 49/63 (before referee: 48/63)
+model calls 32, input tokens 100427, output tokens 34610

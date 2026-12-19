@@ -9,6 +9,7 @@ import { runRegistryAgent, parsePasted } from "../agents/registry";
 import { runPaperAgent } from "../agents/paper";
 import { applyLocation, runComparer, type PrespecifiedOutcome } from "../agents/comparer";
 import { runLocator } from "../agents/locator";
+import { runReferee, type Ruling } from "../agents/referee";
 import { runWriter, tally } from "../agents/writer";
 import { usageTotals } from "./structured";
 import { makeExcerpt, type Excerpt } from "./evidence";
@@ -34,6 +35,7 @@ export interface RunResult {
   source: string;
   paper: { pmcid: string; title: string; journal?: string; published?: string; url: string };
   located: Located[];
+  rulings: Ruling[]; // the referee's re-checks of disputed outcomes
   evidence: Record<string, Excerpt[]>; // "R3" -> excerpts for a reported outcome; "P1" -> the locator's table/figure
   trace: TraceEvent[];
   prespecified: PrespecifiedOutcome[];
@@ -127,6 +129,13 @@ export async function runPipeline(input: RunInput, model: LanguageModel, emit: (
   const located = await locatedP;
   comparison.prespecified = comparison.prespecified.map((p) => applyLocation(p, located.find((l) => l.prespecifiedId === p.id)?.location ?? null));
 
+  const refereed = await step("Referee", "Re-checking disputed outcomes with only the verified evidence",
+    () => runReferee(paper, split.outcomes, reported.outcomes, comparison, located, model),
+    (r) => r.rulings.length === 0 ? "no disputed outcomes"
+      : `${r.rulings.length} disputed; ${r.rulings.filter((x) => x.applied && x.before !== x.after).length} verdict(s) changed, ${r.rulings.filter((x) => !x.applied).length} left as they were`,
+    (r) => r.rulings);
+  comparison.prespecified = refereed.comparison.prespecified;
+
   const letter = await step("Writer", "Drafting a letter to the editor", () => runWriter({
     title: paper.title || record?.title || "", source, paper: paper.pmcid, prespecified: split.outcomes, reported: reported.outcomes, comparison,
   }, model), (r) => (r.problems.length ? `draft with ${r.problems.length} failed check(s)` : r.repaired ? "first draft failed checks; repaired draft passes all" : "draft passed all checks"), (r) => r);
@@ -149,6 +158,7 @@ export async function runPipeline(input: RunInput, model: LanguageModel, emit: (
     source,
     paper: { pmcid: paper.pmcid, title: paper.title, journal: paper.journal, published: paper.published, url: paper.sourceUrl },
     located,
+    rulings: refereed.rulings,
     evidence,
     trace,
     prespecified: split.outcomes,

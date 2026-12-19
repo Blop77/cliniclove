@@ -22,6 +22,7 @@ function stepData(r: RunResult): Record<string, unknown> {
     "Paper agent": r.reported,
     Comparer: r.comparison,
     Locator: r.located,
+    Referee: r.rulings,
     Writer: r.letter,
   };
 }
@@ -68,6 +69,7 @@ export function Report({ result, runKey, compareKey, replay = false, live = fals
       difference: p.difference, reason: p.reason,
       matched: p.reportedIds.map((id) => reportedById.get(id)!).filter(Boolean),
       location: p.location,
+      refereed: !!result.rulings?.some((g) => g.id === p.id && g.applied && g.before !== g.after),
       compare: compareKey ? (keyById.get(p.id) ?? null) : undefined,
     };
   }), [result, overrides, reportedById, compareKey, keyById]);
@@ -215,6 +217,19 @@ function RowDetail({ row, result, override, onOverride }: { row: Row; result: Ru
           <p className="text-sm mt-2"><span className="font-medium">COMPare&apos;s human assessors: </span>{row.compare ? verdictOf(row.compare).label : "no label"}</p>
         )}
       </section>
+
+      {result.rulings?.filter((g) => g.id === row.id).map((g) => (
+        <section key={g.id} className="rounded-xl border border-line bg-card p-4 text-sm">
+          <h3 className="text-xs uppercase tracking-wider text-muted mb-1">Referee re-check</h3>
+          <p>
+            {g.kind === "switched" ? "The comparer called this outcome switched." : "The locator found it in a results table, but no reported outcome matched."}{" "}
+            {g.applied
+              ? (g.before === g.after ? <>The referee kept the verdict <b>{verdictOf(g.after).label}</b>.</> : <>The referee changed the verdict from <b>{verdictOf(g.before).label}</b> to <b>{verdictOf(g.after).label}</b>.</>)
+              : <>The ruling was not applied, so the verdict stands.</>}
+          </p>
+          <p className="text-muted mt-1">{g.reason}{g.evidenceUsed.length ? ` (evidence ${g.evidenceUsed.join(", ")})` : ""}</p>
+        </section>
+      ))}
 
       {row.location && (
         <section>

@@ -12,6 +12,7 @@ export const STEPS: { agent: string; kind: "tool" | "agent"; does: string; check
   { agent: "Paper agent", kind: "agent", does: "Lists every outcome the paper reports, each with a location and a verbatim quote.", checks: "Code checks every quote against the cited section or table; unverified quotes do not count." },
   { agent: "Comparer", kind: "agent", does: "Matches each pre-specified outcome to reported ones and names the type of difference.", checks: "The verdict is derived in code from the match and the difference type; skipped outcomes are re-asked." },
   { agent: "Locator", kind: "agent", does: "Looks only at the results tables and figures for each pre-specified outcome.", checks: "A location counts only if its quote is found in that table or figure." },
+  { agent: "Referee", kind: "agent", does: "Re-checks disputed outcomes (called switched, or found only by the locator) with a fresh context and only verified evidence.", checks: "It must cite evidence keys; code re-derives the verdict, and a ruling without valid evidence leaves the verdict as it was." },
   { agent: "Writer", kind: "agent", does: "Drafts a letter to the editor from the verdicts.", checks: "Code checks every cited outcome exists, the wording fits its verdict, and the counts are stated." },
 ];
 
@@ -49,7 +50,7 @@ function Icon({ status }: { status: StepState["status"] }) {
 export function Pipeline({ events, selected, onSelect }: { events: StepEvent[]; selected?: string | null; onSelect?: (agent: string) => void }) {
   const states = stepStates(events);
   return (
-    <ol className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2" aria-label="Agent pipeline">
+    <ol className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2" aria-label="Agent pipeline">
       {STEPS.map((st, i) => {
         const s = states[st.agent];
         const active = s.status === "running";

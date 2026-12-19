@@ -15,6 +15,7 @@ const NODES: { id: string; x: number; y: number; label: string; type: "source" |
   { id: "Comparer", x: 560, y: 120, label: "Comparer", type: "agent" },
   { id: "Locator", x: 560, y: 220, label: "Locator", type: "agent" },
   { id: "verdict", x: 740, y: 120, label: "Verdict rules", type: "code" },
+  { id: "Referee", x: 740, y: 20, label: "Referee", type: "agent" },
   { id: "Writer", x: 740, y: 220, label: "Writer", type: "agent" },
   { id: "review", x: 920, y: 120, label: "Your review", type: "output" },
   { id: "letter", x: 920, y: 220, label: "Letter + report", type: "output" },
@@ -22,7 +23,7 @@ const NODES: { id: string; x: number; y: number; label: string; type: "source" |
 const EDGES: [string, string][] = [
   ["ctgov", "Registry reader"], ["Registry reader", "Registry agent"], ["pmc", "Paper reader"], ["Paper reader", "Paper agent"],
   ["Paper agent", "quote"], ["Registry agent", "Comparer"], ["Paper agent", "Comparer"], ["Paper reader", "Locator"], ["Registry agent", "Locator"],
-  ["Comparer", "verdict"], ["Locator", "verdict"], ["verdict", "Writer"], ["verdict", "review"], ["Writer", "letter"], ["review", "Writer"],
+  ["Comparer", "verdict"], ["Locator", "verdict"], ["verdict", "Referee"], ["Referee", "review"], ["verdict", "Writer"], ["verdict", "review"], ["Writer", "letter"], ["review", "Writer"],
 ];
 const W = 150, H = 50;
 
@@ -53,7 +54,7 @@ export function Architecture() {
           </defs>
           {EDGES.map(([a, b]) => {
             const p = pos(a), q = pos(b);
-            const back = q.x < p.x || (q.x === p.x && q.y < p.y);
+            const back = q.x < p.x;
             const x1 = p.x + (q.x > p.x ? W : W / 2), y1 = p.y + (q.x > p.x ? H / 2 : q.y > p.y ? H : 0);
             const x2 = q.x + (q.x > p.x ? 0 : W / 2), y2 = q.y + (q.x > p.x ? H / 2 : q.y > p.y ? 0 : H);
             const mx = (x1 + x2) / 2;
