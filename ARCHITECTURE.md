@@ -149,7 +149,7 @@ That run made 5 model calls, with about 12K input and 5K output tokens. Re-asks 
 
 ```bash
 npm install
-npm test          # Vitest, 24 tests
+npm test          # Vitest, 25 tests
 npm run lint
 npm run build
 ```

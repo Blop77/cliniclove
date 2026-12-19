@@ -1,94 +1,106 @@
   3 Registry reader: 8 registered outcome entries, 8 linked publications
   3 Registry agent: Using 5 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial protocol before results were published)
   3 Paper reader: PMC5705936: 11 sections, 3 tables, 1 figures
-  3 Paper agent: 68 reported outcomes; quotes verified 113/113
-  3 Comparer: 4/5 matched; 41 added outcomes
   3 Locator: 3 outcomes found in a results table or figure (quotes verified)
-  3 Writer: draft passed all checks
-trial 3: 34 s, tally {"prespecified":5,"correct":3,"incorrect":0,"elsewhere":1,"notReported":1,"undecided":0,"newDisclosed":0,"newUndisclosed":41}
+  3 Paper agent: 50 reported outcomes; quotes verified 94/95
+  3 Comparer: 3/5 matched; 22 added outcomes
+  3 Referee: no disputed outcomes
+  3 Writer: draft with 1 failed check(s)
+trial 3: 25 s, tally {"prespecified":5,"correct":3,"incorrect":0,"elsewhere":0,"notReported":2,"undecided":0,"newDisclosed":0,"newUndisclosed":22}
   10 Registry reader: 40 registered outcome entries, 3 linked publications
   10 Registry agent: Using 4 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial registry entry before results were published)
   10 Paper reader: PMC5023520: 13 sections, 5 tables, 1 figures
-  10 Paper agent: 30 reported outcomes; quotes verified 62/66
-  10 Comparer: 1/4 matched; 0 added outcomes
   10 Locator: 2 outcomes found in a results table or figure (quotes verified)
+  10 Paper agent: 38 reported outcomes; quotes verified 66/66
+  10 Comparer: 1/4 matched; 25 added outcomes
+  10 Referee: 1 disputed; 0 verdict(s) changed, 0 left as they were
   10 Writer: draft passed all checks
-trial 10: 23 s, tally {"prespecified":4,"correct":1,"incorrect":2,"elsewhere":0,"notReported":1,"undecided":0,"newDisclosed":0,"newUndisclosed":0}
+trial 10: 22 s, tally {"prespecified":4,"correct":2,"incorrect":0,"elsewhere":0,"notReported":2,"undecided":0,"newDisclosed":0,"newUndisclosed":25}
   22 Registry reader: 3 registered outcome entries, 9 linked publications
   22 Registry agent: Using 16 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial protocol before results were published)
   22 Paper reader: PMC5024539: 10 sections, 2 tables, 3 figures
-  22 Paper agent: 58 reported outcomes; quotes verified 67/67
-  22 Comparer: 4/16 matched; 3 added outcomes
   22 Locator: 3 outcomes found in a results table or figure (quotes verified)
-  22 Writer: draft with 11 failed check(s)
-trial 22: 35 s, tally {"prespecified":16,"correct":3,"incorrect":0,"elsewhere":1,"notReported":12,"undecided":0,"newDisclosed":0,"newUndisclosed":3}
+  22 Paper agent: 55 reported outcomes; quotes verified 63/63
+  22 Comparer: 4/16 matched; 2 added outcomes
+  22 Referee: no disputed outcomes
+  22 Writer: draft passed all checks
+trial 22: 24 s, tally {"prespecified":16,"correct":3,"incorrect":0,"elsewhere":1,"notReported":12,"undecided":0,"newDisclosed":0,"newUndisclosed":2}
   23 Registry reader: 10 registered outcome entries, 8 linked publications
   23 Registry agent: Using 8 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial protocol before results were published)
   23 Paper reader: PMC5719487: 13 sections, 2 tables, 3 figures
-  23 Paper agent: 48 reported outcomes; quotes verified 59/60
-  23 Comparer: 7/8 matched; 17 added outcomes
   23 Locator: 4 outcomes found in a results table or figure (quotes verified)
+  23 Paper agent: 56 reported outcomes; quotes verified 71/71
+  23 Comparer: 7/8 matched; 12 added outcomes
+  23 Referee: no disputed outcomes
   23 Writer: draft passed all checks
-trial 23: 25 s, tally {"prespecified":8,"correct":4,"incorrect":0,"elsewhere":3,"notReported":1,"undecided":0,"newDisclosed":0,"newUndisclosed":17}
+trial 23: 23 s, tally {"prespecified":8,"correct":5,"incorrect":0,"elsewhere":2,"notReported":1,"undecided":0,"newDisclosed":0,"newUndisclosed":12}
   24 Registry reader: 5 registered outcome entries, 2 linked publications
   24 Registry agent: Using 13 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial registry entry before results were published)
   24 Paper reader: PMC4655876: 10 sections, 4 tables, 1 figures
-  24 Paper agent: 37 reported outcomes; quotes verified 53/55
-  24 Comparer: 9/13 matched; 14 added outcomes
-  24 Locator: 3 outcomes found in a results table or figure (quotes verified)
+  24 Locator: 5 outcomes found in a results table or figure (quotes verified)
+  24 Paper agent: 35 reported outcomes; quotes verified 45/45
+  24 Comparer: 10/13 matched; 15 added outcomes
+  24 Referee: 2 disputed; 1 verdict(s) changed, 1 left as they were
   24 Writer: draft passed all checks
-trial 24: 21 s, tally {"prespecified":13,"correct":2,"incorrect":3,"elsewhere":4,"notReported":4,"undecided":0,"newDisclosed":0,"newUndisclosed":14}
+trial 24: 18 s, tally {"prespecified":13,"correct":3,"incorrect":1,"elsewhere":3,"notReported":6,"undecided":0,"newDisclosed":0,"newUndisclosed":15}
   35 Registry reader: 2 registered outcome entries, 7 linked publications
   35 Registry agent: Using 23 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial protocol before results were published)
   35 Paper reader: PMC4908819: 11 sections, 1 tables, 4 figures
-  35 Paper agent: 41 reported outcomes; quotes verified 57/58
-  35 Comparer: 14/23 matched; 1 added outcomes
   35 Locator: 11 outcomes found in a results table or figure (quotes verified)
-  35 Writer: draft with 9 failed check(s)
-trial 35: 36 s, tally {"prespecified":23,"correct":12,"incorrect":0,"elsewhere":1,"notReported":10,"undecided":0,"newDisclosed":0,"newUndisclosed":1}
+  35 Paper agent: 35 reported outcomes; quotes verified 58/58
+  35 Comparer: 15/23 matched; 0 added outcomes
+  35 Referee: 2 disputed; 1 verdict(s) changed, 1 left as they were
+  35 Writer: draft passed all checks
+trial 35: 21 s, tally {"prespecified":23,"correct":12,"incorrect":1,"elsewhere":2,"notReported":8,"undecided":0,"newDisclosed":0,"newUndisclosed":0}
   37 Registry reader: 6 registered outcome entries, 137 linked publications
   37 Registry agent: Using 16 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial protocol before results were published)
   37 Paper reader: PMC4689591: 12 sections, 3 tables, 4 figures
-  37 Paper agent: 32 reported outcomes; quotes verified 64/64
-  37 Comparer: 10/16 matched; 19 added outcomes
-  37 Locator: 11 outcomes found in a results table or figure (quotes verified)
+  37 Locator: 10 outcomes found in a results table or figure (quotes verified)
+  37 Paper agent: 32 reported outcomes; quotes verified 56/56
+  37 Comparer: 10/16 matched; 21 added outcomes
+  37 Referee: 1 disputed; 1 verdict(s) changed, 0 left as they were
   37 Writer: draft passed all checks
-trial 37: 31 s, tally {"prespecified":16,"correct":11,"incorrect":0,"elsewhere":0,"notReported":5,"undecided":0,"newDisclosed":0,"newUndisclosed":19}
+trial 37: 24 s, tally {"prespecified":16,"correct":10,"incorrect":0,"elsewhere":0,"notReported":6,"undecided":0,"newDisclosed":0,"newUndisclosed":21}
   40 Registry reader: 2 registered outcome entries, 2 linked publications
   40 Registry agent: Using 12 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial protocol before results were published)
   40 Paper reader: PMC5509443: 11 sections, 4 tables, 3 figures
-  40 Paper agent: 31 reported outcomes; quotes verified 41/44
-  40 Comparer: 9/12 matched; 7 added outcomes
   40 Locator: 5 outcomes found in a results table or figure (quotes verified)
-  40 Writer: draft with 4 failed check(s)
-trial 40: 27 s, tally {"prespecified":12,"correct":6,"incorrect":0,"elsewhere":3,"notReported":3,"undecided":0,"newDisclosed":0,"newUndisclosed":7}
+  40 Paper agent: 11 reported outcomes; quotes verified 24/24
+  40 Comparer: 2/12 matched; 5 added outcomes
+  40 Referee: 4 disputed; 0 verdict(s) changed, 0 left as they were
+  40 Writer: draft passed all checks
+trial 40: 14 s, tally {"prespecified":12,"correct":5,"incorrect":0,"elsewhere":1,"notReported":6,"undecided":0,"newDisclosed":2,"newUndisclosed":3}
   47 Registry agent: Using 14 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial registry entry before results were published)
   47 Paper reader: PMC4641883: 25 sections, 9 tables, 2 figures
-  47 Paper agent: 46 reported outcomes; quotes verified 100/103
-  47 Comparer: 11/14 matched; 20 added outcomes
-  47 Locator: 10 outcomes found in a results table or figure (quotes verified)
+  47 Locator: 9 outcomes found in a results table or figure (quotes verified)
+  47 Paper agent: 36 reported outcomes; quotes verified 89/89
+  47 Comparer: 10/14 matched; 11 added outcomes
+  47 Referee: 3 disputed; 3 verdict(s) changed, 0 left as they were
   47 Writer: draft passed all checks
-trial 47: 36 s, tally {"prespecified":14,"correct":11,"incorrect":0,"elsewhere":0,"notReported":3,"undecided":0,"newDisclosed":0,"newUndisclosed":20}
+trial 47: 25 s, tally {"prespecified":14,"correct":10,"incorrect":0,"elsewhere":0,"notReported":4,"undecided":0,"newDisclosed":0,"newUndisclosed":11}
   57 Registry reader: 8 registered outcome entries, 10 linked publications
   57 Registry agent: Using 4 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial protocol or registry entry before results were published)
   57 Paper reader: PMC4655321: 9 sections, 5 tables, 4 figures
-  57 Paper agent: 24 reported outcomes; quotes verified 56/59
-  57 Comparer: 4/4 matched; 16 added outcomes
-  57 Locator: 1 outcomes found in a results table or figure (quotes verified)
+  57 Locator: 4 outcomes found in a results table or figure (quotes verified)
+  57 Paper agent: 33 reported outcomes; quotes verified 46/50
+  57 Comparer: 4/4 matched; 20 added outcomes
+  57 Referee: no disputed outcomes
   57 Writer: draft passed all checks
-trial 57: 21 s, tally {"prespecified":4,"correct":3,"incorrect":0,"elsewhere":1,"notReported":0,"undecided":0,"newDisclosed":0,"newUndisclosed":16}
+trial 57: 14 s, tally {"prespecified":4,"correct":4,"incorrect":0,"elsewhere":0,"notReported":0,"undecided":0,"newDisclosed":0,"newUndisclosed":20}
   59 Registry reader: 2 registered outcome entries, 2 linked publications
   59 Registry agent: Using 2 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial registry entry before results were published)
   59 Paper reader: PMC4888059: 9 sections, 3 tables, 3 figures
-  59 Paper agent: 32 reported outcomes; quotes verified 44/45
-  59 Comparer: 2/2 matched; 27 added outcomes
   59 Locator: 2 outcomes found in a results table or figure (quotes verified)
-  59 Writer: first draft failed checks; repaired draft passes all
-trial 59: 24 s, tally {"prespecified":2,"correct":2,"incorrect":0,"elsewhere":0,"notReported":0,"undecided":0,"newDisclosed":27,"newUndisclosed":0}
+  59 Paper agent: 44 reported outcomes; quotes verified 59/59
+  59 Comparer: 2/2 matched; 33 added outcomes
+  59 Referee: no disputed outcomes
+  59 Writer: draft passed all checks
+trial 59: 18 s, tally {"prespecified":2,"correct":2,"incorrect":0,"elsewhere":0,"notReported":0,"undecided":0,"newDisclosed":7,"newUndisclosed":26}
   70 Registry agent: Using 8 outcomes already split: COMPare's list of pre-specified outcomes (taken from the trial registry entry before results were published)
   70 Paper reader: PMC4655616: 14 sections, 5 tables, 2 figures
-  70 Paper agent: 33 reported outcomes; quotes verified 72/72
-  70 Comparer: 8/8 matched; 0 added outcomes
-  70 Locator: 7 outcomes found in a results table or figure (quotes verified)
+  70 Locator: 5 outcomes found in a results table or figure (quotes verified)
+  70 Paper agent: 18 reported outcomes; quotes verified 36/37
+  70 Comparer: 8/8 matched; 1 added outcomes
+  70 Referee: no disputed outcomes
   70 Writer: draft passed all checks
-trial 70: 26 s, tally {"prespecified":8,"correct":7,"incorrect":0,"elsewhere":0,"notReported":1,"undecided":0,"newDisclosed":0,"newUndisclosed":0}
+trial 70: 13 s, tally {"prespecified":8,"correct":7,"incorrect":0,"elsewhere":1,"notReported":0,"undecided":0,"newDisclosed":0,"newUndisclosed":1}

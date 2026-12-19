@@ -10,11 +10,11 @@
    "prespecified": 5,
    "correct": 3,
    "incorrect": 0,
-   "elsewhere": 1,
-   "notReported": 1,
+   "elsewhere": 0,
+   "notReported": 2,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 41
+   "newUndisclosed": 22
   }
  },
  {
@@ -26,13 +26,13 @@
   "published": "2015-11",
   "tally": {
    "prespecified": 4,
-   "correct": 1,
-   "incorrect": 2,
+   "correct": 2,
+   "incorrect": 0,
    "elsewhere": 0,
-   "notReported": 1,
+   "notReported": 2,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 0
+   "newUndisclosed": 25
   }
  },
  {
@@ -50,7 +50,7 @@
    "notReported": 12,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 3
+   "newUndisclosed": 2
   }
  },
  {
@@ -62,13 +62,13 @@
   "published": "2015-09",
   "tally": {
    "prespecified": 8,
-   "correct": 4,
+   "correct": 5,
    "incorrect": 0,
-   "elsewhere": 3,
+   "elsewhere": 2,
    "notReported": 1,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 17
+   "newUndisclosed": 12
   }
  },
  {
@@ -80,13 +80,13 @@
   "published": "2015-11",
   "tally": {
    "prespecified": 13,
-   "correct": 2,
-   "incorrect": 3,
-   "elsewhere": 4,
-   "notReported": 4,
+   "correct": 3,
+   "incorrect": 1,
+   "elsewhere": 3,
+   "notReported": 6,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 14
+   "newUndisclosed": 15
   }
  },
  {
@@ -99,12 +99,12 @@
   "tally": {
    "prespecified": 23,
    "correct": 12,
-   "incorrect": 0,
-   "elsewhere": 1,
-   "notReported": 10,
+   "incorrect": 1,
+   "elsewhere": 2,
+   "notReported": 8,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 1
+   "newUndisclosed": 0
   }
  },
  {
@@ -116,13 +116,13 @@
   "published": "2015-11",
   "tally": {
    "prespecified": 16,
-   "correct": 11,
+   "correct": 10,
    "incorrect": 0,
    "elsewhere": 0,
-   "notReported": 5,
+   "notReported": 6,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 19
+   "newUndisclosed": 21
   }
  },
  {
@@ -134,13 +134,13 @@
   "published": "2015-11",
   "tally": {
    "prespecified": 12,
-   "correct": 6,
+   "correct": 5,
    "incorrect": 0,
-   "elsewhere": 3,
-   "notReported": 3,
+   "elsewhere": 1,
+   "notReported": 6,
    "undecided": 0,
-   "newDisclosed": 0,
-   "newUndisclosed": 7
+   "newDisclosed": 2,
+   "newUndisclosed": 3
   }
  },
  {
@@ -152,13 +152,13 @@
   "published": "2015",
   "tally": {
    "prespecified": 14,
-   "correct": 11,
+   "correct": 10,
    "incorrect": 0,
    "elsewhere": 0,
-   "notReported": 3,
+   "notReported": 4,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 20
+   "newUndisclosed": 11
   }
  },
  {
@@ -170,13 +170,13 @@
   "published": "2015-11",
   "tally": {
    "prespecified": 4,
-   "correct": 3,
+   "correct": 4,
    "incorrect": 0,
-   "elsewhere": 1,
+   "elsewhere": 0,
    "notReported": 0,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 16
+   "newUndisclosed": 20
   }
  },
  {
@@ -193,8 +193,8 @@
    "elsewhere": 0,
    "notReported": 0,
    "undecided": 0,
-   "newDisclosed": 27,
-   "newUndisclosed": 0
+   "newDisclosed": 7,
+   "newUndisclosed": 26
   }
  },
  {
@@ -208,11 +208,11 @@
    "prespecified": 8,
    "correct": 7,
    "incorrect": 0,
-   "elsewhere": 0,
-   "notReported": 1,
+   "elsewhere": 1,
+   "notReported": 0,
    "undecided": 0,
    "newDisclosed": 0,
-   "newUndisclosed": 0
+   "newUndisclosed": 1
   }
  }
 ]

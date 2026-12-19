@@ -83,7 +83,7 @@ Deploying: import the repo in Vercel, set `OPENAI_API_KEY`, and deploy. No datab
 ## How to test it
 
 ```bash
-npm test                 # 24 unit tests: parsers, quote checker, verdict rules, registry split checks, referee rulings, letter checks
+npm test                 # 25 unit tests: parsers, quote checker, verdict rules, registry split checks, referee rulings, letter checks
 npm run lint
 npm run build
 ```

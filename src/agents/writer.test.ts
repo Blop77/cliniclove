@@ -30,3 +30,11 @@ describe("writer checks on lists", () => {
     expect(checkLetter(letter, c2, reported, tally(c2))).toEqual([]);
   });
 });
+
+describe("writer checks on line lists", () => {
+  it("uses the heading line of a list", () => {
+    const c2: ComparerResult = { ...c, prespecified: [...c.prespecified, { id: "S2", verdict: "not_reported", reportedIds: [], changed: false, reason: "" }] };
+    const letter = "Of 3 pre-specified outcomes, [P1] was reported as pre-specified.\n\nThe outcomes that were not reported were:\n[S1] HbA1c at 6 months.\n[S2] Weight at 12 months.";
+    expect(checkLetter(letter, c2, reported, tally(c2))).toEqual([]);
+  });
+});
