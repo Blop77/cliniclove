@@ -1,5 +1,7 @@
 # ClinicLove: plan
 
+> Superseded by [ARCHITECTURE.md](ARCHITECTURE.md) and the [README](README.md), which describe what was built. This is the original plan from 16 Dec 2026, kept for the record (it mentions a separate verifier agent and AI Gateway; checks ended up in code between agents, and the site uses OpenAI directly).
+
 A team of agents that checks whether a published clinical trial reports the outcomes it pre-specified, then drafts a COMPare-style assessment and correction letter. Built for the Zyrelyx Global AI Hackathon (deadline 31 Dec 2026, 8:45 pm IST; our target is 30 Dec).
 
 ## What the user does

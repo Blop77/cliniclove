@@ -111,17 +111,21 @@ export async function runPipeline(input: RunInput, model: LanguageModel, emit: (
     (p) => `${p.pmcid}: ${p.sections.length} sections, ${p.tables.length} tables, ${p.figures.length} figures${given ? "" : ` (picked from the registry's links: ${p.title.slice(0, 80)})`}`,
     (p) => ({ pmcid: p.pmcid, title: p.title }));
 
+  // The locator needs only the paper and the pre-specified list, so it runs alongside the
+  // paper agent and the comparer instead of after them.
+  const locatedP = step("Locator", "Checking the results tables and figures for each pre-specified outcome",
+    () => runLocator(paper, split.outcomes, model),
+    (r) => `${r.filter((l) => l.location).length} outcomes found in a results table or figure (quotes verified)`, (r) => r);
+  locatedP.catch(() => {}); // awaited below; this stops an unhandled rejection if an earlier step fails first
+
   const reported = await step("Paper agent", "Listing every outcome the paper reports, with quotes", () => runPaperAgent(paper, model),
     (r) => `${r.outcomes.length} reported outcomes; quotes verified ${r.quotesVerified}/${r.quotesChecked}`, (r) => r);
 
   const comparison = await step("Comparer", "Matching pre-specified outcomes to reported ones", () => runComparer(split.outcomes, reported.outcomes, model),
     (r) => `${r.prespecified.filter((p) => p.reportedIds.length).length}/${r.prespecified.length} matched; ${r.newOutcomes.length} added outcomes`, (r) => r);
 
-  const located = await step("Locator", "Checking the results tables and figures for each pre-specified outcome", async () => {
-    const located = await runLocator(paper, split.outcomes, model);
-    comparison.prespecified = comparison.prespecified.map((p) => applyLocation(p, located.find((l) => l.prespecifiedId === p.id)?.location ?? null));
-    return located;
-  }, (r) => `${r.filter((l) => l.location).length} outcomes found in a results table or figure (quotes verified)`, (r) => r);
+  const located = await locatedP;
+  comparison.prespecified = comparison.prespecified.map((p) => applyLocation(p, located.find((l) => l.prespecifiedId === p.id)?.location ?? null));
 
   const letter = await step("Writer", "Drafting a letter to the editor", () => runWriter({
     title: paper.title || record?.title || "", source, paper: paper.pmcid, prespecified: split.outcomes, reported: reported.outcomes, comparison,
